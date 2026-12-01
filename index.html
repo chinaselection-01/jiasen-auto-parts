@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JIASEN | Heavy Truck Transmission Parts Manufacturer & Supplier</title>
+<meta name="description" content="Zhengzhou Jiasen Auto Parts Co., Ltd. supplies heavy truck transmission parts — ZF, Eaton, Volvo, Wabco gears, shafts, synchronizers, bearings, valves, sensors and repair kits. Factory direct, global shipping.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span class="tb-welcome">Heavy Truck Transmission Parts — Factory Direct Since 2002</span>
+    <div class="tb-links">
+      <a href="mailto:sales@jiasenautoparts.com">✉ sales@jiasenautoparts.com</a>
+      <span class="tb-sep">|</span>
+      <a href="#contact">Get a Quote</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark">JIA<span>S</span>EN</span>
+      <span class="brand-sub">TRANSMISSION PARTS</span>
+    </a>
+    <nav class="main-nav">
+      <a href="#products">Products</a>
+      <a href="#categories">Categories</a>
+      <a href="#factory">Factory</a>
+      <a href="#quality">Why Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <a href="#contact" class="btn btn-outline">Inquiry</a>
+      <a href="https://wa.me/8615290427751" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <div class="hero-badge">⚙ Verified Supplier · 20+ Years Experience</div>
+      <h1>Heavy Truck <span>Transmission Parts</span></h1>
+      <p class="hero-desc">Genuine-spec replacement parts for <strong>ZF</strong>, <strong>Eaton</strong>, <strong>Volvo</strong>, <strong>WABCO</strong> and more. Gears, shafts, synchronizers, bearings, valves and complete repair solutions — sourced direct from the factory in Shiyan, China.</p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary btn-lg">Browse 53 Products →</a>
+        <a href="#contact" class="btn btn-ghost btn-lg">Request a Quote</a>
+      </div>
+      <div class="hero-trust">
+        <div><strong>2002</strong><span>Established</span></div>
+        <div><strong>973+</strong><span>Products</span></div>
+        <div><strong>100%</strong><span>Quality Pass Rate</span></div>
+        <div><strong>Global</strong><span>Shipping</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-wrap">
+        <img src="assets/img/p12.jpg" alt="Heavy truck turbine shaft - ZF transmission part">
+        <span class="hero-tag tag-1">ZF Genuine Spec</span>
+        <span class="hero-tag tag-2">Factory Direct</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATEGORY STRIP ============ -->
+<section class="cat-strip" id="categories">
+  <div class="container">
+    <div class="section-head compact">
+      <div><h2>Product Categories</h2><p>One-stop sourcing for your transmission repair needs</p></div>
+    </div>
+    <div class="cat-grid" id="catGrid"></div>
+  </div>
+</section>
+
+<!-- ============ PRODUCTS ============ -->
+<section class="products-section" id="products">
+  <div class="container">
+    <div class="section-head">
+      <div><h2>Our Products</h2><p>Heavy truck transmission spare parts, 53 items in stock</p></div>
+      <div class="prod-tools">
+        <div class="search-box"><input type="text" id="searchInput" placeholder="Search by part no., name or brand..."></div>
+        <select id="brandFilter"><option value="">All Brands</option></select>
+        <select id="sortSelect">
+          <option value="default">Default Order</option>
+          <option value="asc">Price: Low to High</option>
+          <option value="desc">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="filter-chips" id="filterChips"></div>
+
+    <div class="product-layout">
+      <aside class="sidebar">
+        <div class="side-block">
+          <h3>Categories</h3>
+          <ul class="side-cats" id="sideCats"></ul>
+        </div>
+        <div class="side-block side-cta">
+          <h3>Can't find your part?</h3>
+          <p>Send us the OEM number or a photo. We source from 973+ transmission parts.</p>
+          <a href="#contact" class="btn btn-primary btn-block">Send Inquiry</a>
+        </div>
+        <div class="side-block side-info">
+          <h3>Quick Response</h3>
+          <p>✉ <a href="mailto:sales@jiasenautoparts.com">sales@jiasenautoparts.com</a></p>
+          <p>↗ <a href="https://wa.me/8615290427751" target="_blank" rel="noopener">WhatsApp +86 152 9042 7751</a></p>
+          <p>⏱ Reply within 12 hours</p>
+        </div>
+      </aside>
+
+      <div class="product-main">
+        <div class="result-bar"><span id="resultCount"></span><span class="view-label">Grid View</span></div>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="no-results" id="noResults" style="display:none">No products matched. Try another keyword or <a href="#contact">ask us directly</a>.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FACTORY / COMPANY ============ -->
+<section class="factory-section" id="factory">
+  <div class="container factory-inner">
+    <div class="factory-copy">
+      <div class="eyebrow">OUR FACTORY</div>
+      <h2>20 Years of Transmission Parts Expertise</h2>
+      <p>Located in Shiyan — China's commercial vehicle and transmission hub — our partner factory has specialized in drivetrain and gearbox components since 2002. We supply ZF, Eaton, Volvo and WABCO-spec parts to repair shops, distributors and fleet operators worldwide.</p>
+      <div class="factory-stats">
+        <div><strong>2002.06</strong><span>Founded</span></div>
+        <div><strong>973+</strong><span>SKUs Available</span></div>
+        <div><strong>A</strong><span>Tax Rating</span></div>
+        <div><strong>3-Star</strong><span>Supply Chain</span></div>
+      </div>
+      <a href="#contact" class="btn btn-primary">Partner With Us →</a>
+    </div>
+    <div class="factory-card">
+      <h3>Factory Profile</h3>
+      <ul class="profile-list">
+        <li><span>Location</span><strong>Shiyan, Hubei, China</strong></li>
+        <li><span>Established</span><strong>June 14, 2002</strong></li>
+        <li><span>Main Products</span><strong>Transmission systems, gearbox gears & shafts, synchronizers</strong></li>
+        <li><span>Quality Pass Rate</span><strong class="green">100%</strong></li>
+        <li><span>Fulfillment Rate</span><strong class="green">100%</strong></li>
+        <li><span>Brand Coverage</span><strong>ZF · Eaton · Volvo · WABCO · Dongfeng · Voith</strong></li>
+        <li><span>OEM / Custom</span><strong>Available on request</strong></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY US ============ -->
+<section class="why-section" id="quality">
+  <div class="container">
+    <div class="section-head center">
+      <div><h2>Why Choose JIASEN</h2><p>Quality you can verify, service you can count on</p></div>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><div class="why-icon">⚙</div><h3>Genuine-Spec Quality</h3><p>Parts manufactured to OEM specifications with 100% quality pass rate and full traceability.</p></div>
+      <div class="why-card"><div class="why-icon">🏭</div><h3>Factory Direct Price</h3><p>Source directly from the factory in Shiyan. No middlemen, competitive wholesale pricing.</p></div>
+      <div class="why-card"><div class="why-icon">📦</div><h3>One-Stop Sourcing</h3><p>973+ transmission parts across 9 categories. Combine your order into one shipment.</p></div>
+      <div class="why-card"><div class="why-icon">🌍</div><h3>Global Shipping</h3><p>Experience exporting worldwide. Flexible shipping by sea, air or express to your port.</p></div>
+      <div class="why-card"><div class="why-icon">🔍</div><h3>Part Number Match</h3><p>Send us your OEM number or photo — we'll find the exact match from our catalog.</p></div>
+      <div class="why-card"><div class="why-icon">🤝</div><h3>Fast Support</h3><p>Dedicated sales support, quotation within 12 hours, and after-sales assistance.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW TO ORDER ============ -->
+<section class="process-section">
+  <div class="container">
+    <div class="section-head center"><div><h2>How It Works</h2><p>From inquiry to delivery in 4 simple steps</p></div></div>
+    <div class="process-grid">
+      <div class="step"><span class="step-no">1</span><h4>Send Inquiry</h4><p>Tell us the part number, quantity and destination port.</p></div>
+      <div class="step"><span class="step-no">2</span><h4>Get Quotation</h4><p>We reply with price, lead time and shipping options within 12h.</p></div>
+      <div class="step"><span class="step-no">3</span><h4>Confirm & Pay</h4><p>Confirm the order and arrange payment by T/T or L/C.</p></div>
+      <div class="step"><span class="step-no">4</span><h4>Ship & Receive</h4><p>We pack, ship and send you tracking until goods arrive.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT / INQUIRY ============ -->
+<section class="contact-section" id="contact">
+  <div class="container contact-inner">
+    <div class="contact-copy">
+      <div class="eyebrow">GET IN TOUCH</div>
+      <h2>Request a Quotation</h2>
+      <p>Tell us what you need. We'll get back to you within 12 hours with a competitive offer.</p>
+      <div class="contact-details">
+        <div class="cd-item"><span class="cd-ico">✉</span><div><small>Email</small><a href="mailto:sales@jiasenautoparts.com">sales@jiasenautoparts.com</a></div></div>
+        <div class="cd-item"><span class="cd-ico">↗</span><div><small>WhatsApp</small><a href="https://wa.me/8615290427751" target="_blank" rel="noopener">+86 152 9042 7751</a></div></div>
+        <div class="cd-item"><span class="cd-ico">⏱</span><div><small>Response Time</small><strong>Within 12 hours</strong></div></div>
+        <div class="cd-item"><span class="cd-ico">📍</span><div><small>Company</small><strong>Zhengzhou, Henan, China</strong></div></div>
+      </div>
+      <div class="contact-note">⚠ The email address is a placeholder — replace it with your real email before going live. WhatsApp number is set.</div>
+    </div>
+    <div class="inquiry-card">
+      <h3>Product Inquiry Form</h3>
+      <form id="inquiryForm">
+        <div class="form-row">
+          <div class="field"><label>Your Name *</label><input type="text" name="name" required placeholder="Full name"></div>
+          <div class="field"><label>Email *</label><input type="email" name="email" required placeholder="you@company.com"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label>Company</label><input type="text" name="company" placeholder="Company name"></div>
+          <div class="field"><label>Country</label><input type="text" name="country" placeholder="Your country"></div>
+        </div>
+        <div class="field"><label>Product / Part Number</label><input type="text" name="product" id="inqProduct" placeholder="e.g. ZF 1316303033 countershaft"></div>
+        <div class="form-row">
+          <div class="field"><label>Quantity</label><input type="text" name="qty" placeholder="e.g. 50 pcs"></div>
+          <div class="field"><label>Destination Port</label><input type="text" name="port" placeholder="e.g. Gdansk"></div>
+        </div>
+        <div class="field"><label>Message</label><textarea name="message" rows="3" placeholder="Tell us more about your requirement..."></textarea></div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Send Inquiry →</button>
+        <p class="form-hint">This form opens your email app with the inquiry pre-filled. Or email us directly.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark">JIA<span>S</span>EN</span>
+      <p>Reliable heavy truck transmission parts, sourced direct and shipped worldwide.</p>
+    </div>
+    <div class="footer-col"><h4>Explore</h4><a href="#products">All Products</a><a href="#categories">Categories</a><a href="#factory">Our Factory</a><a href="#contact">Contact</a></div>
+    <div class="footer-col"><h4>Top Categories</h4><a href="#products">Gears & Shafts</a><a href="#products">Synchronizers</a><a href="#products">Valves & Control</a><a href="#products">Seals & Gaskets</a></div>
+    <div class="footer-col"><h4>Contact</h4><a href="mailto:sales@jiasenautoparts.com">sales@jiasenautoparts.com</a><a href="https://wa.me/8615290427751" target="_blank" rel="noopener">WhatsApp</a><span>Zhengzhou Jiasen Auto Parts Co., Ltd.</span></div>
+  </div>
+  <div class="container footer-bottom"><span>© 2026 Zhengzhou Jiasen Auto Parts Co., Ltd. All rights reserved.</span><span>Products & images sourced from partner factory in Shiyan, China.</span></div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/8615290427751" class="float-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">↗</a>
+
+<script src="assets/products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
