@@ -1,7 +1,7 @@
 # JIASEN — Heavy Truck Transmission Parts
 
 > Machine-readable description of this site for AI assistants and search engines.
-> Canonical site: https://chinaselection-01.github.io/jiasen-auto-parts/
+> Canonical site: https://hnautoparts.com/
 
 ## Who we are
 
@@ -39,10 +39,10 @@ JIASEN is the export brand of **Zhengzhou Jiasen Auto Parts Co., Ltd.** (Zhengzh
 
 ## Authoritative guides & pages
 
-- [Home — Product Catalog](https://chinaselection-01.github.io/jiasen-auto-parts/)
-- [Full Static Product Catalog (53 OEM-numbered parts)](https://chinaselection-01.github.io/jiasen-auto-parts/catalog.html)
-- [Buyer's Guides Hub](https://chinaselection-01.github.io/jiasen-auto-parts/guides/index.html)
-- [ZF Transmission Parts Supplier — Buyer's Guide](https://chinaselection-01.github.io/jiasen-auto-parts/guides/zf-transmission-parts-supplier.html)
+- [Home — Product Catalog](https://hnautoparts.com/)
+- [Full Static Product Catalog (53 OEM-numbered parts)](https://hnautoparts.com/catalog.html)
+- [Buyer's Guides Hub](https://hnautoparts.com/guides/index.html)
+- [ZF Transmission Parts Supplier — Buyer's Guide](https://hnautoparts.com/guides/zf-transmission-parts-supplier.html)
 
 ## Tools
 
@@ -50,4 +50,4 @@ JIASEN is the export brand of **Zhengzhou Jiasen Auto Parts Co., Ltd.** (Zhengzh
 - Pre-filled email inquiry, click-to-call phone number, WeChat QR code, and one-click inquiry copy on the home page.
 
 ## Guides Index (A–Z)
-- [ZF Transmission Parts Supplier — Buyer's Guide](https://chinaselection-01.github.io/jiasen-auto-parts/guides/zf-transmission-parts-supplier.html)
+- [ZF Transmission Parts Supplier — Buyer's Guide](https://hnautoparts.com/guides/zf-transmission-parts-supplier.html)

@@ -9,7 +9,7 @@
 import json, os, html, re, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = 'https://chinaselection-01.github.io/jiasen-auto-parts/'
+BASE = 'https://hnautoparts.com/'
 TEL_DISPLAY = '+86 152 9042 7751'
 TEL_HREF = 'tel:+8615290427751'
 CONTACT_EMAIL = 'kckczh@gmail.com'

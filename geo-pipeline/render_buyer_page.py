@@ -10,7 +10,7 @@ import json, os, re, sys, html, glob, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PIPELINE = os.path.join(ROOT, 'geo-pipeline')
 PAGES_DIR = os.path.join(PIPELINE, 'pages')
-BASE = 'https://chinaselection-01.github.io/jiasen-auto-parts/'
+BASE = 'https://hnautoparts.com/'
 TEL_DISPLAY = '+86 152 9042 7751'
 TEL_HREF = 'tel:+8615290427751'
 # Temporary contact email provided by the company (personal Gmail of kun cheng zhou).

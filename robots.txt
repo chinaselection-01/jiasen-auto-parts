@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://chinaselection-01.github.io/jiasen-auto-parts/sitemap.xml
+Sitemap: https://hnautoparts.com/sitemap.xml
