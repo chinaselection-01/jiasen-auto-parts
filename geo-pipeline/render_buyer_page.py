@@ -13,8 +13,8 @@ PAGES_DIR = os.path.join(PIPELINE, 'pages')
 BASE = 'https://chinaselection-01.github.io/jiasen-auto-parts/'
 WA_NUM = '8615290427751'
 WA_DISPLAY = '+86 152 9042 7751'
-# Email is still a placeholder -> do NOT publish it into structured data / llms.txt as a fact.
-CONTACT_EMAIL = None
+# Temporary contact email provided by the company (personal Gmail of kun cheng zhou).
+CONTACT_EMAIL = 'kckczh@gmail.com'
 TODAY = datetime.date.today().isoformat()
 
 ORG = {

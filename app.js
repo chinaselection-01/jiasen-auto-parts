@@ -1,7 +1,7 @@
 /* ============ STATE ============ */
 const state = { cat: '', brand: '', search: '', sort: 'default' };
 const WA_NUMBER = '8615290427751';
-const INQUIRY_EMAIL = 'sales@jiasenautoparts.com';
+const INQUIRY_EMAIL = 'kckczh@gmail.com';
 
 const CAT_ICONS = {
   'Gears & Shafts': '⚙',

@@ -35,6 +35,7 @@ ORG = {
     '@type': 'Organization', '@id': BASE + '#organization',
     'name': 'Zhengzhou Jiasen Auto Parts Co., Ltd.', 'alternateName': 'JIASEN', 'url': BASE,
     'description': 'Export supplier of heavy truck transmission replacement parts, sourcing from a partner factory in Shiyan, Hubei, China.',
+    'email': 'kckczh@gmail.com',
     'address': {'@type': 'PostalAddress', 'addressLocality': 'Zhengzhou',
                 'addressRegion': 'Henan', 'addressCountry': 'CN'}
 }
