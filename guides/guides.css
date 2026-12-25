@@ -1,0 +1,66 @@
+/* Buyer's guide / landing page styles */
+.gp-main{background:var(--bg);padding:28px 0 72px;min-height:70vh}
+.gp-wrap{max-width:960px}
+.gp-crumb{font-size:12.5px;color:var(--muted);margin-bottom:18px}
+.gp-crumb a{color:var(--primary);text-decoration:none}
+.gp-crumb a:hover{text-decoration:underline}
+.gp-eyebrow{font-size:11.5px;font-weight:800;letter-spacing:1.8px;color:var(--accent);text-transform:uppercase;margin-bottom:10px}
+.gp-wrap h1{font-family:Manrope,Inter,sans-serif;font-size:clamp(26px,3.4vw,38px);line-height:1.22;color:var(--ink);margin:0 0 22px;letter-spacing:-.02em}
+
+.gp-quick{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:18px 22px;font-size:15px;line-height:1.7;color:var(--ink);box-shadow:var(--shadow);margin-bottom:22px}
+.gp-quick strong{color:var(--primary-dark);font-weight:800}
+
+.gp-convert{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+.gp-convert .btn{flex:0 1 auto}
+
+.gp-sec{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px 30px;margin-bottom:22px;box-shadow:var(--shadow)}
+.gp-sec h2{font-family:Manrope,Inter,sans-serif;font-size:21px;color:var(--primary-dark);margin:0 0 16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.gp-sec p{font-size:14.5px;line-height:1.78;color:#334455;margin:0 0 14px}
+.gp-sec p:last-child{margin-bottom:0}
+.gp-sec ul{margin:0 0 14px;padding-left:22px}
+.gp-sec li{font-size:14.5px;line-height:1.75;color:#334455;margin-bottom:8px}
+.gp-sec strong{color:var(--ink)}
+.gp-sec a{color:var(--primary-light);text-decoration:underline}
+
+.gp-sec table{width:100%;border-collapse:collapse;margin:14px 0 18px;font-size:13.5px}
+.gp-sec th{background:var(--primary);color:#fff;text-align:left;padding:10px 12px;font-weight:700}
+.gp-sec td{padding:9px 12px;border-bottom:1px solid var(--line);color:#334455}
+.gp-sec tr:nth-child(even) td{background:#f8fafc}
+.gp-sec td:first-child{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;font-weight:600;color:var(--primary-dark)}
+
+.gp-faq{border-bottom:1px solid var(--line);padding:12px 0}
+.gp-faq:last-child{border-bottom:none;padding-bottom:0}
+.gp-faq summary{cursor:pointer;font-size:15px;font-weight:700;color:var(--ink);list-style:none;padding-right:22px;position:relative}
+.gp-faq summary::-webkit-details-marker{display:none}
+.gp-faq summary:after{content:'+';position:absolute;right:0;top:0;font-size:18px;color:var(--accent);font-weight:700}
+.gp-faq[open] summary:after{content:'−'}
+.gp-faq p{margin:10px 0 0;font-size:14px;line-height:1.72;color:#334455}
+
+.gp-related-grid,.gp-hub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.gp-related-card,.guide-card{display:block;background:#f8fafc;border:1px solid var(--line);border-radius:8px;padding:18px 20px;text-decoration:none;transition:all .2s}
+.gp-related-card:hover,.guide-card:hover{border-color:var(--accent);box-shadow:var(--shadow-hover);transform:translateY(-2px)}
+.gc-cat{font-size:11px;font-weight:800;letter-spacing:1.2px;color:var(--accent);text-transform:uppercase;margin-bottom:8px}
+.guide-card h3{font-size:15.5px;color:var(--primary-dark);margin:0 0 8px;line-height:1.4}
+.guide-card p{font-size:13px;color:var(--muted);line-height:1.6;margin:0 0 12px}
+.gc-cta{font-size:13px;font-weight:700;color:var(--accent)}
+.gp-related-card{font-size:14px;font-weight:700;color:var(--primary-dark)}
+
+.gp-next{background:linear-gradient(135deg,#0d4a7a 0%,#083152 100%);border-color:transparent;color:#e6f0f8}
+.gp-next h2{color:#fff;border-bottom-color:rgba(255,255,255,.2)}
+.gp-next p{color:#d5e6f3}
+.gp-next strong{color:#fff}
+
+.cat-table-wrap{overflow-x:auto}
+.cat-table th:nth-child(1),.cat-table td:nth-child(1){width:70px;text-align:center}
+.cat-table td img{width:56px;height:56px;object-fit:contain;border:1px solid var(--line);border-radius:6px;background:#fff}
+.cat-table .c-id{font-size:12px;color:var(--muted)}
+.cat-table .c-num{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;font-weight:700;color:var(--primary-dark);white-space:nowrap}
+.cat-table .c-price{font-weight:700;color:var(--accent-dark);white-space:nowrap}
+.cat-table .c-wa{display:inline-block;padding:5px 10px;border-radius:5px;background:#25d366;color:#fff!important;text-decoration:none!important;font-size:12px;font-weight:700;white-space:nowrap}
+.cat-table .c-wa:hover{background:#1eb455}
+
+@media(max-width:640px){
+  .gp-sec{padding:20px 18px}
+  .gp-convert .btn{flex:1 1 100%}
+  .gp-sec table{font-size:12px;display:block;overflow-x:auto;white-space:nowrap}
+}

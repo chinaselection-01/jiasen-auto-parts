@@ -57,7 +57,15 @@ function bindEvents() {
 
   document.getElementById('brandFilter').addEventListener('change', e => { state.brand = e.target.value; render(); });
   document.getElementById('sortSelect').addEventListener('change', e => { state.sort = e.target.value; render(); });
-  document.getElementById('searchInput').addEventListener('input', e => { state.search = e.target.value.toLowerCase(); render(); });
+  const searchEl = document.getElementById('searchInput');
+  searchEl.addEventListener('input', e => { state.search = e.target.value.toLowerCase(); render(); });
+  // Support ?q=<term> from WebSite SearchAction / external links
+  const qParam = new URLSearchParams(window.location.search).get('q');
+  if (qParam) {
+    searchEl.value = qParam;
+    state.search = qParam.trim().toLowerCase();
+    render();
+  }
 
   document.getElementById('searchToggle').addEventListener('click', () => {
     document.getElementById('products').scrollIntoView({behavior:'smooth'});

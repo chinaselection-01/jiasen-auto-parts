@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Inject GEO/SEO structure into home index.html (idempotent).
+
+- Head meta + 4 JSON-LD blocks (Organization, WebSite, FAQPage, BreadcrumbList)
+- Quick answer at top of Hero + conversion buttons right after
+- Internal links to catalog.html, guides/index.html, KW-001 landing page
+- 5 FAQs whose visible text is generated from the SAME data as FAQPage JSON-LD
+"""
+import json, os, html, re, urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE = 'https://chinaselection-01.github.io/jiasen-auto-parts/'
+WA = 'https://wa.me/8615290427751?text=' + urllib.parse.quote(
+     'Hi, I need heavy truck transmission parts. Please send your catalog and quotation.', safe='')
+WA_DISPLAY = '+86 152 9042 7751'
+QUICK = ('Zhengzhou Jiasen Auto Parts Co., Ltd. (brand JIASEN) is a China-based export supplier of '
+         'OEM-numbered heavy truck transmission replacement parts, sourcing through a partner factory '
+         'in Shiyan, Hubei. The catalog lists 53 parts across 9 categories and 7 brands including ZF, '
+         'Eaton, Volvo and WABCO. Send your OEM part number, quantity and destination port for a quotation.')
+
+FAQS = [
+    ('What heavy truck transmission parts does JIASEN supply?',
+     'JIASEN lists 53 OEM-numbered replacement parts across 9 categories: gears and shafts, synchronizers, bearings, valves and control, sensors and electrical, seals and gaskets, housings and covers, oil pump and PTO, and repair kits. Brands covered include ZF, Eaton, Volvo, WABCO, Dongfeng, Voith and Winner.'),
+    ('Is Zhengzhou Jiasen Auto Parts the original manufacturer?',
+     'No. Zhengzhou Jiasen Auto Parts Co., Ltd. is an independent export supplier based in Zhengzhou, Henan, China. Parts are sourced through a partner factory in Shiyan, Hubei. We do not describe ourselves as the original equipment manufacturer.'),
+    ('Are the unit prices shown on the site FOB prices?',
+     'No. Unit prices in the catalog are indicative reference figures converted from domestic listing prices. They are not FOB or CIF offers. We issue a formal quotation after confirming the exact OEM part number, quantity and destination port.'),
+    ('How do I get an accurate quotation?',
+     'Send the OEM part number printed on the part or gearbox housing, the quantity you need, and your destination port. If the number is not legible, send clear photos of the part and the gearbox model. We verify the part number before quoting and reply within 12 hours.'),
+    ('Can I combine different brands and part categories in one order?',
+     'Yes. Orders can combine items across all 9 categories and 7 brands, and we consolidate them into a single shipment by sea, air or express. Payment terms are T/T or L/C, with commercial invoice, packing list and transport document provided.')
+]
+
+ORG = {
+    '@type': 'Organization', '@id': BASE + '#organization',
+    'name': 'Zhengzhou Jiasen Auto Parts Co., Ltd.', 'alternateName': 'JIASEN', 'url': BASE,
+    'description': 'Export supplier of heavy truck transmission replacement parts, sourcing from a partner factory in Shiyan, Hubei, China.',
+    'address': {'@type': 'PostalAddress', 'addressLocality': 'Zhengzhou',
+                'addressRegion': 'Henan', 'addressCountry': 'CN'}
+}
+WEBSITE = {
+    '@type': 'WebSite', '@id': BASE + '#website', 'name': 'JIASEN — Heavy Truck Transmission Parts',
+    'url': BASE, 'publisher': {'@id': BASE + '#organization'}, 'inLanguage': 'en',
+    'potentialAction': {'@type': 'SearchAction',
+                        'target': BASE + '?q={search_term_string}',
+                        'query-input': 'required name=search_term_string'}
+}
+FAQ_LD = {'@type': 'FAQPage', '@id': BASE + '#faq',
+          'mainEntity': [{'@type': 'Question', 'name': q,
+                          'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQS]}
+CRUMB = {'@type': 'BreadcrumbList', '@id': BASE + '#breadcrumb',
+         'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': BASE}]}
+LD = '\n'.join('<script type="application/ld+json">\n%s\n</script>' %
+               json.dumps(b, ensure_ascii=False, indent=2)
+               for b in [ORG, WEBSITE, FAQ_LD, CRUMB])
+
+p = os.path.join(ROOT, 'index.html')
+s = open(p, encoding='utf-8').read()
+
+# Strip any previous injected blocks for idempotency
+s = re.sub(r'<!-- GEO:START -->[\s\S]*?<!-- GEO:END -->\n?', '', s)
+s = re.sub(r'<!-- GEO-FAQ:START -->[\s\S]*?<!-- GEO-FAQ:END -->\n?', '', s)
+s = re.sub(r'<!-- GEO-NAV:START -->[\s\S]*?<!-- GEO-NAV:END -->', '', s)
+s = re.sub(r'<!-- GEO-FOOT:START -->[\s\S]*?<!-- GEO-FOOT:END -->', '', s)
+# Remove previously injected links/buttons so re-running stays idempotent
+s = s.replace('      <a href="catalog.html">Full Catalog</a>\n      <a href="guides/index.html">Buyer\'s Guides</a>\n', '')
+s = s.replace('<a href="catalog.html">Static Catalog</a><a href="guides/index.html">Buyer\'s Guides</a>', '')
+s = s.replace('<a href="' + WA + '" class="btn btn-wa btn-lg" target="_blank" rel="noopener">WhatsApp ' + WA_DISPLAY + '</a>\n', '')
+s = s.replace('<a href="https://wa.me/8615290427751?text=Hi, I need heavy truck transmission parts. Please send your catalog and quotation." class="btn btn-wa btn-lg" target="_blank" rel="noopener">WhatsApp ' + WA_DISPLAY + '</a>\n', '')
+
+# 1) Head meta + 4 JSON-LD
+head_add = '''<!-- GEO:START -->
+<meta name="keywords" content="heavy truck transmission parts supplier, ZF gearbox spare parts, Eaton transmission parts, OEM number parts, synchronizer, valve block, China exporter">
+<meta name="robots" content="index, follow">
+<meta property="og:url" content="''' + BASE + '''">
+<meta property="og:locale" content="en_US">
+<link rel="stylesheet" href="guides/guides.css">
+''' + LD + '''
+<!-- GEO:END -->
+'''
+s = s.replace('<link rel="stylesheet" href="styles.css">\n',
+              '<link rel="stylesheet" href="styles.css">\n' + head_add, 1)
+
+# 2) Quick answer + conversion right after hero badge
+quick_block = '''      <!-- GEO-NAV:START -->
+      <div class="hero-quick"><strong>Quick answer:</strong> ''' + html.escape(QUICK) + '''</div>
+      <!-- GEO-NAV:END -->
+'''
+s = s.replace('<div class="hero-badge">',
+              quick_block + '      <div class="hero-badge">', 1)
+s = s.replace('<a href="#contact" class="btn btn-ghost btn-lg">Request a Quote</a>',
+              '<a href="#contact" class="btn btn-ghost btn-lg">Request a Quote</a>\n        <a href="' + WA +
+              '" class="btn btn-wa btn-lg" target="_blank" rel="noopener">WhatsApp ' + WA_DISPLAY + '</a>', 1)
+# nav links
+s = s.replace('<a href="#products">Products</a>\n      <a href="#categories">Categories</a>',
+              '<a href="#products">Products</a>\n      <a href="catalog.html">Full Catalog</a>\n      <a href="guides/index.html">Buyer\'s Guides</a>\n      <a href="#categories">Categories</a>', 1)
+# footer links
+s = s.replace('<a href="#products">All Products</a><a href="#categories">Categories</a>',
+              '<a href="#products">All Products</a><a href="catalog.html">Static Catalog</a><a href="guides/index.html">Buyer\'s Guides</a><a href="#categories">Categories</a>', 1)
+
+# 3) FAQ + related guides section before contact
+faq_html = '\n'.join('<details class="gp-faq"><summary>%s</summary><p>%s</p></details>' %
+                     (html.escape(q), html.escape(a)) for q, a in FAQS)
+faq_block = '''<!-- GEO-FAQ:START -->
+<!-- ============ FAQ & BUYER GUIDES ============ -->
+<section class="faq-section" id="faq">
+  <div class="container">
+    <div class="section-head center"><div><h2>Frequently Asked Questions</h2><p>Straight answers before you send an inquiry</p></div></div>
+    <div class="faq-box">
+''' + faq_html + '''
+    </div>
+  </div>
+</section>
+
+<section class="guides-section">
+  <div class="container">
+    <div class="section-head center"><div><h2>Buyer's Guides &amp; Full Catalog</h2><p>OEM part numbers, quotation checklists and export basics</p></div></div>
+    <div class="gp-related-grid" style="max-width:960px;margin:0 auto">
+      <a class="guide-card" href="guides/zf-transmission-parts-supplier.html"><div class="gc-cat">ZF PARTS · P0 GUIDE</div><h3>ZF Transmission Parts Supplier in China</h3><p>41 ZF-numbered parts, how to verify an OEM part number, and what a complete quotation should include.</p><span class="gc-cta">Read guide →</span></a>
+      <a class="guide-card" href="catalog.html"><div class="gc-cat">STATIC OEM CATALOG</div><h3>All 53 OEM-Numbered Parts</h3><p>Complete part-number table across 9 categories and 7 brands, with one-click WhatsApp inquiry per part.</p><span class="gc-cta">View catalog →</span></a>
+      <a class="guide-card" href="guides/index.html"><div class="gc-cat">BUYER'S GUIDES HUB</div><h3>All Sourcing Guides</h3><p>Practical B2B guides for verifying part numbers, comparing quotes and shipping transmission parts.</p><span class="gc-cta">Browse guides →</span></a>
+    </div>
+  </div>
+</section>
+<!-- GEO-FAQ:END -->
+
+'''
+s = s.replace('<!-- ============ CONTACT / INQUIRY ============ -->',
+              faq_block + '<!-- ============ CONTACT / INQUIRY ============ -->', 1)
+
+# Normalize whitespace left by repeated injections (makes this script idempotent)
+s = re.sub(r'(?m)^[ \t]+$', '', s)
+s = re.sub(r'\n{4,}', '\n\n\n', s)
+s = re.sub(r'[ \t]+</div>', '</div>', s)
+
+open(p, 'w', encoding='utf-8').write(s)
+print('patched index.html:', len(s), 'bytes,', len(FAQS), 'FAQs')
