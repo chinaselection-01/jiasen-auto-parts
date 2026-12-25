@@ -1,6 +1,5 @@
 /* ============ STATE ============ */
 const state = { cat: '', brand: '', search: '', sort: 'default' };
-const WA_NUMBER = '8615290427751';
 const INQUIRY_EMAIL = 'kckczh@gmail.com';
 
 const CAT_ICONS = {
@@ -79,11 +78,6 @@ function bindEvents() {
     window.location.href = `mailto:${INQUIRY_EMAIL}?subject=${subject}&body=${encodeURIComponent(text)}`;
   });
 
-  document.getElementById('waInquiryBtn').addEventListener('click', () => {
-    const text = buildInquiryText();
-    window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-  });
-
   document.getElementById('copyInquiryBtn').addEventListener('click', async e => {
     const btn = e.currentTarget;
     const text = buildInquiryText();
@@ -99,7 +93,7 @@ function bindEvents() {
     }
     const old = btn.textContent;
     btn.textContent = '✓ Copied';
-    document.getElementById('formHint').textContent = 'Inquiry copied — paste it into your email or WhatsApp message.';
+    document.getElementById('formHint').textContent = 'Inquiry copied — paste it into your email.';
     setTimeout(() => { btn.textContent = old; }, 2200);
   });
 
@@ -185,8 +179,6 @@ function openModal(id) {
   document.getElementById('modalModel').textContent = p.model;
   document.getElementById('modalPrice').innerHTML = `<strong>$${p.usd.toFixed(2)}</strong> <span>Indicative unit price · ${p.brand.toUpperCase()}</span>`;
   document.getElementById('modalInqBtn').dataset.id = id;
-  const waText = `Hello JIASEN, I am interested in ${p.en} (Part No. ${p.model}). Could you please send me a quotation?`;
-  document.getElementById('modalWaBtn').href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(waText)}`;
   const modal = document.getElementById('productModal');
   modal.classList.add('open');
   modal.setAttribute('aria-hidden', 'false');

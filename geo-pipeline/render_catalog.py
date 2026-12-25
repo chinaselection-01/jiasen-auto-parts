@@ -4,12 +4,15 @@ import json, os, html, urllib.parse, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://chinaselection-01.github.io/jiasen-auto-parts/'
-WA_NUM = '8615290427751'
+TEL_DISPLAY = '+86 152 9042 7751'
+TEL_HREF = 'tel:+8615290427751'
+CONTACT_EMAIL = 'kckczh@gmail.com'
 TODAY = datetime.date.today().isoformat()
 p = json.load(open(os.path.join(ROOT, 'products.json'), encoding='utf-8'))
 
-def wa(text):
-    return 'https://wa.me/%s?text=%s' % (WA_NUM, urllib.parse.quote(text, safe=''))
+def mail(text, subject='Product Inquiry - JIASEN'):
+    return 'mailto:%s?subject=%s&body=%s' % (CONTACT_EMAIL,
+           urllib.parse.quote(subject, safe=''), urllib.parse.quote(text, safe=''))
 
 rows = []
 items_ld = []
@@ -23,11 +26,12 @@ for x in p:
       <td>%s</td>
       <td>%s</td>
       <td class="c-price">$%.2f</td>
-      <td><a class="c-wa" href="%s" target="_blank" rel="noopener">Inquire</a></td>
+      <td><a class="c-wa" href="%s">Inquire</a></td>
     </tr>''' % (html.escape(x['id']), html.escape(x['img']), html.escape(x['brand']), html.escape(x['en']),
                 html.escape(str(x['model'])), html.escape(x['id']),
                 html.escape(str(x['model'])), html.escape(x['en']),
-                html.escape(x['brand']), html.escape(x['cat']), x['usd'], wa(q)))
+                html.escape(x['brand']), html.escape(x['cat']), x['usd'],
+                mail(q, 'Part Inquiry - %s' % x['model'])))
     items_ld.append({
         '@type': 'ListItem', 'position': len(items_ld) + 1,
         'name': '%s %s — Part No. %s' % (x['brand'], x['en'], x['model']),
@@ -67,12 +71,12 @@ out = '''<!DOCTYPE html>
 <body>
 <div class="topbar"><div class="container topbar-inner">
   <span class="tb-welcome">Heavy Truck Transmission Parts — Sourced from Shiyan, China</span>
-  <div class="tb-links"><a href="%(wa_gen)s">WhatsApp +86 152 9042 7751</a><span class="tb-sep">|</span><a href="index.html">Main Site</a></div>
+  <div class="tb-links"><a href="%(tel)s">Tel %(tel_display)s</a><span class="tb-sep">|</span><a href="index.html">Main Site</a></div>
 </div></div>
 <header class="site-header"><div class="container header-inner">
   <a href="index.html" class="brand"><span class="brand-mark">JIA<span>S</span>EN</span><span class="brand-sub">TRANSMISSION PARTS</span></a>
   <nav class="main-nav"><a href="index.html">Products</a><a href="catalog.html">Full Catalog</a><a href="guides/index.html">Buyer's Guides</a><a href="index.html#contact">Contact</a></nav>
-  <div class="header-actions"><a href="%(wa_gen)s" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a></div>
+  <div class="header-actions"><a href="%(mail_gen)s" class="btn btn-wa">Email Inquiry</a></div>
 </div></header>
 
 <main class="gp-main"><div class="container gp-wrap">
@@ -80,11 +84,11 @@ out = '''<!DOCTYPE html>
   <div class="gp-eyebrow">STATIC OEM CATALOG · 53 PARTS</div>
   <h1>Full Product Catalog — Heavy Truck Transmission Parts</h1>
   <div class="gp-quick"><strong>Quick answer:</strong> JIASEN lists 53 OEM-numbered heavy truck transmission replacement parts across 9 categories and 7 brands (ZF, Eaton, Volvo, WABCO, Dongfeng, Voith, Winner), sourced through a partner factory in Shiyan, China. Send the OEM part number, quantity and destination port for a formal quotation.</div>
-  <div class="gp-convert"><a href="%(wa_gen)s" class="btn btn-wa btn-lg" target="_blank" rel="noopener">Ask on WhatsApp →</a><a href="guides/zf-transmission-parts-supplier.html" class="btn btn-primary btn-lg">ZF Parts Buyer's Guide</a><a href="guides/index.html" class="btn btn-outline btn-lg">All Buyer's Guides</a></div>
+  <div class="gp-convert"><a href="%(mail_gen)s" class="btn btn-wa btn-lg">Email Inquiry →</a><a href="%(tel)s" class="btn btn-outline btn-lg">Call %(tel_display)s</a><a href="guides/zf-transmission-parts-supplier.html" class="btn btn-primary btn-lg">ZF Parts Buyer's Guide</a></div>
 
   <section class="gp-sec">
     <h2>All 53 OEM-Numbered Parts</h2>
-    <p>Indicative unit prices are converted from domestic listing prices for reference only — not FOB or CIF offers. Confirm the exact part number, quantity and destination port to receive a binding quotation. <strong>Part No.</strong> is the primary identifier; if you are unsure of your number, send photos and the gearbox model on WhatsApp.</p>
+    <p>Indicative unit prices are converted from domestic listing prices for reference only — not FOB or CIF offers. Confirm the exact part number, quantity and destination port to receive a binding quotation. <strong>Part No.</strong> is the primary identifier; if you are unsure of your number, send photos and the gearbox model by email.</p>
     <div class="cat-table-wrap">
     <table class="cat-table"><thead><tr><th>Image</th><th>ID</th><th>Part No.</th><th>Description</th><th>Brand</th><th>Category</th><th>Indicative USD</th><th>Inquiry</th></tr></thead>
     <tbody>
@@ -96,13 +100,15 @@ out = '''<!DOCTYPE html>
 <footer class="site-footer"><div class="container footer-inner">
   <div class="footer-brand"><span class="brand-mark">JIA<span>S</span>EN</span><p>Reliable heavy truck transmission parts, sourced direct and shipped worldwide.</p></div>
   <div class="footer-col"><h4>Explore</h4><a href="index.html">All Products</a><a href="catalog.html">Static Catalog</a><a href="guides/index.html">Buyer's Guides</a><a href="index.html#contact">Contact</a></div>
-  <div class="footer-col"><h4>Contact</h4><a href="%(wa_gen)s" target="_blank" rel="noopener">WhatsApp +86 152 9042 7751</a><span>Zhengzhou Jiasen Auto Parts Co., Ltd.</span></div>
+  <div class="footer-col"><h4>Contact</h4><a href="mailto:%(email)s">%(email)s</a><a href="%(tel)s">Tel %(tel_display)s</a><span>Zhengzhou Jiasen Auto Parts Co., Ltd.</span></div>
 </div><div class="container footer-bottom"><span>© 2026 Zhengzhou Jiasen Auto Parts Co., Ltd. All rights reserved.</span><span>Products &amp; images sourced from partner factory in Shiyan, China.</span></div></footer>
-<a href="%(wa_gen)s" class="float-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">↗</a>
+<a href="%(tel)s" class="float-wa" aria-label="Call us">☎</a>
+<a href="mailto:%(email)s" class="float-wa float-wx" aria-label="Email us" style="background:var(--primary);box-shadow:0 6px 24px rgba(13,74,122,.35)">✉</a>
 </body>
 </html>
 ''' % dict(base=BASE + 'catalog.html', ld=ld, rows='\n'.join(rows),
-           wa_gen=wa('Hi, I need heavy truck transmission parts. Please send your catalog and quotation.'))
+           email=CONTACT_EMAIL, tel=TEL_HREF, tel_display=TEL_DISPLAY,
+           mail_gen=mail('Hi, I need heavy truck transmission parts. Please send your catalog and quotation.'))
 
 # fix favicon stray tag
 out = out.replace("rx='12' fill='%230d4a7a'></text>", "rx='12' fill='%230d4a7a'>")

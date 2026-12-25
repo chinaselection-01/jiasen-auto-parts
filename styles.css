@@ -30,8 +30,8 @@ img{max-width:100%;display:block}
 .btn-primary:hover{background:var(--accent-dark);transform:translateY(-1px);box-shadow:0 6px 18px rgba(232,121,31,.35)}
 .btn-outline{border-color:var(--primary);color:var(--primary);background:transparent}
 .btn-outline:hover{background:var(--primary);color:#fff}
-.btn-wa{background:#25d366;color:#fff}
-.btn-wa:hover{background:#1eb455}
+.btn-wa{background:var(--primary);color:#fff}
+.btn-wa:hover{background:var(--primary-light)}
 .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
 .btn-ghost:hover{background:rgba(255,255,255,.22)}
 .icon-btn{width:38px;height:38px;border:1px solid var(--line);border-radius:6px;background:#fff;font-size:20px;cursor:pointer;color:var(--primary);display:flex;align-items:center;justify-content:center}
@@ -212,8 +212,16 @@ img{max-width:100%;display:block}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:18px;display:flex;justify-content:space-between;font-size:12px;gap:16px;flex-wrap:wrap}
 
 /* ============ FLOAT WA ============ */
-.float-wa{position:fixed;right:24px;bottom:24px;width:54px;height:54px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 6px 24px rgba(37,211,102,.4);z-index:90;transition:transform .2s}
+.float-wa{position:fixed;right:24px;bottom:24px;width:54px;height:54px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 6px 24px rgba(232,121,31,.4);z-index:90;transition:transform .2s;text-decoration:none}
 .float-wa:hover{transform:scale(1.08)}
+/* WeChat QR in contact section */
+.wechat-box{display:flex;align-items:center;gap:14px;margin-top:18px;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:10px;max-width:300px}
+.wechat-box img{width:92px;height:92px;object-fit:contain;border:1px solid var(--line);border-radius:6px}
+.wechat-box .wc-txt small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:3px}
+.wechat-box .wc-txt strong{display:block;font-size:14px;color:var(--ink)}
+.wechat-box .wc-txt span{display:block;font-size:12px;color:var(--muted);margin-top:3px;line-height:1.45}
+.float-wx{position:fixed;right:24px;bottom:88px;width:54px;height:54px;border-radius:50%;background:#07c160;color:#fff;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 6px 24px rgba(7,193,96,.35);z-index:90;transition:transform .2s;text-decoration:none}
+.float-wx:hover{transform:scale(1.08)}
 
 /* ============ PRODUCT MODAL ============ */
 .modal-backdrop{position:fixed;inset:0;background:rgba(8,24,40,.68);z-index:200;display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(3px)}

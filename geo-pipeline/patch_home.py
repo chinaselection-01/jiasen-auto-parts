@@ -10,9 +10,9 @@ import json, os, html, re, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://chinaselection-01.github.io/jiasen-auto-parts/'
-WA = 'https://wa.me/8615290427751?text=' + urllib.parse.quote(
-     'Hi, I need heavy truck transmission parts. Please send your catalog and quotation.', safe='')
-WA_DISPLAY = '+86 152 9042 7751'
+TEL_DISPLAY = '+86 152 9042 7751'
+TEL_HREF = 'tel:+8615290427751'
+CONTACT_EMAIL = 'kckczh@gmail.com'
 QUICK = ('Zhengzhou Jiasen Auto Parts Co., Ltd. (brand JIASEN) is a China-based export supplier of '
          'OEM-numbered heavy truck transmission replacement parts, sourcing through a partner factory '
          'in Shiyan, Hubei. The catalog lists 53 parts across 9 categories and 7 brands including ZF, '
@@ -66,8 +66,9 @@ s = re.sub(r'<!-- GEO-FOOT:START -->[\s\S]*?<!-- GEO-FOOT:END -->', '', s)
 # Remove previously injected links/buttons so re-running stays idempotent
 s = s.replace('      <a href="catalog.html">Full Catalog</a>\n      <a href="guides/index.html">Buyer\'s Guides</a>\n', '')
 s = s.replace('<a href="catalog.html">Static Catalog</a><a href="guides/index.html">Buyer\'s Guides</a>', '')
-s = s.replace('<a href="' + WA + '" class="btn btn-wa btn-lg" target="_blank" rel="noopener">WhatsApp ' + WA_DISPLAY + '</a>\n', '')
-s = s.replace('<a href="https://wa.me/8615290427751?text=Hi, I need heavy truck transmission parts. Please send your catalog and quotation." class="btn btn-wa btn-lg" target="_blank" rel="noopener">WhatsApp ' + WA_DISPLAY + '</a>\n', '')
+s = s.replace('<a href="' + TEL_HREF + '" class="btn btn-wa btn-lg">Call ' + TEL_DISPLAY + '</a>\n', '')
+s = s.replace('<a href="tel:+8615290427751" class="btn btn-wa btn-lg" target="_blank" rel="noopener">Call ' + TEL_DISPLAY + '</a>\n', '')
+s = s.replace('<a href="https://wa.me/8615290427751?text=Hi, I need heavy truck transmission parts. Please send your catalog and quotation." class="btn btn-wa btn-lg" target="_blank" rel="noopener">WhatsApp ' + TEL_DISPLAY + '</a>\n', '')
 
 # 1) Head meta + 4 JSON-LD
 head_add = '''<!-- GEO:START -->
@@ -90,8 +91,8 @@ quick_block = '''      <!-- GEO-NAV:START -->
 s = s.replace('<div class="hero-badge">',
               quick_block + '      <div class="hero-badge">', 1)
 s = s.replace('<a href="#contact" class="btn btn-ghost btn-lg">Request a Quote</a>',
-              '<a href="#contact" class="btn btn-ghost btn-lg">Request a Quote</a>\n        <a href="' + WA +
-              '" class="btn btn-wa btn-lg" target="_blank" rel="noopener">WhatsApp ' + WA_DISPLAY + '</a>', 1)
+              '<a href="#contact" class="btn btn-ghost btn-lg">Request a Quote</a>\n        <a href="' + TEL_HREF +
+              '" class="btn btn-wa btn-lg">Call ' + TEL_DISPLAY + '</a>', 1)
 # nav links
 s = s.replace('<a href="#products">Products</a>\n      <a href="#categories">Categories</a>',
               '<a href="#products">Products</a>\n      <a href="catalog.html">Full Catalog</a>\n      <a href="guides/index.html">Buyer\'s Guides</a>\n      <a href="#categories">Categories</a>', 1)
@@ -118,7 +119,7 @@ faq_block = '''<!-- GEO-FAQ:START -->
     <div class="section-head center"><div><h2>Buyer's Guides &amp; Full Catalog</h2><p>OEM part numbers, quotation checklists and export basics</p></div></div>
     <div class="gp-related-grid" style="max-width:960px;margin:0 auto">
       <a class="guide-card" href="guides/zf-transmission-parts-supplier.html"><div class="gc-cat">ZF PARTS · P0 GUIDE</div><h3>ZF Transmission Parts Supplier in China</h3><p>41 ZF-numbered parts, how to verify an OEM part number, and what a complete quotation should include.</p><span class="gc-cta">Read guide →</span></a>
-      <a class="guide-card" href="catalog.html"><div class="gc-cat">STATIC OEM CATALOG</div><h3>All 53 OEM-Numbered Parts</h3><p>Complete part-number table across 9 categories and 7 brands, with one-click WhatsApp inquiry per part.</p><span class="gc-cta">View catalog →</span></a>
+      <a class="guide-card" href="catalog.html"><div class="gc-cat">STATIC OEM CATALOG</div><h3>All 53 OEM-Numbered Parts</h3><p>Complete part-number table across 9 categories and 7 brands, with one-click email inquiry per part.</p><span class="gc-cta">View catalog →</span></a>
       <a class="guide-card" href="guides/index.html"><div class="gc-cat">BUYER'S GUIDES HUB</div><h3>All Sourcing Guides</h3><p>Practical B2B guides for verifying part numbers, comparing quotes and shipping transmission parts.</p><span class="gc-cta">Browse guides →</span></a>
     </div>
   </div>

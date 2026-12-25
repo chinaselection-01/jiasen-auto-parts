@@ -56,8 +56,8 @@
 .cat-table .c-id{font-size:12px;color:var(--muted)}
 .cat-table .c-num{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;font-weight:700;color:var(--primary-dark);white-space:nowrap}
 .cat-table .c-price{font-weight:700;color:var(--accent-dark);white-space:nowrap}
-.cat-table .c-wa{display:inline-block;padding:5px 10px;border-radius:5px;background:#25d366;color:#fff!important;text-decoration:none!important;font-size:12px;font-weight:700;white-space:nowrap}
-.cat-table .c-wa:hover{background:#1eb455}
+.cat-table .c-wa{display:inline-block;padding:5px 10px;border-radius:5px;background:#0d4a7a;color:#fff!important;text-decoration:none!important;font-size:12px;font-weight:700;white-space:nowrap}
+.cat-table .c-wa:hover{background:#1667a8}
 
 @media(max-width:640px){
   .gp-sec{padding:20px 18px}

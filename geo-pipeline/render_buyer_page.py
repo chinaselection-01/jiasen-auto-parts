@@ -11,8 +11,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PIPELINE = os.path.join(ROOT, 'geo-pipeline')
 PAGES_DIR = os.path.join(PIPELINE, 'pages')
 BASE = 'https://chinaselection-01.github.io/jiasen-auto-parts/'
-WA_NUM = '8615290427751'
-WA_DISPLAY = '+86 152 9042 7751'
+TEL_DISPLAY = '+86 152 9042 7751'
+TEL_HREF = 'tel:+8615290427751'
 # Temporary contact email provided by the company (personal Gmail of kun cheng zhou).
 CONTACT_EMAIL = 'kckczh@gmail.com'
 TODAY = datetime.date.today().isoformat()
@@ -123,8 +123,11 @@ def validate(d, all_slugs):
     return wc
 
 
-def wa_link(text):
-    return 'https://wa.me/%s?text=%s' % (WA_NUM, urllib_quote(text))
+def mail_link(text, subject='Product Inquiry - JIASEN'):
+    if not CONTACT_EMAIL:
+        return '../index.html#contact'
+    return 'mailto:%s?subject=%s&body=%s' % (CONTACT_EMAIL,
+           urllib_quote(subject), urllib_quote(text))
 
 
 def urllib_quote(s):
@@ -182,9 +185,9 @@ def render(d):
     related_html = '\n'.join(
         '<a class="gp-related-card" href="%s">%s →</a>' %
         (html.escape(rel_href(x['href'])), html.escape(x['label'])) for x in d['related'])
-    wa = wa_link(d['wa_text'])
     mailto = ('mailto:%s?subject=%s&body=%s' % (CONTACT_EMAIL,
               urllib_quote(d['mail_subject']), urllib_quote(d['mail_body']))) if CONTACT_EMAIL else '../index.html#contact'
+    mail_gen = mail_link(d['wa_text'])
     # FAQ visible text matches FAQPage JSON-LD word for word (rendered inside details above)
     return '''<!DOCTYPE html>
 <html lang="en">
@@ -210,12 +213,12 @@ def render(d):
 <body>
 <div class="topbar"><div class="container topbar-inner">
   <span class="tb-welcome">Heavy Truck Transmission Parts — Sourced from Shiyan, China</span>
-  <div class="tb-links"><a href="%(wa)s">WhatsApp %(wa_display)s</a><span class="tb-sep">|</span><a href="../index.html">Main Catalog</a></div>
+  <div class="tb-links"><a href="%(tel)s">Tel %(tel_display)s</a><span class="tb-sep">|</span><a href="../index.html">Main Catalog</a></div>
 </div></div>
 <header class="site-header"><div class="container header-inner">
   <a href="../index.html" class="brand"><span class="brand-mark">JIA<span>S</span>EN</span><span class="brand-sub">TRANSMISSION PARTS</span></a>
   <nav class="main-nav"><a href="../index.html">Products</a><a href="../catalog.html">Full Catalog</a><a href="index.html">Buyer's Guides</a><a href="../index.html#contact">Contact</a></nav>
-  <div class="header-actions"><a href="%(wa)s" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a></div>
+  <div class="header-actions"><a href="%(mailto)s" class="btn btn-wa">Email Inquiry</a></div>
 </div></header>
 
 <main class="gp-main">
@@ -229,9 +232,9 @@ def render(d):
   </div>
 
   <div class="gp-convert">
-    <a href="%(wa)s" class="btn btn-wa btn-lg" target="_blank" rel="noopener">Ask on WhatsApp →</a>
-    <a href="%(mailto)s" class="btn btn-primary btn-lg">Send Inquiry by Email</a>
-    <a href="../catalog.html" class="btn btn-outline btn-lg">View 53-Part Catalog</a>
+    <a href="%(mailto)s" class="btn btn-wa btn-lg">Send Inquiry by Email →</a>
+    <a href="%(tel)s" class="btn btn-outline btn-lg">Call %(tel_display)s</a>
+    <a href="../catalog.html" class="btn btn-primary btn-lg">View 53-Part Catalog</a>
   </div>
 
   %(sections)s
@@ -250,7 +253,8 @@ def render(d):
     <h2>Next Step — Get a Quotation</h2>
     <p>Send us four things and we will reply within 12 hours: <strong>(1) OEM part number</strong>, <strong>(2) quantity</strong>, <strong>(3) destination port</strong>, and <strong>(4) preferred shipping method</strong>. If you are unsure of the part number, send clear photos of the part and the gearbox model instead.</p>
     <div class="gp-convert">
-      <a href="%(wa)s" class="btn btn-wa btn-lg" target="_blank" rel="noopener">WhatsApp +86 152 9042 7751 →</a>
+      <a href="%(mailto)s" class="btn btn-wa btn-lg">Send Inquiry by Email →</a>
+      <a href="%(tel)s" class="btn btn-outline btn-lg">Call %(tel_display)s</a>
       <a href="../index.html#contact" class="btn btn-primary btn-lg">Open Inquiry Form</a>
     </div>
   </section>
@@ -260,15 +264,17 @@ def render(d):
 <footer class="site-footer"><div class="container footer-inner">
   <div class="footer-brand"><span class="brand-mark">JIA<span>S</span>EN</span><p>Reliable heavy truck transmission parts, sourced direct and shipped worldwide.</p></div>
   <div class="footer-col"><h4>Explore</h4><a href="../index.html">All Products</a><a href="../catalog.html">Static Catalog</a><a href="index.html">Buyer's Guides</a><a href="../index.html#contact">Contact</a></div>
-  <div class="footer-col"><h4>Contact</h4><a href="%(wa)s" target="_blank" rel="noopener">WhatsApp %(wa_display)s</a><span>Zhengzhou Jiasen Auto Parts Co., Ltd.</span></div>
+  <div class="footer-col"><h4>Contact</h4><a href="mailto:%(email)s">%(email)s</a><a href="%(tel)s">Tel %(tel_display)s</a><span>Zhengzhou Jiasen Auto Parts Co., Ltd.</span></div>
 </div><div class="container footer-bottom"><span>© 2026 Zhengzhou Jiasen Auto Parts Co., Ltd. All rights reserved.</span><span>Products &amp; images sourced from partner factory in Shiyan, China.</span></div></footer>
-<a href="%(wa)s" class="float-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">↗</a>
+<a href="%(tel)s" class="float-wa" aria-label="Call us">☎</a>
+<a href="mailto:%(email)s" class="float-wa float-wx" aria-label="Email us" style="background:var(--primary);box-shadow:0 6px 24px rgba(13,74,122,.35)">✉</a>
 </body>
 </html>
 ''' % dict(title=html.escape(d['title']), desc=html.escape(d['desc']),
            keywords=html.escape(d['keywords']), url=page_url, ld=ld,
            id=html.escape(d['id']), cluster=html.escape(d['cluster']),
-           quick=d['quick_answer'], wa=wa, mailto=mailto, wa_display=WA_DISPLAY,
+           quick=d['quick_answer'], mailto=mailto, mail_gen=mail_gen,
+           email=CONTACT_EMAIL, tel=TEL_HREF, tel_display=TEL_DISPLAY,
            sections=sections_html, related=related_html, faq=faq_html)
 
 
@@ -369,19 +375,19 @@ def rebuild_hub():
 <body>
 <div class="topbar"><div class="container topbar-inner">
   <span class="tb-welcome">Heavy Truck Transmission Parts — Sourced from Shiyan, China</span>
-  <div class="tb-links"><a href="%(wa)s">WhatsApp %(wa_display)s</a><span class="tb-sep">|</span><a href="../index.html">Main Catalog</a></div>
+  <div class="tb-links"><a href="%(tel)s">Tel %(tel_display)s</a><span class="tb-sep">|</span><a href="../index.html">Main Catalog</a></div>
 </div></div>
 <header class="site-header"><div class="container header-inner">
   <a href="../index.html" class="brand"><span class="brand-mark">JIA<span>S</span>EN</span><span class="brand-sub">TRANSMISSION PARTS</span></a>
   <nav class="main-nav"><a href="../index.html">Products</a><a href="../catalog.html">Full Catalog</a><a href="index.html">Buyer's Guides</a><a href="../index.html#contact">Contact</a></nav>
-  <div class="header-actions"><a href="%(wa)s" class="btn btn-wa" target="_blank" rel="noopener">WhatsApp</a></div>
+  <div class="header-actions"><a href="%(mailto)s" class="btn btn-wa">Email Inquiry</a></div>
 </div></header>
 <main class="gp-main"><div class="container gp-wrap">
   <nav class="gp-crumb"><a href="../index.html">Home</a> / <span>Buyer's Guides</span></nav>
   <div class="gp-eyebrow">SOURCING KNOWLEDGE · B2B</div>
   <h1>Buyer's Guides for Heavy Truck Transmission Parts</h1>
   <div class="gp-quick"><strong>Quick answer:</strong> Use these guides to verify OEM part numbers, compare Chinese supplier quotations, and plan export shipping for ZF, Eaton, Volvo and WABCO gearbox parts. JIASEN lists 53 OEM-numbered parts and replies within 12 hours.</div>
-  <div class="gp-convert"><a href="%(wa)s" class="btn btn-wa btn-lg" target="_blank" rel="noopener">Ask on WhatsApp →</a><a href="../catalog.html" class="btn btn-primary btn-lg">View 53-Part Catalog</a></div>
+  <div class="gp-convert"><a href="%(mail_gen)s" class="btn btn-wa btn-lg">Email Inquiry →</a><a href="%(tel)s" class="btn btn-outline btn-lg">Call %(tel_display)s</a><a href="../catalog.html" class="btn btn-primary btn-lg">View 53-Part Catalog</a></div>
   <section class="gp-sec"><h2>All Guides</h2><div class="gp-hub-grid">
 %(cards)s
   </div></section>
@@ -389,14 +395,16 @@ def rebuild_hub():
 <footer class="site-footer"><div class="container footer-inner">
   <div class="footer-brand"><span class="brand-mark">JIA<span>S</span>EN</span><p>Reliable heavy truck transmission parts, sourced direct and shipped worldwide.</p></div>
   <div class="footer-col"><h4>Explore</h4><a href="../index.html">All Products</a><a href="../catalog.html">Static Catalog</a><a href="index.html">Buyer's Guides</a><a href="../index.html#contact">Contact</a></div>
-  <div class="footer-col"><h4>Contact</h4><a href="%(wa)s" target="_blank" rel="noopener">WhatsApp %(wa_display)s</a><span>Zhengzhou Jiasen Auto Parts Co., Ltd.</span></div>
+  <div class="footer-col"><h4>Contact</h4><a href="mailto:%(email)s">%(email)s</a><a href="%(tel)s">Tel %(tel_display)s</a><span>Zhengzhou Jiasen Auto Parts Co., Ltd.</span></div>
 </div><div class="container footer-bottom"><span>© 2026 Zhengzhou Jiasen Auto Parts Co., Ltd. All rights reserved.</span><span>Products &amp; images sourced from partner factory in Shiyan, China.</span></div></footer>
-<a href="%(wa)s" class="float-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">↗</a>
+<a href="%(tel)s" class="float-wa" aria-label="Call us">☎</a>
+<a href="mailto:%(email)s" class="float-wa float-wx" aria-label="Email us" style="background:var(--primary);box-shadow:0 6px 24px rgba(13,74,122,.35)">✉</a>
 </body>
 </html>
 ''' % dict(base=BASE, now=now, n=len(pages), list_items=list_items, cards=cards,
-           wa=wa_link('Hi, I need heavy truck transmission parts. Please send your catalog and quotation.'),
-           wa_display=WA_DISPLAY)
+           mail_gen=mail_link('Hi, I need heavy truck transmission parts. Please send your catalog and quotation.'),
+           mailto=mail_link('Hi, I need heavy truck transmission parts. Please send your catalog and quotation.'),
+           email=CONTACT_EMAIL, tel=TEL_HREF, tel_display=TEL_DISPLAY)
     open(os.path.join(ROOT, 'guides', 'index.html'), 'w', encoding='utf-8').write(hub)
 
 
