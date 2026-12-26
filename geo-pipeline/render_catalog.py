@@ -25,12 +25,11 @@ for x in p:
       <td><strong>%s</strong></td>
       <td>%s</td>
       <td>%s</td>
-      <td class="c-price">$%.2f</td>
       <td><a class="c-wa" href="%s">Inquire</a></td>
     </tr>''' % (html.escape(x['id']), html.escape(x['img']), html.escape(x['brand']), html.escape(x['en']),
                 html.escape(str(x['model'])), html.escape(x['id']),
                 html.escape(str(x['model'])), html.escape(x['en']),
-                html.escape(x['brand']), html.escape(x['cat']), x['usd'],
+                html.escape(x['brand']), html.escape(x['cat']),
                 mail(q, 'Part Inquiry - %s' % x['model'])))
     items_ld.append({
         '@type': 'ListItem', 'position': len(items_ld) + 1,
@@ -88,9 +87,9 @@ out = '''<!DOCTYPE html>
 
   <section class="gp-sec">
     <h2>All 53 OEM-Numbered Parts</h2>
-    <p>Indicative unit prices are converted from domestic listing prices for reference only — not FOB or CIF offers. Confirm the exact part number, quantity and destination port to receive a binding quotation. <strong>Part No.</strong> is the primary identifier; if you are unsure of your number, send photos and the gearbox model by email.</p>
+    <p>Prices are quoted on inquiry — we do not publish unit prices online. Send the exact part number, quantity and destination port through the inquiry link on any row to receive a formal quotation within 12 hours. <strong>Part No.</strong> is the primary identifier; if you are unsure of your number, send photos and the gearbox model by email.</p>
     <div class="cat-table-wrap">
-    <table class="cat-table"><thead><tr><th>Image</th><th>ID</th><th>Part No.</th><th>Description</th><th>Brand</th><th>Category</th><th>Indicative USD</th><th>Inquiry</th></tr></thead>
+    <table class="cat-table"><thead><tr><th>Image</th><th>ID</th><th>Part No.</th><th>Description</th><th>Brand</th><th>Category</th><th>Inquiry</th></tr></thead>
     <tbody>
 %(rows)s
     </tbody></table></div>

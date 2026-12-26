@@ -13,7 +13,7 @@
   "sections": [
     {
       "h2": "What ZF Transmission Parts We Supply",
-      "html": "<p>ZF gearboxes are widely used in heavy commercial trucks, and most replacement orders start from a specific OEM part number rather than a generic part name. JIASEN lists <strong>41 ZF-numbered parts</strong> in its online catalog, covering the assemblies that wear first in high-mileage gearboxes: countershafts and main shafts, helical and planetary gears, synchronizer cones and sliding sleeves, bearings, solenoid and proportional valves, speed sensors, gaskets and seals, housings, oil pumps and repair kits.</p><p>The table below shows a selection of ZF parts currently listed. Prices are <strong>indicative unit prices</strong> converted from domestic listing prices for reference only — they are not FOB or CIF offers. A binding price is confirmed against your exact part number, quantity and destination port.</p><table><thead><tr><th>Part No.</th><th>Description</th><th>Category</th><th>Indicative USD</th></tr></thead><tbody><tr><td>1316303033</td><td>Countershaft / Layshaft</td><td>Gears &amp; Shafts</td><td>280.50</td></tr><tr><td>1316302067</td><td>Helical Gear</td><td>Gears &amp; Shafts</td><td>85.00</td></tr><tr><td>1347304031</td><td>Helical Gear</td><td>Gears &amp; Shafts</td><td>529.17</td></tr><tr><td>0091303144</td><td>Helical Gear</td><td>Gears &amp; Shafts</td><td>1,432.33</td></tr><tr><td>1308232011</td><td>Output Shaft</td><td>Gears &amp; Shafts</td><td>2,508.83</td></tr><tr><td>1335303031</td><td>Main Shaft 18/13 Teeth</td><td>Gears &amp; Shafts</td><td>83.33</td></tr><tr><td>1316304159</td><td>Synchronizer Cone Hub</td><td>Synchronizers</td><td>214.17</td></tr><tr><td>1316333034</td><td>Sliding Sleeve</td><td>Synchronizers</td><td>393.83</td></tr><tr><td>1356298016</td><td>Half-Gear Synchronizer Repair Kit</td><td>Synchronizers</td><td>6.67</td></tr><tr><td>0735321106</td><td>Needle Bearing</td><td>Bearings</td><td>46.33</td></tr><tr><td>0501219311</td><td>Valve Block</td><td>Valves &amp; Control</td><td>1,433.33</td></tr><tr><td>0501215837</td><td>Speed Sensor</td><td>Sensors &amp; Electrical</td><td>79.17</td></tr><tr><td>0501217385</td><td>Transmission Oil Pump</td><td>Oil Pump &amp; PTO</td><td>500.00</td></tr></tbody></table><p>Full part list with all 53 items: <a href=\"/catalog.html\">view the static product catalog</a>.</p>"
+      "html": "<p>ZF gearboxes are widely used in heavy commercial trucks, and most replacement orders start from a specific OEM part number rather than a generic part name. JIASEN lists <strong>41 ZF-numbered parts</strong> in its online catalog, covering the assemblies that wear first in high-mileage gearboxes: countershafts and main shafts, helical and planetary gears, synchronizer cones and sliding sleeves, bearings, solenoid and proportional valves, speed sensors, gaskets and seals, housings, oil pumps and repair kits.</p><p>The table below shows a selection of ZF parts currently listed. We do not publish unit prices online — send the exact part number, quantity and destination port to receive a formal quotation within 12 hours.</p><table><thead><tr><th>Part No.</th><th>Description</th><th>Category</th></tr></thead><tbody><tr><td>1316303033</td><td>Countershaft / Layshaft</td><td>Gears &amp; Shafts</td></tr><tr><td>1316302067</td><td>Helical Gear</td><td>Gears &amp; Shafts</td></tr><tr><td>1347304031</td><td>Helical Gear</td><td>Gears &amp; Shafts</td></tr><tr><td>0091303144</td><td>Helical Gear</td><td>Gears &amp; Shafts</td></tr><tr><td>1308232011</td><td>Output Shaft</td><td>Gears &amp; Shafts</td></tr><tr><td>1335303031</td><td>Main Shaft 18/13 Teeth</td><td>Gears &amp; Shafts</td></tr><tr><td>1316304159</td><td>Synchronizer Cone Hub</td><td>Synchronizers</td></tr><tr><td>1316333034</td><td>Sliding Sleeve</td><td>Synchronizers</td></tr><tr><td>1356298016</td><td>Half-Gear Synchronizer Repair Kit</td><td>Synchronizers</td></tr><tr><td>0735321106</td><td>Needle Bearing</td><td>Bearings</td></tr><tr><td>0501219311</td><td>Valve Block</td><td>Valves &amp; Control</td></tr><tr><td>0501215837</td><td>Speed Sensor</td><td>Sensors &amp; Electrical</td></tr><tr><td>0501217385</td><td>Transmission Oil Pump</td><td>Oil Pump &amp; PTO</td></tr></tbody></table><p>Full part list with all 53 items: <a href=\"/catalog.html\">view the static product catalog</a>.</p>"
     },
     {
       "h2": "How to Verify the Correct OEM Part Number Before Ordering",
@@ -42,8 +42,8 @@
       "a": "Start with the stamped number on the removed part or the nameplate / casting number on the gearbox housing. If neither is legible, send clear photos of the part from several angles plus the truck and gearbox model, and we will help confirm the match before quoting."
     },
     {
-      "q": "Are the indicative prices on this site FOB prices?",
-      "a": "No. The unit prices shown in the catalog are indicative reference figures converted from domestic listing prices. They are not FOB or CIF offers. We issue a formal quotation after confirming the exact part number, quantity and destination port."
+      "q": "Do you show prices on the website?",
+      "a": "No. We do not publish prices online. Pricing depends on the exact part number, quantity and destination port, so we issue a formal quotation after you send us those details through the inquiry form, email or phone — normally within 12 hours."
     },
     {
       "q": "Can I mix ZF parts with Eaton, Volvo or WABCO parts in one order?",
@@ -55,8 +55,17 @@
     }
   ],
   "related": [
-    {"label": "Full Static Product Catalog (53 OEM-numbered parts)", "href": "/catalog.html"},
-    {"label": "Buyer's Guides Hub", "href": "/guides/index.html"},
-    {"label": "JIASEN Home", "href": "/"}
+    {
+      "label": "Full Static Product Catalog (53 OEM-numbered parts)",
+      "href": "/catalog.html"
+    },
+    {
+      "label": "Buyer's Guides Hub",
+      "href": "/guides/index.html"
+    },
+    {
+      "label": "JIASEN Home",
+      "href": "/"
+    }
   ]
 }

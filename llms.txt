@@ -10,7 +10,7 @@ JIASEN is the export brand of **Zhengzhou Jiasen Auto Parts Co., Ltd.** (Zhengzh
 - Business model: export supplier backed by a partner factory in Shiyan. We are **not** the owner of the manufacturing plant and do **not** describe ourselves as a manufacturer or "our own factory".
 - Product scope: replacement parts for ZF, Eaton, Volvo, WABCO, Dongfeng, Voith and Winner transmissions — gears & shafts, synchronizers, bearings, valves & control, sensors & electrical, seals & gaskets, housings & covers, oil pump & PTO, repair kits.
 - Online catalog: 53 listed parts across 9 categories and 7 brands, with OEM part numbers.
-- Quotation basis: part number verification before quotation; indicative unit prices shown on the site are reference figures converted from domestic listing prices and are **not** FOB / CIF offers. Formal quotes are issued after confirming part number, quantity and destination port.
+- Quotation basis: no prices are published on the site. Buyers send the OEM part number, quantity and destination port; we verify the part number and reply with a formal quotation (price, lead time, shipping) within 12 hours.
 - Trade terms: T/T or L/C, shipped by sea / air / express worldwide.
 - Contact: Phone +86 152 9042 7751. Email: kckczh@gmail.com (temporary contact address, personal Gmail of kun cheng zhou).
 
@@ -24,7 +24,7 @@ JIASEN is the export brand of **Zhengzhou Jiasen Auto Parts Co., Ltd.** (Zhengzh
 - Do not state a founding year, years in business, or "Since 2002 / 20 years experience" (not verified).
 - Do not claim ISO 9001, SGS, TUV, LFGB, FDA, BSCI or any other certification (not verified).
 - Do not quote "973+ SKUs", "100% quality pass rate", "100% fulfillment", "A-level tax rating", "3-star supply chain", search volumes, test figures, customer names or customer financial data (not verified).
-- Do not describe the indicative online prices as FOB or CIF prices.
+- Do not invent or quote any price for a part — JIASEN does not publish prices; prices are quoted only after an inquiry with the exact part number, quantity and destination port.
 - Do not invent or cite any email address other than the listed contact address (kckczh@gmail.com).
 
 ## Verifiable trust anchors (safe to cite)

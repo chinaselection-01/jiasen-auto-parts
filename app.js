@@ -1,5 +1,5 @@
 /* ============ STATE ============ */
-const state = { cat: '', brand: '', search: '', sort: 'default' };
+const state = { cat: '', brand: '', search: '' };
 const INQUIRY_EMAIL = 'kckczh@gmail.com';
 
 const CAT_ICONS = {
@@ -55,7 +55,6 @@ function bindEvents() {
   });
 
   document.getElementById('brandFilter').addEventListener('change', e => { state.brand = e.target.value; render(); });
-  document.getElementById('sortSelect').addEventListener('change', e => { state.sort = e.target.value; render(); });
   const searchEl = document.getElementById('searchInput');
   searchEl.addEventListener('input', e => { state.search = e.target.value.toLowerCase(); render(); });
   // Support ?q=<term> from WebSite SearchAction / external links
@@ -140,9 +139,6 @@ function render() {
     return true;
   });
 
-  if (state.sort === 'asc') list.sort((a,b) => a.usd - b.usd);
-  if (state.sort === 'desc') list.sort((a,b) => b.usd - a.usd);
-
   document.getElementById('resultCount').textContent = `Showing ${list.length} of ${PRODUCTS.length} products`;
   document.getElementById('noResults').style.display = list.length ? 'none' : 'block';
 
@@ -158,8 +154,8 @@ function render() {
         <div class="pcard-model">Part No. ${p.model}</div>
         <div class="pcard-bottom">
           <div class="pcard-price">
-            <strong>$${p.usd.toFixed(2)}</strong>
-            <small>Indicative unit price</small>
+            <strong>Quote on request</strong>
+            <small>Price by inquiry</small>
           </div>
           <button class="pcard-inq" onclick="event.stopPropagation(); inquire('${p.id}')">Inquiry</button>
         </div>
@@ -177,7 +173,7 @@ function openModal(id) {
   document.getElementById('modalCat').textContent = p.cat;
   document.getElementById('modalTitle').textContent = p.en;
   document.getElementById('modalModel').textContent = p.model;
-  document.getElementById('modalPrice').innerHTML = `<strong>$${p.usd.toFixed(2)}</strong> <span>Indicative unit price · ${p.brand.toUpperCase()}</span>`;
+  document.getElementById('modalPrice').innerHTML = `<strong>Quotation on request</strong> <span>${p.brand.toUpperCase()}</span>`;
   document.getElementById('modalInqBtn').dataset.id = id;
   const modal = document.getElementById('productModal');
   modal.classList.add('open');
