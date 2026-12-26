@@ -334,7 +334,7 @@ def rebuild_hub():
     items = sorted(glob.glob(os.path.join(PAGES_DIR, '*.json')))
     pages = [json.load(open(f, encoding='utf-8')) for f in items]
     now = TODAY
-    list_items = '\n'.join(
+    list_items = ',\n'.join(
         '    {"@type":"ListItem","position":%d,"name":%s,"url":"%s"}' % (
             i + 1, json.dumps(p['title'], ensure_ascii=False), BASE + 'guides/' + p['slug'])
         for i, p in enumerate(pages))
