@@ -2,7 +2,7 @@
   {
     "id": "P001",
     "img": "assets/img/p01.jpg",
-    "en": "Countershaft / Layshaft",
+    "en": "Wholesale Countershaft / Layshaft",
     "brand": "ZF",
     "cat": "Gears & Shafts",
     "model": "1316303033",
@@ -13,7 +13,7 @@
   {
     "id": "P002",
     "img": "assets/img/p02.jpg",
-    "en": "Countershaft",
+    "en": "Wholesale Countershaft",
     "brand": "Eaton",
     "cat": "Gears & Shafts",
     "model": "4303238",
@@ -24,7 +24,7 @@
   {
     "id": "P003",
     "img": "assets/img/p03.jpg",
-    "en": "Helical Gear",
+    "en": "Wholesale Helical Gear",
     "brand": "ZF",
     "cat": "Gears & Shafts",
     "model": "1316302067",
@@ -35,7 +35,7 @@
   {
     "id": "P004",
     "img": "assets/img/p04.jpg",
-    "en": "Helical Gear",
+    "en": "Wholesale Helical Gear",
     "brand": "ZF",
     "cat": "Gears & Shafts",
     "model": "1347304031",
@@ -46,7 +46,7 @@
   {
     "id": "P005",
     "img": "assets/img/p05.jpg",
-    "en": "Helical Gear",
+    "en": "Wholesale Helical Gear",
     "brand": "ZF",
     "cat": "Gears & Shafts",
     "model": "0091303144",
@@ -57,7 +57,7 @@
   {
     "id": "P006",
     "img": "assets/img/p06.jpg",
-    "en": "Transmission Gear",
+    "en": "Wholesale Transmission Gear",
     "brand": "Eaton",
     "cat": "Gears & Shafts",
     "model": "4306541",
@@ -68,7 +68,7 @@
   {
     "id": "P007",
     "img": "assets/img/p07.jpg",
-    "en": "Main Shaft",
+    "en": "Wholesale Main Shaft",
     "brand": "Eaton",
     "cat": "Gears & Shafts",
     "model": "K19202",
@@ -79,7 +79,7 @@
   {
     "id": "P008",
     "img": "assets/img/p08.jpg",
-    "en": "Output Shaft",
+    "en": "Wholesale Output Shaft",
     "brand": "Eaton",
     "cat": "Gears & Shafts",
     "model": "4306305",
@@ -90,7 +90,7 @@
   {
     "id": "P009",
     "img": "assets/img/p09.jpg",
-    "en": "Output Shaft",
+    "en": "Wholesale Output Shaft",
     "brand": "ZF",
     "cat": "Gears & Shafts",
     "model": "1308232011",
@@ -101,7 +101,7 @@
   {
     "id": "P010",
     "img": "assets/img/p10.jpg",
-    "en": "Main Shaft 18/13 Teeth",
+    "en": "Wholesale Main Shaft 18/13 Teeth",
     "brand": "ZF",
     "cat": "Gears & Shafts",
     "model": "1335303031",
@@ -112,7 +112,7 @@
   {
     "id": "P011",
     "img": "assets/img/p11.jpg",
-    "en": "Sun Gear",
+    "en": "Wholesale Sun Gear",
     "brand": "ZF",
     "cat": "Gears & Shafts",
     "model": "4181295050",
@@ -123,7 +123,7 @@
   {
     "id": "P012",
     "img": "assets/img/p12.jpg",
-    "en": "Turbine Shaft",
+    "en": "Wholesale Turbine Shaft",
     "brand": "ZF",
     "cat": "Gears & Shafts",
     "model": "4130203025",
@@ -134,7 +134,7 @@
   {
     "id": "P013",
     "img": "assets/img/p13.jpg",
-    "en": "Planetary Gear 28T",
+    "en": "Wholesale Planetary Gear 28T",
     "brand": "ZF",
     "cat": "Gears & Shafts",
     "model": "1358332262",
@@ -145,7 +145,7 @@
   {
     "id": "P014",
     "img": "assets/img/p14.jpg",
-    "en": "Synchronizer Cone Hub",
+    "en": "Wholesale Synchronizer Cone Hub",
     "brand": "ZF",
     "cat": "Synchronizers",
     "model": "1316304159",
@@ -156,7 +156,7 @@
   {
     "id": "P015",
     "img": "assets/img/p15.jpg",
-    "en": "Half-Gear Synchronizer Cone Hub",
+    "en": "Wholesale Half-Gear Synchronizer Cone Hub",
     "brand": "ZF",
     "cat": "Synchronizers",
     "model": "1316304190",
@@ -167,7 +167,7 @@
   {
     "id": "P016",
     "img": "assets/img/p16.jpg",
-    "en": "3rd/4th Gear Synchronizer",
+    "en": "Wholesale 3rd/4th Gear Synchronizer",
     "brand": "ZF",
     "cat": "Synchronizers",
     "model": "1333304033",
@@ -178,7 +178,7 @@
   {
     "id": "P017",
     "img": "assets/img/p17.jpg",
-    "en": "Synchronizer Assembly",
+    "en": "Wholesale Synchronizer Assembly",
     "brand": "ZF",
     "cat": "Synchronizers",
     "model": "1358202023",
@@ -189,7 +189,7 @@
   {
     "id": "P018",
     "img": "assets/img/p18.jpg",
-    "en": "Sliding Sleeve",
+    "en": "Wholesale Sliding Sleeve",
     "brand": "ZF",
     "cat": "Synchronizers",
     "model": "1316333034",
@@ -200,7 +200,7 @@
   {
     "id": "P019",
     "img": "assets/img/p19.jpg",
-    "en": "Synchronizer Sliding Sleeve",
+    "en": "Wholesale Synchronizer Sliding Sleeve",
     "brand": "Volvo",
     "cat": "Synchronizers",
     "model": "20478729",
@@ -211,7 +211,7 @@
   {
     "id": "P020",
     "img": "assets/img/p20.jpg",
-    "en": "3rd/4th Synchronizer Repair Kit",
+    "en": "Wholesale 3rd/4th Synchronizer Repair Kit",
     "brand": "ZF",
     "cat": "Synchronizers",
     "model": "Repair Kit",
@@ -222,7 +222,7 @@
   {
     "id": "P021",
     "img": "assets/img/p21.jpg",
-    "en": "Half-Gear Synchronizer Repair Kit",
+    "en": "Wholesale Half-Gear Synchronizer Repair Kit",
     "brand": "ZF",
     "cat": "Synchronizers",
     "model": "1356298016",
@@ -233,7 +233,7 @@
   {
     "id": "P022",
     "img": "assets/img/p22.jpg",
-    "en": "Needle Bearing",
+    "en": "Wholesale Needle Bearing",
     "brand": "ZF",
     "cat": "Bearings",
     "model": "0735321106",
@@ -244,7 +244,7 @@
   {
     "id": "P023",
     "img": "assets/img/p23.jpg",
-    "en": "Ball Bearing",
+    "en": "Wholesale Ball Bearing",
     "brand": "ZF",
     "cat": "Bearings",
     "model": "0730335813",
@@ -255,7 +255,7 @@
   {
     "id": "P024",
     "img": "assets/img/p24.jpg",
-    "en": "Needle Bearing",
+    "en": "Wholesale Needle Bearing",
     "brand": "ZF",
     "cat": "Bearings",
     "model": "0735298169",
@@ -266,7 +266,7 @@
   {
     "id": "P025",
     "img": "assets/img/p25.jpg",
-    "en": "Release Bearing",
+    "en": "Wholesale Release Bearing",
     "brand": "Dongfeng",
     "cat": "Bearings",
     "model": "NT4867FO",
@@ -277,7 +277,7 @@
   {
     "id": "P026",
     "img": "assets/img/p26.jpg",
-    "en": "Solenoid Valve",
+    "en": "Wholesale Solenoid Valve",
     "brand": "ZF",
     "cat": "Valves & Control",
     "model": "0501226604",
@@ -288,7 +288,7 @@
   {
     "id": "P027",
     "img": "assets/img/p27.jpg",
-    "en": "Half-Gear Valve 2-Position 5-Way",
+    "en": "Wholesale Half-Gear Valve 2-Position 5-Way",
     "brand": "ZF",
     "cat": "Valves & Control",
     "model": "463063005",
@@ -299,7 +299,7 @@
   {
     "id": "P028",
     "img": "assets/img/p28.jpg",
-    "en": "Valve Block",
+    "en": "Wholesale Valve Block",
     "brand": "ZF",
     "cat": "Valves & Control",
     "model": "0501219311",
@@ -310,7 +310,7 @@
   {
     "id": "P029",
     "img": "assets/img/p29.jpg",
-    "en": "Proportional Valve",
+    "en": "Wholesale Proportional Valve",
     "brand": "Wabco",
     "cat": "Valves & Control",
     "model": "4800030590",
@@ -321,7 +321,7 @@
   {
     "id": "P030",
     "img": "assets/img/p30.jpg",
-    "en": "Valve",
+    "en": "Wholesale Valve",
     "brand": "Wabco",
     "cat": "Valves & Control",
     "model": "4728900220",
@@ -332,7 +332,7 @@
   {
     "id": "P031",
     "img": "assets/img/p31.jpg",
-    "en": "Control Unit",
+    "en": "Wholesale Control Unit",
     "brand": "ZF",
     "cat": "Valves & Control",
     "model": "6070310017",
@@ -343,7 +343,7 @@
   {
     "id": "P032",
     "img": "assets/img/p32.jpg",
-    "en": "Speed Sensor",
+    "en": "Wholesale Speed Sensor",
     "brand": "ZF",
     "cat": "Sensors & Electrical",
     "model": "0501215837",
@@ -354,7 +354,7 @@
   {
     "id": "P033",
     "img": "assets/img/p33.jpg",
-    "en": "Speed Sensor",
+    "en": "Wholesale Speed Sensor",
     "brand": "ZF",
     "cat": "Sensors & Electrical",
     "model": "0501329726",
@@ -365,7 +365,7 @@
   {
     "id": "P034",
     "img": "assets/img/p34.jpg",
-    "en": "Sensor",
+    "en": "Wholesale Sensor",
     "brand": "ZF",
     "cat": "Sensors & Electrical",
     "model": "0501332739",
@@ -376,7 +376,7 @@
   {
     "id": "P035",
     "img": "assets/img/p35.jpg",
-    "en": "Transmission Solenoid",
+    "en": "Wholesale Transmission Solenoid",
     "brand": "ZF",
     "cat": "Sensors & Electrical",
     "model": "P1001029785",
@@ -387,7 +387,7 @@
   {
     "id": "P036",
     "img": "assets/img/p36.jpg",
-    "en": "Pressure Switch",
+    "en": "Wholesale Pressure Switch",
     "brand": "ZF",
     "cat": "Sensors & Electrical",
     "model": "0501207847",
@@ -398,7 +398,7 @@
   {
     "id": "P037",
     "img": "assets/img/p37.jpg",
-    "en": "Washer",
+    "en": "Wholesale Washer",
     "brand": "ZF",
     "cat": "Seals & Gaskets",
     "model": "1315304085",
@@ -409,7 +409,7 @@
   {
     "id": "P038",
     "img": "assets/img/p38.jpg",
-    "en": "Adjusting Shim",
+    "en": "Wholesale Adjusting Shim",
     "brand": "ZF",
     "cat": "Seals & Gaskets",
     "model": "0730106906",
@@ -420,7 +420,7 @@
   {
     "id": "P039",
     "img": "assets/img/p39.jpg",
-    "en": "Paper Gasket",
+    "en": "Wholesale Paper Gasket",
     "brand": "ZF",
     "cat": "Seals & Gaskets",
     "model": "1315307013",
@@ -431,7 +431,7 @@
   {
     "id": "P040",
     "img": "assets/img/p40.jpg",
-    "en": "Oil Seal",
+    "en": "Wholesale Oil Seal",
     "brand": "ZF",
     "cat": "Seals & Gaskets",
     "model": "0750111341",
@@ -442,7 +442,7 @@
   {
     "id": "P041",
     "img": "assets/img/p41.jpg",
-    "en": "Piston Seal Ring",
+    "en": "Wholesale Piston Seal Ring",
     "brand": "ZF",
     "cat": "Seals & Gaskets",
     "model": "0501328748",
@@ -453,7 +453,7 @@
   {
     "id": "P042",
     "img": "assets/img/p42.jpg",
-    "en": "O-Ring",
+    "en": "Wholesale O-Ring",
     "brand": "ZF",
     "cat": "Seals & Gaskets",
     "model": "0634349854",
@@ -464,7 +464,7 @@
   {
     "id": "P043",
     "img": "assets/img/p43.jpg",
-    "en": "Clutch Housing",
+    "en": "Wholesale Clutch Housing",
     "brand": "ZF",
     "cat": "Housings & Covers",
     "model": "1316221015",
@@ -475,7 +475,7 @@
   {
     "id": "P044",
     "img": "assets/img/p44.jpg",
-    "en": "Output Flange",
+    "en": "Wholesale Output Flange",
     "brand": "ZF",
     "cat": "Housings & Covers",
     "model": "1316338002",
@@ -486,7 +486,7 @@
   {
     "id": "P045",
     "img": "assets/img/p45.jpg",
-    "en": "Shift Housing",
+    "en": "Wholesale Shift Housing",
     "brand": "ZF",
     "cat": "Housings & Covers",
     "model": "1315307742",
@@ -497,7 +497,7 @@
   {
     "id": "P046",
     "img": "assets/img/p46.jpg",
-    "en": "Top Cover Assembly",
+    "en": "Wholesale Top Cover Assembly",
     "brand": "Eaton",
     "cat": "Housings & Covers",
     "model": "18-Speed",
@@ -508,7 +508,7 @@
   {
     "id": "P047",
     "img": "assets/img/p47.jpg",
-    "en": "Shift Fork",
+    "en": "Wholesale Shift Fork",
     "brand": "ZF",
     "cat": "Housings & Covers",
     "model": "1358306081",
@@ -519,7 +519,7 @@
   {
     "id": "P048",
     "img": "assets/img/p48.jpg",
-    "en": "Oil Pump Assembly",
+    "en": "Wholesale Oil Pump Assembly",
     "brand": "Winner",
     "cat": "Oil Pump & PTO",
     "model": "1003977",
@@ -530,7 +530,7 @@
   {
     "id": "P049",
     "img": "assets/img/p49.jpg",
-    "en": "Transmission Oil Pump",
+    "en": "Wholesale Transmission Oil Pump",
     "brand": "ZF",
     "cat": "Oil Pump & PTO",
     "model": "0501217385",
@@ -541,7 +541,7 @@
   {
     "id": "P050",
     "img": "assets/img/p50.jpg",
-    "en": "Front PTO Bearing & Pump Wheel Set",
+    "en": "Wholesale Front PTO Bearing & Pump Wheel Set",
     "brand": "ZF",
     "cat": "Oil Pump & PTO",
     "model": "16S151",
@@ -552,7 +552,7 @@
   {
     "id": "P051",
     "img": "assets/img/p51.jpg",
-    "en": "Hydraulic Retarder Assembly",
+    "en": "Wholesale Hydraulic Retarder Assembly",
     "brand": "ZF",
     "cat": "Oil Pump & PTO",
     "model": "6093050100",
@@ -563,7 +563,7 @@
   {
     "id": "P052",
     "img": "assets/img/p52.jpg",
-    "en": "Output Shaft Rotor Repair Kit",
+    "en": "Wholesale Output Shaft Rotor Repair Kit",
     "brand": "Eaton",
     "cat": "Repair Kits",
     "model": "ECCN-1019",
@@ -574,7 +574,7 @@
   {
     "id": "P053",
     "img": "assets/img/p53.jpg",
-    "en": "Retarder O-Ring Repair Kit",
+    "en": "Wholesale Retarder O-Ring Repair Kit",
     "brand": "Voith",
     "cat": "Repair Kits",
     "model": "VR115CT",
