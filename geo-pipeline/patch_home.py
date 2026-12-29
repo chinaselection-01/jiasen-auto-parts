@@ -28,7 +28,9 @@ FAQS = [
     ('How do I get an accurate quotation?',
      'Send the OEM part number printed on the part or gearbox housing, the quantity you need, and your destination port. If the number is not legible, send clear photos of the part and the gearbox model. We verify the part number before quoting and reply within 12 hours.'),
     ('Can I combine different brands and part categories in one order?',
-     'Yes. Orders can combine items across all 9 categories and 7 brands, and we consolidate them into a single shipment by sea, air or express. Payment terms are T/T or L/C, with commercial invoice, packing list and transport document provided.')
+     'Yes. Orders can combine items across all 9 categories and 7 brands, and we consolidate them into a single shipment by sea, air or express. Payment terms are T/T or L/C, with commercial invoice, packing list and transport document provided.'),
+    ('Can you supply genuine / OEM-spec parts and aftermarket parts, and mix them in one order?',
+     'Yes. For each part number we source to the grade you specify — original / OEM-spec grade or aftermarket replacement grade — and confirm the exact source before quoting. We do not supply counterfeit or trademark-infringing parts, and we never relabel aftermarket parts as genuine. Different grades, brands and categories can be combined and consolidated into one export shipment.')
 ]
 
 ORG = {
