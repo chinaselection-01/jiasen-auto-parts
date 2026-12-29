@@ -10,6 +10,9 @@
 .gp-quick{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:18px 22px;font-size:15px;line-height:1.7;color:var(--ink);box-shadow:var(--shadow);margin-bottom:22px}
 .gp-quick strong{color:var(--primary-dark);font-weight:800}
 
+.gp-auth{background:#fff8ee;border:1px solid #f3d9b2;border-left:4px solid #e8791f;border-radius:8px;padding:12px 20px;font-size:13.5px;line-height:1.6;color:#4a3b28;margin-bottom:22px}
+.gp-auth strong{color:#a84d00;font-weight:800}
+
 .gp-convert{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
 .gp-convert .btn{flex:0 1 auto}
 

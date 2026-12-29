@@ -15,6 +15,10 @@ TEL_DISPLAY = '+86 152 9042 7751'
 TEL_HREF = 'tel:+8615290427751'
 # Temporary contact email provided by the company (personal Gmail of kun cheng zhou).
 CONTACT_EMAIL = 'kckczh@gmail.com'
+AUTH_STRIP = ('<div class="gp-auth"><strong>Authorized Distributor:</strong> '
+              'Fast Gear (Shaanxi Fast Gear) &middot; SINOTRUK (China National Heavy Duty Truck Group) '
+              '&middot; Weichai Power &mdash; authorization documents available on request. '
+              'Independent export supplier for ZF, Eaton, Volvo and WABCO OEM-numbered replacement parts.</div>')
 TODAY = datetime.date.today().isoformat()
 
 ORG = {
@@ -23,7 +27,7 @@ ORG = {
     'name': 'Zhengzhou Jiasen Auto Parts Co., Ltd.',
     'alternateName': 'JIASEN',
     'url': BASE,
-    'description': 'Export supplier of heavy truck transmission replacement parts, sourcing from a partner factory in Shiyan, Hubei, China.',
+    'description': 'Authorized distributor of Fast Gear, SINOTRUK and Weichai Power; export supplier of heavy truck transmission replacement parts, sourcing from a partner factory in Shiyan, Hubei, China.',
     'address': {
         '@type': 'PostalAddress',
         'addressLocality': 'Zhengzhou',
@@ -231,6 +235,8 @@ def render(d):
     <strong>Quick answer:</strong> %(quick)s
   </div>
 
+  %(auth)s
+
   <div class="gp-convert">
     <a href="%(mailto)s" class="btn btn-wa btn-lg">Send Inquiry by Email →</a>
     <a href="%(tel)s" class="btn btn-outline btn-lg">Call %(tel_display)s</a>
@@ -277,7 +283,7 @@ def render(d):
 ''' % dict(title=html.escape(d['title']), desc=html.escape(d['desc']),
            keywords=html.escape(d['keywords']), url=page_url, ld=ld,
            id=html.escape(d['id']), cluster=html.escape(d['cluster']),
-           quick=d['quick_answer'], mailto=mailto, mail_gen=mail_gen,
+           quick=d['quick_answer'], auth=AUTH_STRIP, mailto=mailto, mail_gen=mail_gen,
            email=CONTACT_EMAIL, tel=TEL_HREF, tel_display=TEL_DISPLAY,
            sections=sections_html, related=related_html, faq=faq_html)
 
@@ -391,6 +397,7 @@ def rebuild_hub():
   <div class="gp-eyebrow">SOURCING KNOWLEDGE · B2B</div>
   <h1>Buyer's Guides for Heavy Truck Transmission Parts</h1>
   <div class="gp-quick"><strong>Quick answer:</strong> Use these guides to verify OEM part numbers, compare Chinese supplier quotations, and plan export shipping for ZF, Eaton, Volvo and WABCO gearbox parts. JIASEN lists 53 OEM-numbered parts and replies within 12 hours.</div>
+  %(auth)s
   <div class="gp-convert"><a href="%(mail_gen)s" class="btn btn-wa btn-lg">Email Inquiry →</a><a href="%(tel)s" class="btn btn-outline btn-lg">Call %(tel_display)s</a><a href="../catalog.html" class="btn btn-primary btn-lg">View 53-Part Catalog</a></div>
   <section class="gp-sec"><h2>All Guides</h2><div class="gp-hub-grid">
 %(cards)s
@@ -405,7 +412,7 @@ def rebuild_hub():
 <a href="mailto:%(email)s" class="float-wa float-wx" aria-label="Email us" style="background:var(--primary);box-shadow:0 6px 24px rgba(13,74,122,.35)">✉</a>
 </body>
 </html>
-''' % dict(base=BASE, now=now, n=len(pages), list_items=list_items, cards=cards,
+''' % dict(base=BASE, now=now, n=len(pages), list_items=list_items, cards=cards, auth=AUTH_STRIP,
            mail_gen=mail_link('Hi, I need heavy truck transmission parts. Please send your catalog and quotation.'),
            mailto=mail_link('Hi, I need heavy truck transmission parts. Please send your catalog and quotation.'),
            email=CONTACT_EMAIL, tel=TEL_HREF, tel_display=TEL_DISPLAY)

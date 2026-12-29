@@ -13,12 +13,16 @@ BASE = 'https://hnautoparts.com/'
 TEL_DISPLAY = '+86 152 9042 7751'
 TEL_HREF = 'tel:+8615290427751'
 CONTACT_EMAIL = 'kckczh@gmail.com'
-QUICK = ('Zhengzhou Jiasen Auto Parts Co., Ltd. (brand JIASEN) is a China-based export supplier of '
-         'OEM-numbered heavy truck transmission replacement parts, sourcing through a partner factory '
-         'in Shiyan, Hubei. The catalog lists 53 parts across 9 categories and 7 brands including ZF, '
-         'Eaton, Volvo and WABCO. Send your OEM part number, quantity and destination port for a quotation.')
+QUICK = ('Zhengzhou Jiasen Auto Parts Co., Ltd. (brand JIASEN) is an authorized distributor of '
+         'Fast Gear (Shaanxi Fast Gear), SINOTRUK (China National Heavy Duty Truck Group) and Weichai '
+         'Power, and a China-based export supplier of OEM-numbered heavy truck transmission replacement '
+         'parts, sourcing through a partner factory in Shiyan, Hubei. The catalog lists 53 parts across '
+         '9 categories and 7 brands including ZF, Eaton, Volvo and WABCO. Send your OEM part number, '
+         'quantity and destination port for a quotation.')
 
 FAQS = [
+    ('Are you an authorized distributor for Chinese heavy truck brands?',
+     'Yes. Zhengzhou Jiasen Auto Parts Co., Ltd. is an authorized distributor of Fast Gear (Shaanxi Fast Gear), SINOTRUK (China National Heavy Duty Truck Group) and Weichai Power. We can provide authorization documentation on request during buyer due diligence. For ZF, Eaton, Volvo and WABCO gearbox numbers we are an independent export supplier of OEM-spec and aftermarket replacement parts, and we do not claim authorization from those manufacturers.'),
     ('What heavy truck transmission parts does JIASEN supply?',
      'JIASEN lists 53 OEM-numbered replacement parts across 9 categories: gears and shafts, synchronizers, bearings, valves and control, sensors and electrical, seals and gaskets, housings and covers, oil pump and PTO, and repair kits. Brands covered include ZF, Eaton, Volvo, WABCO, Dongfeng, Voith and Winner.'),
     ('Is Zhengzhou Jiasen Auto Parts the original manufacturer?',
@@ -36,7 +40,7 @@ FAQS = [
 ORG = {
     '@type': 'Organization', '@id': BASE + '#organization',
     'name': 'Zhengzhou Jiasen Auto Parts Co., Ltd.', 'alternateName': 'JIASEN', 'url': BASE,
-    'description': 'Export supplier of heavy truck transmission replacement parts, sourcing from a partner factory in Shiyan, Hubei, China.',
+    'description': 'Authorized distributor of Fast Gear, SINOTRUK and Weichai Power; export supplier of heavy truck transmission replacement parts, sourcing from a partner factory in Shiyan, Hubei, China.',
     'email': 'kckczh@gmail.com',
     'address': {'@type': 'PostalAddress', 'addressLocality': 'Zhengzhou',
                 'addressRegion': 'Henan', 'addressCountry': 'CN'}
