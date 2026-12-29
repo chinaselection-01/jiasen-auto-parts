@@ -257,6 +257,10 @@ def render(d):
       <a href="%(tel)s" class="btn btn-outline btn-lg">Call %(tel_display)s</a>
       <a href="../index.html#contact" class="btn btn-primary btn-lg">Open Inquiry Form</a>
     </div>
+    <div class="wechat-box" style="margin-top:20px;max-width:none;background:#fff">
+      <img src="../assets/wechat-qr.jpg" alt="Scan to add JIASEN on WeChat">
+      <div class="wc-txt"><small>WeChat</small><strong>Scan to add us on WeChat</strong><span>Add our WeChat for fast OEM part-number checks and quotations.</span></div>
+    </div>
   </section>
 </div>
 </main>
