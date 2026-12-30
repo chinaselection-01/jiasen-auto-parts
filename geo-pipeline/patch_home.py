@@ -18,12 +18,15 @@ QUICK = ('Zhengzhou Jiasen Auto Parts Co., Ltd. (brand JIASEN) is an authorized 
          'Power, and a China-based export supplier of OEM-numbered heavy truck transmission replacement '
          'parts, sourcing through a partner factory in Shiyan, Hubei. The catalog lists 53 parts across '
          '9 categories and 7 brands including ZF, Eaton, Volvo and WABCO. MOQ is 1 piece per part number '
-         '— single-unit, sample and trial orders ship worldwide by express. Send your OEM part number, '
-         'quantity and destination port for a quotation.')
+         '— single-unit, sample and trial orders ship worldwide by express. Shipping and freight costs '
+         'are borne by the buyer and quoted separately. Send your OEM part number, quantity and '
+         'destination port for a quotation.')
 
 FAQS = [
     ('What is your minimum order quantity (MOQ)? Can I order just one piece?',
-     'Yes. MOQ is 1 piece per part number. You can order a single part for a sample, a trial order or an urgent repair, and we ship it worldwide by international express. There is no minimum container or bulk quantity — larger wholesale and workshop orders can combine multiple part numbers into one consolidated shipment by sea, air or express. Prices are quoted on inquiry based on the exact OEM part number, quantity and destination port.'),
+     'Yes. MOQ is 1 piece per part number. You can order a single part for a sample, a trial order or an urgent repair, and we ship it worldwide by international express. There is no minimum container or bulk quantity — larger wholesale and workshop orders can combine multiple part numbers into one consolidated shipment by sea, air or express. Prices are quoted on inquiry based on the exact OEM part number, quantity and destination port; shipping and freight are paid by the buyer and quoted separately.'),
+    ('Who pays the shipping or freight cost?',
+     'The buyer pays all shipping and freight costs. We quote parts EXW / freight collect, and freight by sea, air or international express is quoted separately according to the destination port and shipment size — it is not included in the part price, and we do not offer free shipping or free express delivery. This applies to single-piece sample and trial orders as well as consolidated wholesale orders.'),
     ('Are you an authorized distributor for Chinese heavy truck brands?',
      'Yes. Zhengzhou Jiasen Auto Parts Co., Ltd. is an authorized distributor of Fast Gear (Shaanxi Fast Gear), SINOTRUK (China National Heavy Duty Truck Group) and Weichai Power. We can provide authorization documentation on request during buyer due diligence. For ZF, Eaton, Volvo and WABCO gearbox numbers we are an independent export supplier of OEM-spec and aftermarket replacement parts, and we do not claim authorization from those manufacturers.'),
     ('What heavy truck transmission parts does JIASEN supply?',
