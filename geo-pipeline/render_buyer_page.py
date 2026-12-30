@@ -18,7 +18,9 @@ CONTACT_EMAIL = 'kckczh@gmail.com'
 AUTH_STRIP = ('<div class="gp-auth"><strong>Authorized Distributor:</strong> '
               'Fast Gear (Shaanxi Fast Gear) &middot; SINOTRUK (China National Heavy Duty Truck Group) '
               '&middot; Weichai Power &mdash; authorization documents available on request. '
-              'Independent export supplier for ZF, Eaton, Volvo and WABCO OEM-numbered replacement parts.</div>')
+              'Independent export supplier for ZF, Eaton, Volvo and WABCO OEM-numbered replacement parts. '
+              '<strong>MOQ 1 piece</strong> per part number &mdash; single units, samples and trial orders '
+              'ship worldwide by international express; larger mixed orders consolidate by sea, air or express.</div>')
 TODAY = datetime.date.today().isoformat()
 
 ORG = {
