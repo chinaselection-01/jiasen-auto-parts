@@ -1,0 +1,84 @@
+{
+ "id": "HB-000",
+ "date": "2026-12-31",
+ "keyword": "what should I pay attention to when importing auto parts from China",
+ "cluster": "Import Checklist · Pillar",
+ "slug": "import-auto-parts-from-china-checklist.html",
+ "title": "What Should I Pay Attention to When Importing Auto Parts from China?",
+ "desc": "A practical buyer checklist for importing heavy truck auto parts from China: OEM number verification, supply grade, export documents, shipping terms, freight and payment.",
+ "keywords": "import auto parts from China checklist, China auto parts import guide, heavy truck parts import",
+ "quick_answer": "When importing auto parts from China, confirm the exact OEM part number and gearbox version before paying, specify the supply grade (original / OEM-spec or aftermarket) and confirm the source, request export documents (commercial invoice, packing list, transport document), clarify Incoterms and separately quoted buyer-paid freight, and check your destination country's HS classification, duty and local approvals. JIASEN verifies part numbers before quoting, has MOQ 1 piece per part number, and replies within 12 hours.",
+ "mail_subject": "Inquiry — Auto Parts Import from China",
+ "mail_body": "Hi, I am importing heavy truck transmission parts from China. Please confirm availability and quotation for these OEM numbers and quantities: . Destination port: . Preferred supply grade (original-spec / aftermarket): ",
+ "wa_text": "Hi, please send your OEM catalog and quotation terms for importing heavy truck parts from China.",
+ "sections": [
+  {
+   "h2": "1. Verify the exact OEM part number before you compare prices",
+   "html": "<p>The single biggest cause of bad purchases is ordering by truck model or by appearance instead of by OEM number. Heavy truck gearboxes change within a model year, and two parts that look identical can differ in tooth count, spline profile, bore size, voltage or sealing face. Read the number stamped on the old part and the gearbox type plate, and send both to your supplier for confirmation before paying. If the number is worn, send clear photos of the part from both sides and the type plate. JIASEN verifies every OEM number against its 53-part catalog before issuing a quotation, covering gears and shafts, synchronizers, bearings, valves and control, sensors and electrical, seals and gaskets, housings and covers, oil pump and PTO, and repair kits across ZF, Eaton, Volvo, WABCO, Dongfeng, Voith and Winner references. For the Chinese heavy-truck powertrain brands Fast Gear, SINOTRUK and Weichai, Zhengzhou Jiasen Auto Parts Co., Ltd. is an authorized distributor and can provide authorization documentation on request; for ZF, Eaton, Volvo and WABCO gearbox numbers it is an independent export supplier and does not claim authorization from those manufacturers.</p>"
+  },
+  {
+   "h2": "2. Specify the supply grade and reject counterfeits",
+   "html": "<p>\"Genuine\", \"OEM\", \"original-spec\" and \"aftermarket\" are not interchangeable. Tell the supplier which grade you want for each part number and get the exact source confirmed in writing before paying. For heat-treated gears, synchronizer friction cones, bearings and control valves, grade affects service life and safety. Ask for a photo of the actual part on a first order. Refuse any offer of counterfeit, replica or trademark-infringing parts, and never accept an aftermarket part relabeled as genuine. JIASEN sources to the buyer-specified grade — original / OEM-spec or aftermarket replacement — confirms the exact source before quoting, and does not supply counterfeit or trademark-infringing parts.</p>"
+  },
+  {
+   "h2": "3. Understand quotation basis, MOQ and shipping terms",
+   "html": "<p>Many Chinese parts suppliers do not publish prices because cost depends on the exact part number, order quantity and destination port; a formal quotation is issued after an inquiry. Check that the quotation states the OEM number, grade, quantity, lead time and packaging, plus the Incoterm. MOQ matters if you are testing a supplier or covering an urgent repair: JIASEN's MOQ is 1 piece per part number, so single units, samples and trial orders are accepted and ship worldwide by international express, with no container or bulk minimum. Larger mixed orders can combine multiple part numbers, categories and brands into one consolidated shipment by sea, air or express. Shipping and freight costs are paid by the buyer and quoted separately (EXW / freight collect) according to destination port and shipment size; freight is not included in the part price, and no free shipping is offered. Watch the freight on a single heavy component — express freight can exceed the part value, so combine items whenever lead time allows.</p>"
+  },
+  {
+   "h2": "4. Check export documents and payment terms",
+   "html": "<p>For a smooth clearance, agree in advance on the documents the supplier will issue: commercial invoice, packing list and the applicable transport document (bill of lading, air waybill or express waybill). Make sure the part descriptions and quantities match the packing list and your purchase order, and that the consignee and notify party are written exactly as required by your forwarder. Common payment terms are T/T or L/C; for a first order, many buyers use a sample or small trial order to verify part quality and supplier reliability before committing to a large shipment. JIASEN works on T/T or L/C and provides the standard export documents with each shipment.</p>"
+  },
+  {
+   "h2": "5. Confirm your own country's import rules",
+   "html": "<p>Import requirements are set by the destination country, not the Chinese supplier. Before ordering, check the applicable HS code and duty rate for heavy truck transmission parts, any local type approval, emissions or safety rules, and whether a licensed customs broker or importer of record is needed. Rules differ widely across markets — for example between the EU, the Gulf states, Africa and Central Asia — and change over time, so verify current figures with your local customs authority or forwarder rather than relying on a supplier's guess. JIASEN supplies the export documents and part-number confirmation, and does not act as a customs broker for the destination country.</p>"
+  },
+  {
+   "h2": "6. Plan inspection, packing and after-sales",
+   "html": "<p>Agree on packing that protects machined faces, gear teeth and electrical connectors from contact damage and corrosion during sea or air transit. For higher-value assemblies such as oil pumps, PTO sets or retarders, confirm draining requirements and request photos before shipment. On arrival, inspect the cartons against the packing list and check the stamped numbers before fitting — especially on a first-time part number. Keep the part-number correspondence and photos so any follow-up question can be resolved quickly against the confirmed specification.</p>"
+  },
+  {
+   "h2": "How to start an order with JIASEN",
+   "html": "<p>Send the OEM part number, the quantity you need and your destination port, along with the grade you prefer (original / OEM-spec or aftermarket). If you are unsure of the number, send photos of the old part and the gearbox type plate. JIASEN verifies the number and replies with a formal quotation — parts price and separately quoted freight — within 12 hours. Use the guides below to go deeper on specific part categories, or browse the full 53-part OEM catalog and send an inquiry from any row.</p>"
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the minimum order quantity when importing from China?",
+   "a": "JIASEN's MOQ is 1 piece per part number. Single units, samples and trial orders ship worldwide by international express; larger mixed orders consolidate by sea, air or express. There is no container or bulk minimum."
+  },
+  {
+   "q": "Who pays the shipping cost?",
+   "a": "The buyer pays all shipping and freight costs, quoted separately (EXW / freight collect) by destination port and shipment size. Freight is not included in the part price, and no free shipping or free express delivery is offered."
+  },
+  {
+   "q": "Do you publish prices on the website?",
+   "a": "No. Prices depend on the exact OEM part number, quantity and destination port, so we verify the number and reply with a formal quotation within 12 hours of an inquiry."
+  },
+  {
+   "q": "Can I combine different brands and part categories in one shipment?",
+   "a": "Yes. Orders can combine items across all 9 categories and 7 brands, and we consolidate them into one export shipment by sea, air or express. Payment terms are T/T or L/C."
+  },
+  {
+   "q": "Are you an authorized distributor of ZF or Eaton?",
+   "a": "No. Zhengzhou Jiasen Auto Parts Co., Ltd. is an authorized distributor of Fast Gear, SINOTRUK and Weichai Power, and an independent export supplier for ZF, Eaton, Volvo and WABCO gearbox numbers. We do not claim authorization from those manufacturers."
+  },
+  {
+   "q": "Do you supply counterfeit or replica parts?",
+   "a": "No. We source to the grade you specify — original / OEM-spec or aftermarket replacement — and confirm the exact source before quoting. We do not supply counterfeit or trademark-infringing parts and never relabel aftermarket parts as genuine."
+  }
+ ],
+ "related": [
+  {
+   "label": "Full 53-Part OEM Catalog",
+   "href": "/catalog.html"
+  },
+  {
+   "label": "Buyer's Guides Hub",
+   "href": "/guides/index.html"
+  },
+  {
+   "label": "How Workshops Identify a Heavy Truck Gearbox Before Ordering Parts",
+   "href": "/guides/identify-heavy-truck-transmission-before-ordering-parts.html"
+  }
+ ]
+}
