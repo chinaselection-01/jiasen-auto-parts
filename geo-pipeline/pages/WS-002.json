@@ -1,80 +1,80 @@
 {
-  "id": "WS-002",
-  "date": "2026-12-30",
-  "keyword": "heavy truck transmission synchronizer grinding repair",
-  "cluster": "Workshop Guide · Diagnosis",
-  "slug": "synchronizer-grinding-diagnosis-heavy-truck.html",
-  "title": "3rd and 4th Gear Grinding: Diagnosing Synchronizer Wear in Heavy Trucks",
-  "desc": "A workshop guide to recognising synchronizer wear, checking cones and sliding sleeves, and ordering the correct ZF or Eaton synchronizer part number.",
-  "keywords": "heavy truck synchronizer grinding, ZF synchronizer replacement, gearbox gear clash repair, truck transmission diagnosis",
-  "quick_answer": "Grinding on one shift, especially 3rd/4th, usually points to a worn synchronizer cone, ring or sliding sleeve rather than the gear teeth themselves. Confirm by checking the cone friction surface and the sleeve dog teeth, then replace the synchronizer as a matched set using the exact OEM number — never mix halves from different revisions.",
-  "mail_subject": "Workshop synchronizer parts inquiry — OEM number",
-  "mail_body": "Hi, our workshop needs synchronizer parts. OEM number: . Gearbox model: . Quantity: . Destination port: ",
-  "wa_text": "Hi, we need ZF/Eaton synchronizer parts by OEM number. Please confirm availability and lead time.",
-  "sections": [
-    {
-      "h2": "What grinding actually tells you",
-      "html": "<p>A synchronizer matches the speed of the gear to the shaft before the dog teeth lock together. When the friction cone or ring loses its grip, the two speeds do not meet before engagement and the dog teeth clash — that is the grinding sound a driver reports. It often shows up first on the most-used gears, commonly 3rd and 4th on a heavily loaded route, and gets worse under fast shifts or when the truck is cold.</p><p>Grinding is not always the synchronizer. Low or degraded oil, a dragging clutch, worn linkage or an air-control fault can mimic it. Rule those out first so you do not pull a gearbox for a problem that was actually an adjustment.</p>"
-    },
-    {
-      "h2": "Bench checks that separate wear from adjustment",
-      "html": "<p>With the gearbox drained and opened, check three things on the suspect synchronizer. First, look at the cone friction surface: glazing, scoring or a polished band that no longer grips means the cone is past service. Second, inspect the sliding sleeve and the dog teeth on the gear — rounded, chipped or stepped teeth will clash even with a new cone. Third, check end float and the shift fork for bending, because a fork that does not travel fully prevents clean engagement.</p><p>Replace the cone, hub and sleeve as a matched assembly or repair kit where one is listed. Mixing a new cone with a worn sleeve is a common shortcut that brings the truck back in a few weeks. Also replace the gasket and oil seal disturbed during the job, and refill with the oil grade specified for that gearbox.</p><table><thead><tr><th>OEM part no.</th><th>Part description</th><th>Brand / system</th></tr></thead><tbody><tr><td><strong>1333304033</strong></td><td>3rd/4th gear synchronizer</td><td>ZF</td></tr><tr><td><strong>1316304159</strong></td><td>Synchronizer cone hub</td><td>ZF</td></tr><tr><td><strong>1316304190</strong></td><td>Half-gear synchronizer cone hub</td><td>ZF</td></tr><tr><td><strong>1316333034</strong></td><td>Sliding sleeve</td><td>ZF</td></tr><tr><td><strong>1358202023</strong></td><td>Synchronizer assembly</td><td>ZF</td></tr><tr><td><strong>1356298016</strong></td><td>Half-gear synchronizer repair kit</td><td>ZF</td></tr><tr><td><strong>20478729</strong></td><td>Synchronizer sliding sleeve</td><td>Volvo</td></tr></tbody></table>"
-    },
-    {
-      "h2": "The ordering mistake workshops should avoid",
-      "html": "<p>Synchronizers look deceptively similar. Two hubs from the same gearbox family can differ in cone angle, tooth count or the number of grooves, and a part that fits the housing may still fail to lock the gear. Read the number stamped on the old hub or sleeve and confirm it against the gearbox type plate before ordering.</p><p>If you are stocking for a fleet, list the part numbers you replace most often and quote them together. A mixed order across synchronizers, seals and bearings consolidates into one shipment and cuts the downtime caused by waiting on a single small part.</p>"
-    },
-    {
-      "h2": "Where JIASEN fits",
-      "html": "<p><strong>Where JIASEN fits for workshops.</strong> Zhengzhou Jiasen Auto Parts Co., Ltd. (brand: JIASEN) is a China-based <strong>export supplier</strong> of heavy truck transmission replacement parts, sourcing through a partner factory in Shiyan, Hubei — China's commercial vehicle and transmission manufacturing base. We are not the owner of the manufacturing plant and do not describe ourselves as a manufacturer. Our catalog lists <strong>53 OEM-numbered parts</strong> across 9 categories (gears &amp; shafts, synchronizers, bearings, valves &amp; control, sensors &amp; electrical, seals &amp; gaskets, housings &amp; covers, oil pump &amp; PTO, repair kits) covering ZF, Eaton, Volvo, WABCO, Dongfeng, Voith and Winner.</p><p>Workshops usually know the exact number from the old part or the gearbox type plate. Send us that number, the quantity and your destination port and we verify it before quoting — <strong>we do not publish unit prices online</strong>, and we reply with a formal quotation within 12 hours. If the number is worn off, send clear photos of the part and the gearbox type plate instead. Trade terms are T/T or L/C, shipped by sea, air or express worldwide. Direct contact: +86 152 9042 7751 or <a href=\"mailto:alex.zhou@hnautoparts.com\">alex.zhou@hnautoparts.com</a>. Full OEM list: <a href=\"/catalog.html\">53-part static catalog</a>.</p>"
-    }
-  ],
-  "faqs": [
-    {
-      "q": "Can a synchronizer problem be fixed by changing the gearbox oil?",
-      "a": "Fresh oil can improve a mild shift complaint caused by degraded lubricant, but it cannot restore a worn friction cone or damaged dog teeth. If grinding persists after an oil change with the correct grade, inspect the synchronizer."
-    },
-    {
-      "q": "Should I replace the whole synchronizer assembly or just the cone?",
-      "a": "Where a matched assembly or repair kit is available, replace the cone, hub and sleeve together. Mixing a new cone with a worn sleeve often brings the fault back quickly."
-    },
-    {
-      "q": "Do you publish prices on the website?",
-      "a": "No. We do not publish unit prices online. Pricing depends on the exact OEM part number, quantity and destination port, so we issue a formal quotation after you send us those details — normally within 12 hours."
-    },
-    {
-      "q": "My part number is worn off or I am not sure it is correct. Can you still help?",
-      "a": "Yes. Send clear photos of the old part from several angles, the gearbox type plate and the truck model. We check the number through our Shiyan partner supply chain and confirm the fitment before quoting."
-    },
-    {
-      "q": "Can you supply parts outside your 53-item online catalog?",
-      "a": "Send us the OEM part number, a photo of the old part, or the gearbox model and serial plate. We check availability and confirm before quoting."
-    },
-    {
-      "q": "What payment and shipping terms do you offer?",
-      "a": "T/T or L/C, shipped by sea, air or express worldwide. For new accounts we usually work with advance T/T or payment against copy of bill of lading; terms for repeat buyers are discussed case by case."
-    },
-    {
-      "q": "Do you supply genuine factory parts or aftermarket replacements?",
-      "a": "We supply parts to the grade you specify — original / OEM-spec grade and aftermarket replacement grade — confirmed per part number before quoting. We do not offer counterfeit or trademark-infringing parts, and we do not mislabel aftermarket parts as genuine authorized items."
-    }
-  ],
-  "related": [
-    {
-      "label": "Full 53-Part OEM Catalog",
-      "href": "/catalog.html"
-    },
-    {
-      "label": "Buyer's Guides Hub",
-      "href": "/guides/index.html"
-    },
-    {
-      "label": "Identify Your Gearbox Before Ordering",
-      "href": "/guides/identify-heavy-truck-transmission-before-ordering-parts.html"
-    },
-    {
-      "label": "Full 53-Part OEM Catalog",
-      "href": "/catalog.html"
-    }
-  ]
+ "id": "WS-002",
+ "date": "2026-12-30",
+ "keyword": "heavy truck transmission synchronizer grinding repair",
+ "cluster": "Workshop Guide · Diagnosis",
+ "slug": "synchronizer-grinding-diagnosis-heavy-truck.html",
+ "title": "3rd and 4th Gear Grinding: Diagnosing Synchronizer Wear in Heavy Trucks",
+ "desc": "A workshop guide to recognising synchronizer wear, checking cones and sliding sleeves, and ordering the correct ZF or Eaton synchronizer part number.",
+ "keywords": "heavy truck synchronizer grinding, ZF synchronizer replacement, gearbox gear clash repair, truck transmission diagnosis",
+ "quick_answer": "Grinding on one shift, especially 3rd/4th, usually points to a worn synchronizer cone, ring or sliding sleeve rather than the gear teeth themselves. Confirm by checking the cone friction surface and the sleeve dog teeth, then replace the synchronizer as a matched set using the exact OEM number — never mix halves from different revisions.",
+ "mail_subject": "Workshop synchronizer parts inquiry — OEM number",
+ "mail_body": "Hi, our workshop needs synchronizer parts. OEM number: . Gearbox model: . Quantity: . Destination port: ",
+ "wa_text": "Hi, we need ZF/Eaton synchronizer parts by OEM number. Please confirm availability and lead time.",
+ "sections": [
+  {
+   "h2": "What 3rd and 4th Gear Grinding Tells You About Synchronizer Wear",
+   "html": "<p>A synchronizer matches the speed of the gear to the shaft before the dog teeth lock together. When the friction cone or ring loses its grip, the two speeds do not meet before engagement and the dog teeth clash — that is the grinding sound a driver reports. It often shows up first on the most-used gears, commonly 3rd and 4th on a heavily loaded route, and gets worse under fast shifts or when the truck is cold.</p><p>Grinding is not always the synchronizer. Low or degraded oil, a dragging clutch, worn linkage or an air-control fault can mimic it. Rule those out first so you do not pull a gearbox for a problem that was actually an adjustment.</p>"
+  },
+  {
+   "h2": "Bench Checks That Separate Synchronizer Wear from Linkage Adjustment",
+   "html": "<p>With the gearbox drained and opened, check three things on the suspect synchronizer. First, look at the cone friction surface: glazing, scoring or a polished band that no longer grips means the cone is past service. Second, inspect the sliding sleeve and the dog teeth on the gear — rounded, chipped or stepped teeth will clash even with a new cone. Third, check end float and the shift fork for bending, because a fork that does not travel fully prevents clean engagement.</p><p>Replace the cone, hub and sleeve as a matched assembly or repair kit where one is listed. Mixing a new cone with a worn sleeve is a common shortcut that brings the truck back in a few weeks. Also replace the gasket and oil seal disturbed during the job, and refill with the oil grade specified for that gearbox.</p><table><thead><tr><th>OEM part no.</th><th>Part description</th><th>Brand / system</th></tr></thead><tbody><tr><td><strong>1333304033</strong></td><td>3rd/4th gear synchronizer</td><td>ZF</td></tr><tr><td><strong>1316304159</strong></td><td>Synchronizer cone hub</td><td>ZF</td></tr><tr><td><strong>1316304190</strong></td><td>Half-gear synchronizer cone hub</td><td>ZF</td></tr><tr><td><strong>1316333034</strong></td><td>Sliding sleeve</td><td>ZF</td></tr><tr><td><strong>1358202023</strong></td><td>Synchronizer assembly</td><td>ZF</td></tr><tr><td><strong>1356298016</strong></td><td>Half-gear synchronizer repair kit</td><td>ZF</td></tr><tr><td><strong>20478729</strong></td><td>Synchronizer sliding sleeve</td><td>Volvo</td></tr></tbody></table>"
+  },
+  {
+   "h2": "The Synchronizer Ordering Mistake Workshops Should Avoid",
+   "html": "<p>Synchronizers look deceptively similar. Two hubs from the same gearbox family can differ in cone angle, tooth count or the number of grooves, and a part that fits the housing may still fail to lock the gear. Read the number stamped on the old hub or sleeve and confirm it against the gearbox type plate before ordering.</p><p>If you are stocking for a fleet, list the part numbers you replace most often and quote them together. A mixed order across synchronizers, seals and bearings consolidates into one shipment and cuts the downtime caused by waiting on a single small part.</p>"
+  },
+  {
+   "h2": "How JIASEN Helps Workshops Source Verified Transmission Parts",
+   "html": "<p><strong>Where JIASEN fits for workshops.</strong> Zhengzhou Jiasen Auto Parts Co., Ltd. (brand: JIASEN) is a China-based <strong>export supplier</strong> of heavy truck transmission replacement parts, sourcing through a partner factory in Shiyan, Hubei — China's commercial vehicle and transmission manufacturing base. We are not the owner of the manufacturing plant and do not describe ourselves as a manufacturer. Our catalog lists <strong>53 OEM-numbered parts</strong> across 9 categories (gears &amp; shafts, synchronizers, bearings, valves &amp; control, sensors &amp; electrical, seals &amp; gaskets, housings &amp; covers, oil pump &amp; PTO, repair kits) covering ZF, Eaton, Volvo, WABCO, Dongfeng, Voith and Winner.</p><p>Workshops usually know the exact number from the old part or the gearbox type plate. Send us that number, the quantity and your destination port and we verify it before quoting — <strong>we do not publish unit prices online</strong>, and we reply with a formal quotation within 12 hours. If the number is worn off, send clear photos of the part and the gearbox type plate instead. Trade terms are T/T or L/C, shipped by sea, air or express worldwide. Direct contact: +86 152 9042 7751 or <a href=\"mailto:alex.zhou@hnautoparts.com\">alex.zhou@hnautoparts.com</a>. Full OEM list: <a href=\"/catalog.html\">53-part static catalog</a>.</p>"
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can a synchronizer problem be fixed by changing the gearbox oil?",
+   "a": "Fresh oil can improve a mild shift complaint caused by degraded lubricant, but it cannot restore a worn friction cone or damaged dog teeth. If grinding persists after an oil change with the correct grade, inspect the synchronizer."
+  },
+  {
+   "q": "Should I replace the whole synchronizer assembly or just the cone?",
+   "a": "Where a matched assembly or repair kit is available, replace the cone, hub and sleeve together. Mixing a new cone with a worn sleeve often brings the fault back quickly."
+  },
+  {
+   "q": "Do you publish prices on the website?",
+   "a": "No. We do not publish unit prices online. Pricing depends on the exact OEM part number, quantity and destination port, so we issue a formal quotation after you send us those details — normally within 12 hours."
+  },
+  {
+   "q": "My part number is worn off or I am not sure it is correct. Can you still help?",
+   "a": "Yes. Send clear photos of the old part from several angles, the gearbox type plate and the truck model. We check the number through our Shiyan partner supply chain and confirm the fitment before quoting."
+  },
+  {
+   "q": "Can you supply parts outside your 53-item online catalog?",
+   "a": "Send us the OEM part number, a photo of the old part, or the gearbox model and serial plate. We check availability and confirm before quoting."
+  },
+  {
+   "q": "What payment and shipping terms do you offer?",
+   "a": "T/T or L/C, shipped by sea, air or express worldwide. For new accounts we usually work with advance T/T or payment against copy of bill of lading; terms for repeat buyers are discussed case by case."
+  },
+  {
+   "q": "Do you supply genuine factory parts or aftermarket replacements?",
+   "a": "We supply parts to the grade you specify — original / OEM-spec grade and aftermarket replacement grade — confirmed per part number before quoting. We do not offer counterfeit or trademark-infringing parts, and we do not mislabel aftermarket parts as genuine authorized items."
+  }
+ ],
+ "related": [
+  {
+   "label": "Full 53-Part OEM Catalog",
+   "href": "/catalog.html"
+  },
+  {
+   "label": "Buyer's Guides Hub",
+   "href": "/guides/index.html"
+  },
+  {
+   "label": "Identify Your Gearbox Before Ordering",
+   "href": "/guides/identify-heavy-truck-transmission-before-ordering-parts.html"
+  },
+  {
+   "label": "Full 53-Part OEM Catalog",
+   "href": "/catalog.html"
+  }
+ ]
 }

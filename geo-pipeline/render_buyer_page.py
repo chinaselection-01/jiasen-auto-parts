@@ -179,12 +179,32 @@ def build_jsonld(d):
     return [article, org, faq, crumb]
 
 
+H2_CONTEXT_DEPENDENT = re.compile(
+    r'^where jiasen fits$|^where this |for this category|in this range|^how to read this report',
+    re.I)
+
+
+sys.path.insert(0, os.path.normpath(os.path.join(ROOT, '../seo-keywords')))
+try:
+    import fix_h2_self_contained as _h2fix
+except ImportError:
+    _h2fix = None
+
+
+def normalize_h2(h2, d):
+    """Make every H2 standalone-readable (GEO chunking rule): no vague 'Where JIASEN fits',
+    no 'this range / this category / Where this X fits' that need surrounding context."""
+    if _h2fix is None or not H2_CONTEXT_DEPENDENT.search(h2.strip()):
+        return h2
+    return _h2fix.fix(h2, d)
+
+
 def render(d):
     page_url = BASE + 'guides/' + d['slug']
     ld = '\n'.join('<script type="application/ld+json">\n%s\n</script>' %
                    json.dumps(b, ensure_ascii=False, indent=2) for b in build_jsonld(d))
     sections_html = '\n'.join(
-        '<section class="gp-sec"><h2>%s</h2>%s</section>' % (html.escape(s['h2']), rel_all(s['html']))
+        '<section class="gp-sec"><h2>%s</h2>%s</section>' % (html.escape(normalize_h2(s['h2'], d)), rel_all(s['html']))
         for s in d['sections'])
     faq_html = '\n'.join(
         '<details class="gp-faq"><summary>%s</summary><p>%s</p></details>' %
