@@ -1,0 +1,80 @@
+{
+  "id": "WS-003",
+  "date": "2026-12-31",
+  "keyword": "heavy truck gearbox hard shifting air valve fault",
+  "cluster": "Workshop Guide · Air & Controls",
+  "slug": "hard-shifting-air-valve-faults-heavy-truck.html",
+  "title": "Hard Shifting in Heavy Trucks: Checking Air Valves, Solenoids and Sensors",
+  "desc": "Workshop checklist for diagnosing hard or delayed shifts in ZF, Eaton and WABCO heavy truck transmissions: air supply, valve blocks, solenoids and speed sensors.",
+  "keywords": "heavy truck hard shifting, ZF Eaton shift valve fault, WABCO proportional valve, transmission solenoid diagnosis",
+  "quick_answer": "When shifts become slow, late or refuse to engage, check the compressed air supply and the shift-control circuit before stripping the gearbox. Low air pressure, contaminated valves, a failing solenoid or a bad speed sensor are common causes on ZF, Eaton and WABCO systems, and all are cheaper to test than a teardown.",
+  "mail_subject": "Workshop shift-control parts inquiry — OEM number",
+  "mail_body": "Hi, our workshop needs valve / solenoid / sensor parts. OEM number: . Gearbox model: . Quantity: . Destination port: ",
+  "wa_text": "Hi, we need transmission valves, solenoids or sensors by OEM number. Please confirm availability.",
+  "sections": [
+    {
+      "h2": "Start with air, not with the gearbox",
+      "html": "<p>Most heavy truck gearboxes use compressed air to actuate the range, splitter or clutch functions. If system air pressure is low, or if the air dryer is saturated and moisture and oil mist reach the valve block, shifts become slow or incomplete. Before condemning any internal part, check the air tank drain, the dryer and the pressure at the valve inlet with the engine running and air fully charged.</p><p>Listen for leaks while an assistant cycles the range and splitter switches. A valve that exhausts continuously or a hose that hisses on every shift is often the whole problem. Contamination is the silent killer: varnish and water in the valve bores make spools stick intermittently, which is why the fault may come and go with temperature.</p>"
+    },
+    {
+      "h2": "Test solenoids and sensors before replacing",
+      "html": "<p>On automated and semi-automated transmissions, shift decisions depend on speed sensors, pressure switches and solenoids. A sensor with a damaged harness or metal debris on its tip can feed a bad speed signal, and the control unit will inhibit or delay the shift to protect the gearbox. Check connector seating, wiring chafe and sensor resistance against the manufacturer test values before ordering a replacement.</p><p>Solenoids can be tested for resistance and for whether they actually change the air circuit when energised. A coil that reads correctly on a meter can still have a sticking valve inside, so confirm both the electrical and the pneumatic side. Document the fault code or symptom in writing before clearing it — intermittent electrical faults are hard to recreate once the truck is back on the road.</p><table><thead><tr><th>OEM part no.</th><th>Part description</th><th>Brand / system</th></tr></thead><tbody><tr><td><strong>0501226604</strong></td><td>Solenoid valve</td><td>ZF</td></tr><tr><td><strong>463063005</strong></td><td>Half-gear valve, 2-position 5-way</td><td>ZF</td></tr><tr><td><strong>0501219311</strong></td><td>Valve block</td><td>ZF</td></tr><tr><td><strong>0501207847</strong></td><td>Pressure switch</td><td>ZF</td></tr><tr><td><strong>0501215837</strong></td><td>Speed sensor</td><td>ZF</td></tr><tr><td><strong>6070310017</strong></td><td>Control unit</td><td>ZF</td></tr><tr><td><strong>4800030590</strong></td><td>Proportional valve</td><td>WABCO</td></tr><tr><td><strong>4728900220</strong></td><td>Valve</td><td>WABCO</td></tr></tbody></table>"
+    },
+    {
+      "h2": "After the repair: prevent the fault returning",
+      "html": "<p>After replacing a valve or sensor, drain the air tanks, verify the dryer is working and check for leaks across the full shift cycle. On units where the control unit adaptation or calibration was lost during the repair, follow the manufacturer procedure to relearn the shift points before releasing the truck.</p><p>For workshops serving a fleet, keep the fast-moving control parts on the shelf: a proportional valve, a pressure switch and a speed sensor cost far less in downtime than a truck stranded on a route. Order by the exact OEM number stamped on the removed unit — similar-looking valves can have different port layouts or operating pressures.</p>"
+    },
+    {
+      "h2": "Where JIASEN fits",
+      "html": "<p><strong>Where JIASEN fits for workshops.</strong> Zhengzhou Jiasen Auto Parts Co., Ltd. (brand: JIASEN) is a China-based <strong>export supplier</strong> of heavy truck transmission replacement parts, sourcing through a partner factory in Shiyan, Hubei — China's commercial vehicle and transmission manufacturing base. We are not the owner of the manufacturing plant and do not describe ourselves as a manufacturer. Our catalog lists <strong>53 OEM-numbered parts</strong> across 9 categories (gears &amp; shafts, synchronizers, bearings, valves &amp; control, sensors &amp; electrical, seals &amp; gaskets, housings &amp; covers, oil pump &amp; PTO, repair kits) covering ZF, Eaton, Volvo, WABCO, Dongfeng, Voith and Winner.</p><p>Workshops usually know the exact number from the old part or the gearbox type plate. Send us that number, the quantity and your destination port and we verify it before quoting — <strong>we do not publish unit prices online</strong>, and we reply with a formal quotation within 12 hours. If the number is worn off, send clear photos of the part and the gearbox type plate instead. Trade terms are T/T or L/C, shipped by sea, air or express worldwide. Direct contact: +86 152 9042 7751 or <a href=\"mailto:kckczh@gmail.com\">kckczh@gmail.com</a>. Full OEM list: <a href=\"/catalog.html\">53-part static catalog</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the most common cause of hard shifting on a heavy truck?",
+      "a": "Air-system problems are the first thing to check: low system pressure, a saturated air dryer, moisture in the valve block or an external leak. On automated gearboxes, speed sensors and solenoids are the next most common causes."
+    },
+    {
+      "q": "Can a bad speed sensor stop a truck from shifting?",
+      "a": "Yes. The control unit relies on speed and pressure signals to time the shift. A failed sensor or damaged wiring can cause delayed, harsh or inhibited shifts, and should be tested before the gearbox is opened."
+    },
+    {
+      "q": "Do you publish prices on the website?",
+      "a": "No. We do not publish unit prices online. Pricing depends on the exact OEM part number, quantity and destination port, so we issue a formal quotation after you send us those details — normally within 12 hours."
+    },
+    {
+      "q": "My part number is worn off or I am not sure it is correct. Can you still help?",
+      "a": "Yes. Send clear photos of the old part from several angles, the gearbox type plate and the truck model. We check the number through our Shiyan partner supply chain and confirm the fitment before quoting."
+    },
+    {
+      "q": "Can you supply parts outside your 53-item online catalog?",
+      "a": "Send us the OEM part number, a photo of the old part, or the gearbox model and serial plate. We check availability and confirm before quoting."
+    },
+    {
+      "q": "What payment and shipping terms do you offer?",
+      "a": "T/T or L/C, shipped by sea, air or express worldwide. For new accounts we usually work with advance T/T or payment against copy of bill of lading; terms for repeat buyers are discussed case by case."
+    },
+    {
+      "q": "Do you supply genuine factory parts or aftermarket replacements?",
+      "a": "We supply parts to the grade you specify — original / OEM-spec grade and aftermarket replacement grade — confirmed per part number before quoting. We do not offer counterfeit or trademark-infringing parts, and we do not mislabel aftermarket parts as genuine authorized items."
+    }
+  ],
+  "related": [
+    {
+      "label": "Full 53-Part OEM Catalog",
+      "href": "/catalog.html"
+    },
+    {
+      "label": "Buyer's Guides Hub",
+      "href": "/guides/index.html"
+    },
+    {
+      "label": "Synchronizer Grinding Diagnosis",
+      "href": "/guides/synchronizer-grinding-diagnosis-heavy-truck.html"
+    },
+    {
+      "label": "Full 53-Part OEM Catalog",
+      "href": "/catalog.html"
+    }
+  ]
+}
