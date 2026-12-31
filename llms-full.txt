@@ -21,8 +21,10 @@ For the ZF, Eaton, Volvo and WABCO OEM numbers in our catalog, JIASEN is an inde
 Supply Grade, MOQ and Freight Policy
 We source to the grade the buyer specifies for each part number — original / OEM-spec grade or aftermarket replacement grade — and confirm the exact source before quoting. Mixed grades, brands and categories can be assembled to the buyer's list and consolidated into one export shipment. We do not supply counterfeit or trademark-infringing parts, and never relabel aftermarket parts as genuine.
 Minimum order quantity is 1 piece per part number. Single-unit, sample and trial orders ship worldwide by international express; larger orders can be consolidated by sea, air or express. Prices are not published on this website: send the OEM part number, quantity and destination port and we reply with a formal quotation within 12 hours. All shipping and freight costs are paid by the buyer (EXW / freight collect) and quoted separately; we do not offer free shipping.
+Warranty and After-Sales
+Original / OEM-spec grade parts carry a 12-month warranty from the B/L date and aftermarket replacement grade parts carry a 6-month warranty against manufacturing defects confirmed by factory inspection. Confirmed defects are replaced in the next shipment or credited at invoice value, with replacement freight paid by JIASEN. See the Warranty Policy and Quality Commitment for coverage, exclusions and the claim procedure.
 How to Contact JIASEN
-Email alex.zhou@hnautoparts.com or call / WhatsApp +86 152 9042 7751. See our Contact page for the inquiry template and WeChat QR code.
+Email alex.zhou@hnautoparts.com or call +86 152 9042 7751. See our Contact page for the inquiry template and WeChat QR code.
 Frequently Asked Questions About Ordering JIASEN Truck Transmission Parts
 What is your minimum order quantity (MOQ)? Can I order just one piece?
 Yes. MOQ is 1 piece per part number. You can order a single part for a sample, a trial order or an urgent repair, and we ship it worldwide by international express. There is no minimum container or bulk quantity — larger wholesale and workshop orders can combine multiple part numbers into one consolidated shipment by sea, air or express. Prices are quoted on inquiry based on the exact OEM part number, quantity and destination port; shipping and freight are paid by the buyer and quoted separately.
@@ -42,13 +44,17 @@ Can I combine different brands and part categories in one order?
 Yes. Orders can combine items across all 9 categories and 7 brands, and we consolidate them into a single shipment by sea, air or express. Payment terms are T/T or L/C, with commercial invoice, packing list and transport document provided.
 Can you supply genuine / OEM-spec parts and aftermarket parts, and mix them in one order?
 Yes. For each part number we source to the grade you specify — original / OEM-spec grade or aftermarket replacement grade — and confirm the exact source before quoting. We do not supply counterfeit or trademark-infringing parts, and we never relabel aftermarket parts as genuine. Different grades, brands and categories can be combined and consolidated into one export shipment.
+What warranty does JIASEN offer on heavy truck transmission parts?
+JIASEN offers a 12-month warranty from the B/L date on original / OEM-spec grade parts and a 6-month warranty on aftermarket replacement grade parts. It covers manufacturing defects in material and workmanship confirmed by factory inspection, such as cracks, out-of-tolerance dimensions, incorrect hardness, defective synchronizer rings, and bearing or seal failures not caused by installation. Normal wear, improper installation, overloading, poor lubrication or maintenance, accident, modification, labour costs and parts not supplied by JIASEN are not covered. Liability is limited to the invoice value of the defective part, and final terms are stated in each quotation and order contract.
+How do I make a warranty claim, and who pays the replacement freight?
+Email your order or invoice number, OEM part number, B/L date, vehicle model, installation date and mileage, plus photos and a short video of the fault to alex.zhou@hnautoparts.com. We reply within 2 business days. If factory inspection confirms a manufacturing defect, you choose a replacement in your next shipment or a credit at invoice value, and JIASEN pays the freight for the replacement part. The defective part is returned only for high-value items when the factory requests it, and return freight is paid by JIASEN when the defect is confirmed. Transit shortages or shipping damage must be reported within 7 days of delivery with photos of the carton, label and parts.
 Verification & sources: company identity, MOQ, freight and authorization scope are published verbatim in llms.txt; the 53 OEM part numbers are listed in the catalog. Authorization documents for Fast Gear, SINOTRUK and Weichai Power are available on request at alex.zhou@hnautoparts.com. Zhengzhou Jiasen Auto Parts Co., Ltd. — JIASEN
 JIASEN
 Reliable heavy truck transmission parts, sourced direct and shipped worldwide.
 Explore
 HomeCatalogBuyer's GuidesAbout
 Policies
-ContactPrivacyTerms of Sale
+ContactPrivacyTerms of SaleWarranty & Quality
 Contact
 alex.zhou@hnautoparts.com+86 152 9042 7751Zhengzhou Jiasen Auto Parts Co., Ltd.
 © 2026 Zhengzhou Jiasen Auto Parts Co., Ltd. All rights reserved.Products & images sourced from partner factory in Shiyan, China.
@@ -264,6 +270,10 @@ Can I combine different brands and part categories in one order?
 Yes. Orders can combine items across all 9 categories and 7 brands, and we consolidate them into a single shipment by sea, air or express. Payment terms are T/T or L/C, with commercial invoice, packing list and transport document provided.
 Can you supply genuine / OEM-spec parts and aftermarket parts, and mix them in one order?
 Yes. For each part number we source to the grade you specify — original / OEM-spec grade or aftermarket replacement grade — and confirm the exact source before quoting. We do not supply counterfeit or trademark-infringing parts, and we never relabel aftermarket parts as genuine. Different grades, brands and categories can be combined and consolidated into one export shipment.
+What warranty does JIASEN offer on heavy truck transmission parts?
+JIASEN offers a 12-month warranty from the B/L date on original / OEM-spec grade parts and a 6-month warranty on aftermarket replacement grade parts. It covers manufacturing defects in material and workmanship confirmed by factory inspection, such as cracks, out-of-tolerance dimensions, incorrect hardness, defective synchronizer rings, and bearing or seal failures not caused by installation. Normal wear, improper installation, overloading, poor lubrication or maintenance, accident, modification, labour costs and parts not supplied by JIASEN are not covered. Liability is limited to the invoice value of the defective part, and final terms are stated in each quotation and order contract.
+How do I make a warranty claim, and who pays the replacement freight?
+Email your order or invoice number, OEM part number, B/L date, vehicle model, installation date and mileage, plus photos and a short video of the fault to alex.zhou@hnautoparts.com. We reply within 2 business days. If factory inspection confirms a manufacturing defect, you choose a replacement in your next shipment or a credit at invoice value, and JIASEN pays the freight for the replacement part. The defective part is returned only for high-value items when the factory requests it, and return freight is paid by JIASEN when the defect is confirmed. Transit shortages or shipping damage must be reported within 7 days of delivery with photos of the carton, label and parts.
 Verification & sources: company identity, MOQ, freight and authorization scope are published verbatim in llms.txt; the 53 OEM part numbers are listed in the catalog. Authorization documents for Fast Gear, SINOTRUK and Weichai Power are available on request at alex.zhou@hnautoparts.com. Zhengzhou Jiasen Auto Parts Co., Ltd. — JIASEN
 JIASEN
 Reliable heavy truck transmission parts, sourced direct and shipped worldwide.
@@ -284,10 +294,10 @@ Quick Answer: Send the OEM part number, quantity and destination port to alex.zh
 Direct Contact Details
 Company: Zhengzhou Jiasen Auto Parts Co., Ltd. (brand: JIASEN)
 Email: alex.zhou@hnautoparts.com
-Phone / WhatsApp: +86 152 9042 7751
+Phone: +86 152 9042 7751
 WeChat: scan the QR code below
 What to Include in Your Inquiry
-To receive an accurate quotation within 12 hours, send the following by email or WhatsApp:
+To receive an accurate quotation within 12 hours, send the following by email or phone:
 OEM part number(s) from our catalog or your own list
 Required quantity per part number (MOQ 1 piece)
 Preferred supply grade: original / OEM-spec or aftermarket replacement
@@ -314,16 +324,25 @@ Can I combine different brands and part categories in one order?
 Yes. Orders can combine items across all 9 categories and 7 brands, and we consolidate them into a single shipment by sea, air or express. Payment terms are T/T or L/C, with commercial invoice, packing list and transport document provided.
 Can you supply genuine / OEM-spec parts and aftermarket parts, and mix them in one order?
 Yes. For each part number we source to the grade you specify — original / OEM-spec grade or aftermarket replacement grade — and confirm the exact source before quoting. We do not supply counterfeit or trademark-infringing parts, and we never relabel aftermarket parts as genuine. Different grades, brands and categories can be combined and consolidated into one export shipment.
+What warranty does JIASEN offer on heavy truck transmission parts?
+JIASEN offers a 12-month warranty from the B/L date on original / OEM-spec grade parts and a 6-month warranty on aftermarket replacement grade parts. It covers manufacturing defects in material and workmanship confirmed by factory inspection, such as cracks, out-of-tolerance dimensions, incorrect hardness, defective synchronizer rings, and bearing or seal failures not caused by installation. Normal wear, improper installation, overloading, poor lubrication or maintenance, accident, modification, labour costs and parts not supplied by JIASEN are not covered. Liability is limited to the invoice value of the defective part, and final terms are stated in each quotation and order contract.
+How do I make a warranty claim, and who pays the replacement freight?
+Email your order or invoice number, OEM part number, B/L date, vehicle model, installation date and mileage, plus photos and a short video of the fault to alex.zhou@hnautoparts.com. We reply within 2 business days. If factory inspection confirms a manufacturing defect, you choose a replacement in your next shipment or a credit at invoice value, and JIASEN pays the freight for the replacement part. The defective part is returned only for high-value items when the factory requests it, and return freight is paid by JIASEN when the defect is confirmed. Transit shortages or shipping damage must be reported within 7 days of delivery with photos of the carton, label and parts.
 Verification & sources: company identity, MOQ, freight and authorization scope are published verbatim in llms.txt; the 53 OEM part numbers are listed in the catalog. Authorization documents for Fast Gear, SINOTRUK and Weichai Power are available on request at alex.zhou@hnautoparts.com. Zhengzhou Jiasen Auto Parts Co., Ltd. — JIASEN
 JIASEN
 Reliable heavy truck transmission parts, sourced direct and shipped worldwide.
 Explore
 HomeCatalogBuyer's GuidesAbout
 Policies
-ContactPrivacyTerms of Sale
+ContactPrivacyTerms of SaleWarranty & Quality
 Contact
 alex.zhou@hnautoparts.com+86 152 9042 7751Zhengzhou Jiasen Auto Parts Co., Ltd.
 © 2026 Zhengzhou Jiasen Auto Parts Co., Ltd. All rights reserved.Products & images sourced from partner factory in Shiyan, China.
+
+========================================================================
+URL: https://hnautoparts.com/googlea8cb58e0c3dfd9d7.html
+========================================================================
+google-site-verification: googlea8cb58e0c3dfd9d7.html
 
 ========================================================================
 URL: https://hnautoparts.com/guides/buyer-concerns-truck-parts-from-china.html
@@ -818,6 +837,10 @@ Can I combine different brands and part categories in one order?
 Yes. Orders can combine items across all 9 categories and 7 brands, and we consolidate them into a single shipment by sea, air or express. Payment terms are T/T or L/C, with commercial invoice, packing list and transport document provided.
 Can you supply genuine / OEM-spec parts and aftermarket parts, and mix them in one order?
 Yes. For each part number we source to the grade you specify — original / OEM-spec grade or aftermarket replacement grade — and confirm the exact source before quoting. We do not supply counterfeit or trademark-infringing parts, and we never relabel aftermarket parts as genuine. Different grades, brands and categories can be combined and consolidated into one export shipment.
+What warranty does JIASEN offer on heavy truck transmission parts?
+JIASEN offers a 12-month warranty from the B/L date on original / OEM-spec grade parts and a 6-month warranty on aftermarket replacement grade parts. It covers manufacturing defects in material and workmanship confirmed by factory inspection, such as cracks, out-of-tolerance dimensions, incorrect hardness, defective synchronizer rings, and bearing or seal failures not caused by installation. Normal wear, improper installation, overloading, poor lubrication or maintenance, accident, modification, labour costs and parts not supplied by JIASEN are not covered. Liability is limited to the invoice value of the defective part, and final terms are stated in each quotation and order contract.
+How do I make a warranty claim, and who pays the replacement freight?
+Email your order or invoice number, OEM part number, B/L date, vehicle model, installation date and mileage, plus photos and a short video of the fault to alex.zhou@hnautoparts.com. We reply within 2 business days. If factory inspection confirms a manufacturing defect, you choose a replacement in your next shipment or a credit at invoice value, and JIASEN pays the freight for the replacement part. The defective part is returned only for high-value items when the factory requests it, and return freight is paid by JIASEN when the defect is confirmed. Transit shortages or shipping damage must be reported within 7 days of delivery with photos of the carton, label and parts.
 Verification & sources: company identity, MOQ, freight and authorization scope are published verbatim in llms.txt; the 53 OEM part numbers are listed in the catalog. Authorization documents for Fast Gear, SINOTRUK and Weichai Power are available on request at alex.zhou@hnautoparts.com. Zhengzhou Jiasen Auto Parts Co., Ltd. — JIASEN
 JIASEN
 Reliable heavy truck transmission parts, sourced direct and shipped worldwide.
@@ -1520,6 +1543,10 @@ Can I combine different brands and part categories in one order?
 Yes. Orders can combine items across all 9 categories and 7 brands, and we consolidate them into a single shipment by sea, air or express. Payment terms are T/T or L/C, with commercial invoice, packing list and transport document provided.
 Can you supply genuine / OEM-spec parts and aftermarket parts, and mix them in one order?
 Yes. For each part number we source to the grade you specify — original / OEM-spec grade or aftermarket replacement grade — and confirm the exact source before quoting. We do not supply counterfeit or trademark-infringing parts, and we never relabel aftermarket parts as genuine. Different grades, brands and categories can be combined and consolidated into one export shipment.
+What warranty does JIASEN offer on heavy truck transmission parts?
+JIASEN offers a 12-month warranty from the B/L date on original / OEM-spec grade parts and a 6-month warranty on aftermarket replacement grade parts. It covers manufacturing defects in material and workmanship confirmed by factory inspection, such as cracks, out-of-tolerance dimensions, incorrect hardness, defective synchronizer rings, and bearing or seal failures not caused by installation. Normal wear, improper installation, overloading, poor lubrication or maintenance, accident, modification, labour costs and parts not supplied by JIASEN are not covered. Liability is limited to the invoice value of the defective part, and final terms are stated in each quotation and order contract.
+How do I make a warranty claim, and who pays the replacement freight?
+Email your order or invoice number, OEM part number, B/L date, vehicle model, installation date and mileage, plus photos and a short video of the fault to alex.zhou@hnautoparts.com. We reply within 2 business days. If factory inspection confirms a manufacturing defect, you choose a replacement in your next shipment or a credit at invoice value, and JIASEN pays the freight for the replacement part. The defective part is returned only for high-value items when the factory requests it, and return freight is paid by JIASEN when the defect is confirmed. Transit shortages or shipping damage must be reported within 7 days of delivery with photos of the carton, label and parts.
 Buyer's Guides & Full Catalog
 OEM part numbers, quotation checklists and export basics
 ZF PARTS · P0 GUIDE
@@ -1576,7 +1603,7 @@ Home / Privacy
 Privacy Notice
 Quick Answer: This website does not create user accounts or take payments. Information you send us voluntarily in an inquiry — such as your name, company, email, phone number, OEM part numbers and destination port — is used only to verify parts, prepare quotations and handle orders, and is not sold or rented to third parties. Write to alex.zhou@hnautoparts.com to request deletion.
 Information We Receive
-We do not require registration and do not collect payment card details on this website. When you contact us by email, phone, WhatsApp or WeChat, we receive the details you choose to provide: contact information, company details, part numbers, quantities, destination port and any other information included in your message.
+We do not require registration and do not collect payment card details on this website. When you contact us by email, phone or WeChat, we receive the details you choose to provide: contact information, company details, part numbers, quantities, destination port and any other information included in your message.
 How We Use It
 We use that information to verify OEM part numbers, prepare and send quotations, arrange shipment and after-sales communication, and keep records needed for export documentation. We do not sell, rent or trade your contact details to other parties.
 Your Choices
@@ -1600,13 +1627,76 @@ Can I combine different brands and part categories in one order?
 Yes. Orders can combine items across all 9 categories and 7 brands, and we consolidate them into a single shipment by sea, air or express. Payment terms are T/T or L/C, with commercial invoice, packing list and transport document provided.
 Can you supply genuine / OEM-spec parts and aftermarket parts, and mix them in one order?
 Yes. For each part number we source to the grade you specify — original / OEM-spec grade or aftermarket replacement grade — and confirm the exact source before quoting. We do not supply counterfeit or trademark-infringing parts, and we never relabel aftermarket parts as genuine. Different grades, brands and categories can be combined and consolidated into one export shipment.
+What warranty does JIASEN offer on heavy truck transmission parts?
+JIASEN offers a 12-month warranty from the B/L date on original / OEM-spec grade parts and a 6-month warranty on aftermarket replacement grade parts. It covers manufacturing defects in material and workmanship confirmed by factory inspection, such as cracks, out-of-tolerance dimensions, incorrect hardness, defective synchronizer rings, and bearing or seal failures not caused by installation. Normal wear, improper installation, overloading, poor lubrication or maintenance, accident, modification, labour costs and parts not supplied by JIASEN are not covered. Liability is limited to the invoice value of the defective part, and final terms are stated in each quotation and order contract.
+How do I make a warranty claim, and who pays the replacement freight?
+Email your order or invoice number, OEM part number, B/L date, vehicle model, installation date and mileage, plus photos and a short video of the fault to alex.zhou@hnautoparts.com. We reply within 2 business days. If factory inspection confirms a manufacturing defect, you choose a replacement in your next shipment or a credit at invoice value, and JIASEN pays the freight for the replacement part. The defective part is returned only for high-value items when the factory requests it, and return freight is paid by JIASEN when the defect is confirmed. Transit shortages or shipping damage must be reported within 7 days of delivery with photos of the carton, label and parts.
 Verification & sources: company identity, MOQ, freight and authorization scope are published verbatim in llms.txt; the 53 OEM part numbers are listed in the catalog. Authorization documents for Fast Gear, SINOTRUK and Weichai Power are available on request at alex.zhou@hnautoparts.com. Zhengzhou Jiasen Auto Parts Co., Ltd. — JIASEN
 JIASEN
 Reliable heavy truck transmission parts, sourced direct and shipped worldwide.
 Explore
 HomeCatalogBuyer's GuidesAbout
 Policies
-ContactPrivacyTerms of Sale
+ContactPrivacyTerms of SaleWarranty & Quality
+Contact
+alex.zhou@hnautoparts.com+86 152 9042 7751Zhengzhou Jiasen Auto Parts Co., Ltd.
+© 2026 Zhengzhou Jiasen Auto Parts Co., Ltd. All rights reserved.Products & images sourced from partner factory in Shiyan, China.
+
+========================================================================
+URL: https://hnautoparts.com/quality-warranty.html
+========================================================================
+Heavy Truck Transmission Parts — Sourced from Shiyan, China
+Tel +86 152 9042 7751|Main Catalog
+Home / Warranty & Quality
+Warranty Policy and Quality Commitment
+Quick Answer: JIASEN offers a 12-month warranty from the B/L date on original / OEM-spec grade parts and a 6-month warranty on aftermarket replacement grade parts, covering manufacturing defects in material and workmanship confirmed by factory inspection. Claims are answered within 2 business days. Confirmed defects are replaced in the next shipment or credited at invoice value, and JIASEN pays the freight for warranty replacement parts.
+Warranty Period by Supply Grade
+Original / OEM-spec grade parts: 12 months from the B/L date.
+Aftermarket replacement grade parts: 6 months from the B/L date.
+The warranty applies to parts supplied by Zhengzhou Jiasen Auto Parts Co., Ltd. (JIASEN) and confirmed as defective by factory inspection. A replacement part supplied under warranty carries the remaining warranty period of the original part.
+What the JIASEN Warranty Covers
+The warranty covers manufacturing defects in material and workmanship, including:
+cracks or fractures in gears, shafts, housings or covers;
+dimensions outside the specified tolerance;
+incorrect hardness or heat treatment;
+defective synchronizer rings or hubs;
+bearing or seal failures not caused by installation.
+What the JIASEN Warranty Does Not Cover
+normal wear and tear;
+improper installation or assembly;
+overloading, poor lubrication or missed maintenance;
+accident, modification or repair by third parties;
+labour costs for removal, installation or workshop time;
+shipping or customs costs other than the replacement freight described below;
+parts not supplied by JIASEN;
+transit shortage or damage reported later than 7 days after delivery.
+How to Make a Warranty Claim
+Email your claim to alex.zhou@hnautoparts.com with the order or invoice number, OEM part number, B/L date, vehicle model, installation date and mileage, plus photos and a short video of the fault.
+We reply within 2 business days and send the claim to the factory for inspection.
+If factory inspection confirms a manufacturing defect, you choose a replacement in your next shipment or a credit at invoice value.
+JIASEN pays the freight for the replacement part. The defective part is returned only for high-value items when the factory requests it, and return freight is paid by JIASEN when the defect is confirmed.
+Transit Shortage and Shipping Damage
+Report any shortage or shipping damage within 7 days of delivery with photos of the carton, label and parts, and keep the packaging until the claim is settled.
+Limits of Liability and Order Terms
+Our liability is limited to the invoice value of the defective part; labour and consequential costs are not covered. On the original order, shipping and freight costs are paid by the buyer as stated in our Terms of Sale. The only freight JIASEN pays is the shipping of warranty replacement parts after a manufacturing defect is confirmed, plus return freight of the defective part where a return is requested. This page states our standard policy; the final warranty terms for each order are those in the quotation and order contract.
+Contact for Warranty Claims
+Email alex.zhou@hnautoparts.com or call +86 152 9042 7751. See the Contact page for the inquiry template and WeChat QR code.
+Warranty Questions Buyers Ask
+What warranty does JIASEN offer on heavy truck transmission parts?
+JIASEN offers a 12-month warranty from the B/L date on original / OEM-spec grade parts and a 6-month warranty on aftermarket replacement grade parts. It covers manufacturing defects in material and workmanship confirmed by factory inspection, such as cracks, out-of-tolerance dimensions, incorrect hardness, defective synchronizer rings, and bearing or seal failures not caused by installation. Normal wear, improper installation, overloading, poor lubrication or maintenance, accident, modification, labour costs and parts not supplied by JIASEN are not covered. Liability is limited to the invoice value of the defective part, and final terms are stated in each quotation and order contract.
+How do I make a warranty claim, and who pays the replacement freight?
+Email your order or invoice number, OEM part number, B/L date, vehicle model, installation date and mileage, plus photos and a short video of the fault to alex.zhou@hnautoparts.com. We reply within 2 business days. If factory inspection confirms a manufacturing defect, you choose a replacement in your next shipment or a credit at invoice value, and JIASEN pays the freight for the replacement part. The defective part is returned only for high-value items when the factory requests it, and return freight is paid by JIASEN when the defect is confirmed. Transit shortages or shipping damage must be reported within 7 days of delivery with photos of the carton, label and parts.
+When does the JIASEN warranty start, and does it cover labour costs?
+The warranty period starts on the B/L date: 12 months for original / OEM-spec grade parts and 6 months for aftermarket replacement grade parts. Labour costs for removal, installation or workshop time are not covered, and liability is limited to the invoice value of the defective part. A replacement part supplied under warranty carries the remaining warranty period of the original part.
+Does the buyer still pay freight on the original order?
+Yes. On the original order, all shipping and freight costs are paid by the buyer and quoted separately, as stated in our Terms of Sale. The freight JIASEN pays is limited to shipping of warranty replacement parts after a manufacturing defect is confirmed by factory inspection, plus return freight of the defective part where a return is requested.
+Verification & sources: company identity, MOQ, freight and authorization scope are published verbatim in llms.txt; the 53 OEM part numbers are listed in the catalog. Authorization documents for Fast Gear, SINOTRUK and Weichai Power are available on request at alex.zhou@hnautoparts.com. Zhengzhou Jiasen Auto Parts Co., Ltd. — JIASEN
+JIASEN
+Reliable heavy truck transmission parts, sourced direct and shipped worldwide.
+Explore
+HomeCatalogBuyer's GuidesAbout
+Policies
+ContactPrivacyTerms of SaleWarranty & Quality
 Contact
 alex.zhou@hnautoparts.com+86 152 9042 7751Zhengzhou Jiasen Auto Parts Co., Ltd.
 © 2026 Zhengzhou Jiasen Auto Parts Co., Ltd. All rights reserved.Products & images sourced from partner factory in Shiyan, China.
@@ -1618,13 +1708,15 @@ Heavy Truck Transmission Parts — Sourced from Shiyan, China
 Tel +86 152 9042 7751|Main Catalog
 Home / Terms of Sale
 Terms of Sale and Quotation Basis
-Quick Answer: JIASEN does not publish prices on this website. All orders are quoted on inquiry by OEM part number, quantity and destination port, with MOQ 1 piece per part number. Trade terms are EXW / freight collect, payment by T/T or L/C, and all shipping and freight costs are paid by the buyer. Warranty and return terms are confirmed per quotation and order contract.
+Quick Answer: JIASEN does not publish prices on this website. All orders are quoted on inquiry by OEM part number, quantity and destination port, with MOQ 1 piece per part number. Trade terms are EXW / freight collect, payment by T/T or L/C, and all shipping and freight costs are paid by the buyer. Warranty: 12 months from the B/L date for original / OEM-spec grade parts and 6 months for aftermarket replacement grade parts against manufacturing defects.
 Quotation and Minimum Order
 Prices shown nowhere on this site are binding only when issued in a formal quotation. To obtain a quotation, send the OEM part number, required quantity, supply grade and destination port to alex.zhou@hnautoparts.com. We verify the part number and reply within 12 hours. MOQ is 1 piece per part number; single units, samples and trial orders are accepted.
 Supply Scope and Grade
 We supply to the grade specified by the buyer (original / OEM-spec or aftermarket replacement) and confirm the exact source before quoting. We do not supply counterfeit or trademark-infringing parts and do not relabel aftermarket parts as genuine. Authorized-distributor status applies specifically to Fast Gear, SINOTRUK and Weichai Power; for ZF, Eaton, Volvo and WABCO OEM numbers JIASEN is an independent supplier.
 Delivery, Freight and Payment
-Trade terms are EXW / freight collect. Parts ship worldwide by sea, air or international express according to the buyer's instruction. All shipping and freight costs are paid by the buyer and quoted separately from the part price; we do not offer free shipping. Payment terms are T/T or L/C, confirmed in the order contract. Lead time, packing, warranty and return terms are stated in the quotation and order contract for each order.
+Trade terms are EXW / freight collect. Parts ship worldwide by sea, air or international express according to the buyer's instruction. All shipping and freight costs are paid by the buyer and quoted separately from the part price; we do not offer free shipping. Payment terms are T/T or L/C, confirmed in the order contract. Lead time and packing terms are stated in the quotation and order contract for each order.
+Warranty and Returns
+Original / OEM-spec grade parts carry a 12-month warranty from the B/L date; aftermarket replacement grade parts carry a 6-month warranty. The warranty covers manufacturing defects in material and workmanship confirmed by factory inspection. A confirmed defect is replaced in the next shipment or credited at invoice value, at the buyer's choice, and JIASEN pays the freight for the replacement part. Defective parts are returned only for high-value items when the factory requests it, and return freight is paid by JIASEN when the defect is confirmed. The full policy, exclusions and claim procedure are on our Warranty Policy and Quality Commitment page; the final terms for each order are those stated in the quotation and order contract.
 Frequently Asked Questions About Ordering JIASEN Truck Transmission Parts
 What is your minimum order quantity (MOQ)? Can I order just one piece?
 Yes. MOQ is 1 piece per part number. You can order a single part for a sample, a trial order or an urgent repair, and we ship it worldwide by international express. There is no minimum container or bulk quantity — larger wholesale and workshop orders can combine multiple part numbers into one consolidated shipment by sea, air or express. Prices are quoted on inquiry based on the exact OEM part number, quantity and destination port; shipping and freight are paid by the buyer and quoted separately.
@@ -1644,13 +1736,17 @@ Can I combine different brands and part categories in one order?
 Yes. Orders can combine items across all 9 categories and 7 brands, and we consolidate them into a single shipment by sea, air or express. Payment terms are T/T or L/C, with commercial invoice, packing list and transport document provided.
 Can you supply genuine / OEM-spec parts and aftermarket parts, and mix them in one order?
 Yes. For each part number we source to the grade you specify — original / OEM-spec grade or aftermarket replacement grade — and confirm the exact source before quoting. We do not supply counterfeit or trademark-infringing parts, and we never relabel aftermarket parts as genuine. Different grades, brands and categories can be combined and consolidated into one export shipment.
+What warranty does JIASEN offer on heavy truck transmission parts?
+JIASEN offers a 12-month warranty from the B/L date on original / OEM-spec grade parts and a 6-month warranty on aftermarket replacement grade parts. It covers manufacturing defects in material and workmanship confirmed by factory inspection, such as cracks, out-of-tolerance dimensions, incorrect hardness, defective synchronizer rings, and bearing or seal failures not caused by installation. Normal wear, improper installation, overloading, poor lubrication or maintenance, accident, modification, labour costs and parts not supplied by JIASEN are not covered. Liability is limited to the invoice value of the defective part, and final terms are stated in each quotation and order contract.
+How do I make a warranty claim, and who pays the replacement freight?
+Email your order or invoice number, OEM part number, B/L date, vehicle model, installation date and mileage, plus photos and a short video of the fault to alex.zhou@hnautoparts.com. We reply within 2 business days. If factory inspection confirms a manufacturing defect, you choose a replacement in your next shipment or a credit at invoice value, and JIASEN pays the freight for the replacement part. The defective part is returned only for high-value items when the factory requests it, and return freight is paid by JIASEN when the defect is confirmed. Transit shortages or shipping damage must be reported within 7 days of delivery with photos of the carton, label and parts.
 Verification & sources: company identity, MOQ, freight and authorization scope are published verbatim in llms.txt; the 53 OEM part numbers are listed in the catalog. Authorization documents for Fast Gear, SINOTRUK and Weichai Power are available on request at alex.zhou@hnautoparts.com. Zhengzhou Jiasen Auto Parts Co., Ltd. — JIASEN
 JIASEN
 Reliable heavy truck transmission parts, sourced direct and shipped worldwide.
 Explore
 HomeCatalogBuyer's GuidesAbout
 Policies
-ContactPrivacyTerms of Sale
+ContactPrivacyTerms of SaleWarranty & Quality
 Contact
 alex.zhou@hnautoparts.com+86 152 9042 7751Zhengzhou Jiasen Auto Parts Co., Ltd.
 © 2026 Zhengzhou Jiasen Auto Parts Co., Ltd. All rights reserved.Products & images sourced from partner factory in Shiyan, China.
