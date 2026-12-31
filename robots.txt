@@ -2,3 +2,18 @@ User-agent: *
 Allow: /
 
 Sitemap: https://hnautoparts.com/sitemap.xml
+
+# Explicitly welcome AI crawlers and answer engines
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+ErrorPage: https://hnautoparts.com/404.html
