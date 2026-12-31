@@ -13,8 +13,8 @@ PAGES_DIR = os.path.join(PIPELINE, 'pages')
 BASE = 'https://hnautoparts.com/'
 TEL_DISPLAY = '+86 152 9042 7751'
 TEL_HREF = 'tel:+8615290427751'
-# Temporary contact email provided by the company (personal Gmail of kun cheng zhou).
-CONTACT_EMAIL = 'kckczh@gmail.com'
+# Official company contact email.
+CONTACT_EMAIL = 'alex.zhou@hnautoparts.com'
 AUTH_STRIP = ('<div class="gp-auth"><strong>Authorized Distributor:</strong> '
               'Fast Gear (Shaanxi Fast Gear) &middot; SINOTRUK (China National Heavy Duty Truck Group) '
               '&middot; Weichai Power &mdash; authorization documents available on request. '

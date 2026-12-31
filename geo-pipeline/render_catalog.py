@@ -6,7 +6,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://hnautoparts.com/'
 TEL_DISPLAY = '+86 152 9042 7751'
 TEL_HREF = 'tel:+8615290427751'
-CONTACT_EMAIL = 'kckczh@gmail.com'
+CONTACT_EMAIL = 'alex.zhou@hnautoparts.com'
 TODAY = datetime.date.today().isoformat()
 p = json.load(open(os.path.join(ROOT, 'products.json'), encoding='utf-8'))
 

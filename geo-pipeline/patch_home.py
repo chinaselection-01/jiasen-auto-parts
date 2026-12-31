@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://hnautoparts.com/'
 TEL_DISPLAY = '+86 152 9042 7751'
 TEL_HREF = 'tel:+8615290427751'
-CONTACT_EMAIL = 'kckczh@gmail.com'
+CONTACT_EMAIL = 'alex.zhou@hnautoparts.com'
 QUICK = ('Zhengzhou Jiasen Auto Parts Co., Ltd. (brand JIASEN) is an authorized distributor of '
          'Fast Gear (Shaanxi Fast Gear), SINOTRUK (China National Heavy Duty Truck Group) and Weichai '
          'Power, and a China-based export supplier of OEM-numbered heavy truck transmission replacement '
@@ -47,7 +47,7 @@ ORG = {
     '@type': 'Organization', '@id': BASE + '#organization',
     'name': 'Zhengzhou Jiasen Auto Parts Co., Ltd.', 'alternateName': 'JIASEN', 'url': BASE,
     'description': 'Authorized distributor of Fast Gear, SINOTRUK and Weichai Power; export supplier of heavy truck transmission replacement parts, sourcing from a partner factory in Shiyan, Hubei, China.',
-    'email': 'kckczh@gmail.com',
+    'email': 'alex.zhou@hnautoparts.com',
     'address': {'@type': 'PostalAddress', 'addressLocality': 'Zhengzhou',
                 'addressRegion': 'Henan', 'addressCountry': 'CN'}
 }

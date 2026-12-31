@@ -1,6 +1,6 @@
 /* ============ STATE ============ */
 const state = { cat: '', brand: '', search: '' };
-const INQUIRY_EMAIL = 'kckczh@gmail.com';
+const INQUIRY_EMAIL = 'alex.zhou@hnautoparts.com';
 
 const CAT_ICONS = {
   'Gears & Shafts': '⚙',
