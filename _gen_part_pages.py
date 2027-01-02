@@ -15,6 +15,11 @@ EMAIL = 'alex.zhou@hnautoparts.com'
 CAT_SLUG = {'Gears & Shafts': 'gears-shafts', 'Synchronizers': 'synchronizers', 'Bearings': 'bearings', 'Valves & Control': 'valves-control', 'Sensors & Electrical': 'sensors-electrical', 'Seals & Gaskets': 'seals-gaskets', 'Housings & Covers': 'housings-covers', 'Oil Pump & PTO': 'oil-pump-pto', 'Repair Kits': 'repair-kits'}
 PHONE = '+86 152 9042 7751'
 AUTH_BRANDS = {'Fast Gear', 'SINOTRUK', 'Weichai'}
+# brand reference pages (brands/<slug>.html) — keep in sync with _gen_brand_pages.py
+BRAND_SLUG = {'ZF': 'zf', 'Eaton': 'eaton', 'Wabco': 'wabco', 'Volvo': 'volvo',
+              'Dongfeng': 'dongfeng', 'Winner': 'winner', 'Voith': 'voith'}
+BRAND_DISPLAY = {'ZF': 'ZF', 'Eaton': 'Eaton', 'Wabco': 'WABCO', 'Volvo': 'Volvo',
+                 'Dongfeng': 'Dongfeng', 'Winner': 'Winner', 'Voith': 'Voith'}
 
 products = json.load(open(ROOT / 'products.json', encoding='utf-8'))
 cats = collections.Counter(p['cat'] for p in products)
@@ -173,7 +178,7 @@ def build_page(p):
       <tr><th>Part number</th><td><strong>{esc(num)}</strong></td></tr>
       <tr><th>Part name</th><td>{esc(name)}</td></tr>
       <tr><th>Category</th><td><a href="../categories/{CAT_SLUG[p["cat"]]}.html">{esc(p["cat"])}</a></td></tr>
-      <tr><th>Brand reference</th><td>{esc(p["brand"])}</td></tr>
+      <tr><th>Brand reference</th><td><a href="../brands/{BRAND_SLUG[p["brand"]]}.html">{esc(BRAND_DISPLAY[p["brand"]])}</a></td></tr>
       <tr><th>Supply grade</th><td>Original / OEM-spec or aftermarket replacement — confirmed before quoting</td></tr>
       <tr><th>MOQ</th><td>1 piece per part number</td></tr>
       <tr><th>Freight</th><td>Paid by the buyer (EXW / freight collect), quoted separately</td></tr>

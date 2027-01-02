@@ -1813,6 +1813,138 @@ alex.zhou@hnautoparts.com+86 152 9042 7751Zhengzhou Jiasen Auto Parts Co., Ltd.
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ========================================================================
 URL: https://hnautoparts.com/parts/1316303033-countershaft-layshaft.html
 ========================================================================
@@ -2573,3 +2705,220 @@ Q: What is the MOQ for repair kits parts?
 A: MOQ is 1 piece per part number, so you can order a single repair kits part as a sample or trial order. Small orders ship worldwide by international express; larger orders can combine parts from any category into one consolidated shipment.
 Q: Can JIASEN supply repair kits parts that are not listed?
 A: Yes. The online catalog covers 53 listed numbers; if your repair kits part number is not shown, email alex.zhou@hnautoparts.com with the OEM number, gearbox model and photos of the part and JIASEN will source it and reply within 12 hours. Freight is paid by the buyer (EXW / freight collect).
+
+========================================================================
+URL: https://hnautoparts.com/brands.html
+========================================================================
+Quick Answer: JIASEN's 53 heavy truck transmission parts are listed under 7 brand references — ZF (41), Eaton (6), WABCO (2), Volvo (1), Dongfeng (1), Winner (1), Voith (1) — across 9 categories. MOQ is 1 piece per part number; quotation within 12 hours; freight paid by the buyer.
+Heavy Truck Transmission Parts by Brand Reference and OEM Number
+Authorized distributor of Fast Gear, SINOTRUK and Weichai Power; independent export supplier for ZF, Eaton, WABCO, Volvo, Dongfeng, Winner and Voith numbers — no authorization claimed from those manufacturers.
+- ZF (41 parts, 8 categories): https://hnautoparts.com/brands/zf.html
+- Eaton (6 parts, 3 categories): https://hnautoparts.com/brands/eaton.html
+- WABCO (2 parts, 1 categories): https://hnautoparts.com/brands/wabco.html
+- Volvo (1 parts, 1 categories): https://hnautoparts.com/brands/volvo.html
+- Dongfeng (1 parts, 1 categories): https://hnautoparts.com/brands/dongfeng.html
+- Winner (1 parts, 1 categories): https://hnautoparts.com/brands/winner.html
+- Voith (1 parts, 1 categories): https://hnautoparts.com/brands/voith.html
+  ZF by category: Gears & Shafts (9), Synchronizers (7), Bearings (3), Valves & Control (4), Sensors & Electrical (5), Seals & Gaskets (6), Housings & Covers (4), Oil Pump & PTO (3)
+  Eaton by category: Gears & Shafts (4), Housings & Covers (1), Repair Kits (1)
+  WABCO by category: Valves & Control (2)
+  Volvo by category: Synchronizers (1)
+  Dongfeng by category: Bearings (1)
+  Winner by category: Oil Pump & PTO (1)
+  Voith by category: Repair Kits (1)
+Q: How are the parts organized by brand and by OEM number?
+A: Each brand page groups every OEM part number under that brand reference by category and links to the individual part page. The brand × category matrix on this page connects each of the 7 brands with each of the 9 categories, so you can move from a brand to its category listings — or from a category page to the brands listed in it — in one click. To search a part number directly, use the OEM part number lookup tool.
+Q: Does a brand reference mean JIASEN is authorized by that brand?
+A: No. A brand reference means the part number follows that manufacturer's numbering. JIASEN's authorized-distributor status covers Fast Gear, SINOTRUK and Weichai Power only. For ZF, Eaton, WABCO, Volvo, Dongfeng, Winner and Voith numbers JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts, does not claim authorization from those manufacturers, and never relabels aftermarket parts as genuine.
+Q: Can parts from different brands be combined in one order?
+A: Yes. MOQ is 1 piece per part number. Parts from different brand pages and categories can be combined into one consolidated shipment. Freight is paid by the buyer (EXW / freight collect) and quoted separately; quotations are sent within 12 hours.
+Q: What if my brand or part number is not listed on this site?
+A: The online catalog covers 53 OEM-numbered parts. If your brand reference or part number is not shown, email alex.zhou@hnautoparts.com with the OEM number, gearbox model and photos of the part; JIASEN will confirm availability and reply within 12 hours.
+
+========================================================================
+URL: https://hnautoparts.com/brands/zf.html
+========================================================================
+Quick Answer: JIASEN lists 41 OEM-numbered parts referenced to ZF part numbers, across 8 categories: Gears & Shafts (9), Synchronizers (7), Bearings (3), Valves & Control (4), Sensors & Electrical (5), Seals & Gaskets (6), Housings & Covers (4), Oil Pump & PTO (3). MOQ is 1 piece per part number; quotation within 12 hours; freight paid by the buyer.
+ZF-Referenced Heavy Truck Transmission Parts — OEM Part Numbers by Category
+JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for ZF OEM numbers. We do not claim authorization from ZF, and we never relabel aftermarket parts as genuine. Supply grade is confirmed with the buyer before quoting.
+ZF part numbers make up 41 of the 53 parts in the JIASEN catalog, covering eight of the nine categories: gears and shafts (countershafts, helical gears, main shafts, output shafts, sun and planetary gears, and a turbine shaft), synchronizers, bearings, valves and control units, sensors, seals and gaskets, housings and covers, and oil pump and PTO parts including a hydraulic retarder assembly.
+Every part on this page is quoted by OEM number. Send the number, the gearbox model and the quantity; JIASEN confirms the supply grade (original / OEM-spec or aftermarket replacement) before quoting. MOQ is 1 piece per part number, quotation is within 12 hours, and freight is paid by the buyer (EXW / freight collect).
+[Gears & Shafts]
+- OEM 1316303033 — Countershaft / Layshaft : https://hnautoparts.com/parts/1316303033-countershaft-layshaft.html
+- OEM 1316302067 — Helical Gear : https://hnautoparts.com/parts/1316302067-helical-gear.html
+- OEM 1347304031 — Helical Gear : https://hnautoparts.com/parts/1347304031-helical-gear.html
+- OEM 0091303144 — Helical Gear : https://hnautoparts.com/parts/0091303144-helical-gear.html
+- OEM 1308232011 — Output Shaft : https://hnautoparts.com/parts/1308232011-output-shaft.html
+- OEM 1335303031 — Main Shaft 18/13 Teeth : https://hnautoparts.com/parts/1335303031-main-shaft-18-13-teeth.html
+- OEM 4181295050 — Sun Gear : https://hnautoparts.com/parts/4181295050-sun-gear.html
+- OEM 4130203025 — Turbine Shaft : https://hnautoparts.com/parts/4130203025-turbine-shaft.html
+- OEM 1358332262 — Planetary Gear 28T : https://hnautoparts.com/parts/1358332262-planetary-gear-28t.html
+[Synchronizers]
+- OEM 1316304159 — Synchronizer Cone Hub : https://hnautoparts.com/parts/1316304159-synchronizer-cone-hub.html
+- OEM 1316304190 — Half-Gear Synchronizer Cone Hub : https://hnautoparts.com/parts/1316304190-half-gear-synchronizer-cone-hub.html
+- OEM 1333304033 — 3rd/4th Gear Synchronizer : https://hnautoparts.com/parts/1333304033-3rd-4th-gear-synchronizer.html
+- OEM 1358202023 — Synchronizer Assembly : https://hnautoparts.com/parts/1358202023-synchronizer-assembly.html
+- OEM 1316333034 — Sliding Sleeve : https://hnautoparts.com/parts/1316333034-sliding-sleeve.html
+- OEM Repair Kit — 3rd/4th Synchronizer Repair Kit : https://hnautoparts.com/parts/repair-kit-3rd-4th-synchronizer-repair-kit.html
+- OEM 1356298016 — Half-Gear Synchronizer Repair Kit : https://hnautoparts.com/parts/1356298016-half-gear-synchronizer-repair-kit.html
+[Bearings]
+- OEM 0735321106 — Needle Bearing : https://hnautoparts.com/parts/0735321106-needle-bearing.html
+- OEM 0730335813 — Ball Bearing : https://hnautoparts.com/parts/0730335813-ball-bearing.html
+- OEM 0735298169 — Needle Bearing : https://hnautoparts.com/parts/0735298169-needle-bearing.html
+[Valves & Control]
+- OEM 0501226604 — Solenoid Valve : https://hnautoparts.com/parts/0501226604-solenoid-valve.html
+- OEM 463063005 — Half-Gear Valve 2-Position 5-Way : https://hnautoparts.com/parts/463063005-half-gear-valve-2-position-5-way.html
+- OEM 0501219311 — Valve Block : https://hnautoparts.com/parts/0501219311-valve-block.html
+- OEM 6070310017 — Control Unit : https://hnautoparts.com/parts/6070310017-control-unit.html
+[Sensors & Electrical]
+- OEM 0501215837 — Speed Sensor : https://hnautoparts.com/parts/0501215837-speed-sensor.html
+- OEM 0501329726 — Speed Sensor : https://hnautoparts.com/parts/0501329726-speed-sensor.html
+- OEM 0501332739 — Sensor : https://hnautoparts.com/parts/0501332739-sensor.html
+- OEM P1001029785 — Transmission Solenoid : https://hnautoparts.com/parts/p1001029785-transmission-solenoid.html
+- OEM 0501207847 — Pressure Switch : https://hnautoparts.com/parts/0501207847-pressure-switch.html
+[Seals & Gaskets]
+- OEM 1315304085 — Washer : https://hnautoparts.com/parts/1315304085-washer.html
+- OEM 0730106906 — Adjusting Shim : https://hnautoparts.com/parts/0730106906-adjusting-shim.html
+- OEM 1315307013 — Paper Gasket : https://hnautoparts.com/parts/1315307013-paper-gasket.html
+- OEM 0750111341 — Oil Seal : https://hnautoparts.com/parts/0750111341-oil-seal.html
+- OEM 0501328748 — Piston Seal Ring : https://hnautoparts.com/parts/0501328748-piston-seal-ring.html
+- OEM 0634349854 — O-Ring : https://hnautoparts.com/parts/0634349854-o-ring.html
+[Housings & Covers]
+- OEM 1316221015 — Clutch Housing : https://hnautoparts.com/parts/1316221015-clutch-housing.html
+- OEM 1316338002 — Output Flange : https://hnautoparts.com/parts/1316338002-output-flange.html
+- OEM 1315307742 — Shift Housing : https://hnautoparts.com/parts/1315307742-shift-housing.html
+- OEM 1358306081 — Shift Fork : https://hnautoparts.com/parts/1358306081-shift-fork.html
+[Oil Pump & PTO]
+- OEM 0501217385 — Transmission Oil Pump : https://hnautoparts.com/parts/0501217385-transmission-oil-pump.html
+- OEM 16S151 — Front PTO Bearing & Pump Wheel Set : https://hnautoparts.com/parts/16s151-front-pto-bearing-pump-wheel-set.html
+- OEM 6093050100 — Hydraulic Retarder Assembly : https://hnautoparts.com/parts/6093050100-hydraulic-retarder-assembly.html
+Q: Which ZF part numbers does JIASEN list?
+A: JIASEN lists 41 part numbers referenced to ZF across 8 categories: Gears & Shafts (9), Synchronizers (7), Bearings (3), Valves & Control (4), Sensors & Electrical (5), Seals & Gaskets (6), Housings & Covers (4), Oil Pump & PTO (3). Each number is shown in the tables on this page with a link to its part page. Supply grade (original / OEM-spec or aftermarket replacement) is confirmed before quoting; MOQ is 1 piece per part number.
+Q: Is JIASEN an authorized ZF distributor?
+A: No. JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for ZF OEM numbers and does not claim authorization from ZF or affiliation with ZF. JIASEN's authorized-distributor status covers Fast Gear, SINOTRUK and Weichai Power only. Supply grade is confirmed with the buyer before quoting, and aftermarket parts are never relabelled as genuine.
+Q: What is the MOQ for ZF-referenced parts?
+A: MOQ is 1 piece per part number, so you can order a single ZF-referenced part as a sample or trial order and ship it worldwide by international express. Parts from other brand pages and categories can be combined into one consolidated shipment. Freight is paid by the buyer (EXW / freight collect) and quoted separately.
+Q: How do I get a price for a ZF-referenced part?
+A: Email alex.zhou@hnautoparts.com with the OEM part number, quantity and destination port, or use the inquiry link next to any part number on this page. JIASEN replies with a formal quotation within 12 hours. No prices are published online — prices are quoted on inquiry only.
+
+========================================================================
+URL: https://hnautoparts.com/brands/eaton.html
+========================================================================
+Quick Answer: JIASEN lists 6 OEM-numbered parts referenced to Eaton part numbers, across 3 categories: Gears & Shafts (4), Housings & Covers (1), Repair Kits (1). MOQ is 1 piece per part number; quotation within 12 hours; freight paid by the buyer.
+Eaton-Referenced Heavy Truck Transmission Parts — OEM Part Numbers
+JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for Eaton OEM numbers. We do not claim authorization from Eaton, and we never relabel aftermarket parts as genuine. Supply grade is confirmed with the buyer before quoting.
+Six parts in the catalog are referenced to Eaton part numbers: four gears and shafts — countershaft 4303238, transmission gear 4306541, main shaft K19202 and output shaft 4306305 — plus an 18-speed top cover assembly and an Eaton Cummins output shaft rotor repair kit (ECCN-1019).
+Each part is quoted by OEM number: send the number, the gearbox model and the quantity, and JIASEN confirms the supply grade (original / OEM-spec or aftermarket replacement) before quoting. MOQ is 1 piece per part number, quotation is within 12 hours, and freight is paid by the buyer (EXW / freight collect).
+[Gears & Shafts]
+- OEM 4303238 — Countershaft : https://hnautoparts.com/parts/4303238-countershaft.html
+- OEM 4306541 — Transmission Gear : https://hnautoparts.com/parts/4306541-transmission-gear.html
+- OEM K19202 — Main Shaft : https://hnautoparts.com/parts/k19202-main-shaft.html
+- OEM 4306305 — Output Shaft : https://hnautoparts.com/parts/4306305-output-shaft.html
+[Housings & Covers]
+- OEM 18-Speed — Top Cover Assembly : https://hnautoparts.com/parts/18-speed-top-cover-assembly.html
+[Repair Kits]
+- OEM ECCN-1019 — Output Shaft Rotor Repair Kit : https://hnautoparts.com/parts/eccn-1019-output-shaft-rotor-repair-kit.html
+Q: Which Eaton part numbers does JIASEN list?
+A: JIASEN lists 6 part numbers referenced to Eaton across 3 categories: Gears & Shafts (4), Housings & Covers (1), Repair Kits (1). Each number is shown in the tables on this page with a link to its part page. Supply grade (original / OEM-spec or aftermarket replacement) is confirmed before quoting; MOQ is 1 piece per part number.
+Q: Is JIASEN an authorized Eaton distributor?
+A: No. JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for Eaton OEM numbers and does not claim authorization from Eaton or affiliation with Eaton. JIASEN's authorized-distributor status covers Fast Gear, SINOTRUK and Weichai Power only. Supply grade is confirmed with the buyer before quoting, and aftermarket parts are never relabelled as genuine.
+Q: What is the MOQ for Eaton-referenced parts?
+A: MOQ is 1 piece per part number, so you can order a single Eaton-referenced part as a sample or trial order and ship it worldwide by international express. Parts from other brand pages and categories can be combined into one consolidated shipment. Freight is paid by the buyer (EXW / freight collect) and quoted separately.
+Q: How do I get a price for a Eaton-referenced part?
+A: Email alex.zhou@hnautoparts.com with the OEM part number, quantity and destination port, or use the inquiry link next to any part number on this page. JIASEN replies with a formal quotation within 12 hours. No prices are published online — prices are quoted on inquiry only.
+
+========================================================================
+URL: https://hnautoparts.com/brands/wabco.html
+========================================================================
+Quick Answer: JIASEN lists 2 OEM-numbered parts referenced to WABCO part numbers, in one category: Valves & Control (2). MOQ is 1 piece per part number; quotation within 12 hours; freight paid by the buyer.
+WABCO-Referenced Heavy Truck Transmission Parts — OEM Part Numbers
+JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for WABCO OEM numbers. We do not claim authorization from WABCO, and we never relabel aftermarket parts as genuine. Supply grade is confirmed with the buyer before quoting.
+Two valves in the catalog are referenced to WABCO part numbers: a proportional valve (4800030590) and a valve (4728900220), both listed under Valves & Control.
+Both are quoted by OEM number: send the number, the gearbox model and the quantity, and JIASEN confirms the supply grade (original / OEM-spec or aftermarket replacement) before quoting. MOQ is 1 piece per part number, quotation is within 12 hours, and freight is paid by the buyer (EXW / freight collect).
+[Valves & Control]
+- OEM 4800030590 — Proportional Valve : https://hnautoparts.com/parts/4800030590-proportional-valve.html
+- OEM 4728900220 — Valve : https://hnautoparts.com/parts/4728900220-valve.html
+Q: Which WABCO part numbers does JIASEN list?
+A: JIASEN lists 2 part numbers referenced to WABCO in one category: Valves & Control (2). Each number is shown in the tables on this page with a link to its part page. Supply grade (original / OEM-spec or aftermarket replacement) is confirmed before quoting; MOQ is 1 piece per part number.
+Q: Is JIASEN an authorized WABCO distributor?
+A: No. JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for WABCO OEM numbers and does not claim authorization from WABCO or affiliation with WABCO. JIASEN's authorized-distributor status covers Fast Gear, SINOTRUK and Weichai Power only. Supply grade is confirmed with the buyer before quoting, and aftermarket parts are never relabelled as genuine.
+Q: What is the MOQ for WABCO-referenced parts?
+A: MOQ is 1 piece per part number, so you can order a single WABCO-referenced part as a sample or trial order and ship it worldwide by international express. Parts from other brand pages and categories can be combined into one consolidated shipment. Freight is paid by the buyer (EXW / freight collect) and quoted separately.
+Q: How do I get a price for a WABCO-referenced part?
+A: Email alex.zhou@hnautoparts.com with the OEM part number, quantity and destination port, or use the inquiry link next to any part number on this page. JIASEN replies with a formal quotation within 12 hours. No prices are published online — prices are quoted on inquiry only.
+
+========================================================================
+URL: https://hnautoparts.com/brands/volvo.html
+========================================================================
+Quick Answer: JIASEN lists 1 OEM-numbered part referenced to Volvo part numbers, in one category: Synchronizers (1). MOQ is 1 piece per part number; quotation within 12 hours; freight paid by the buyer.
+Volvo-Referenced Heavy Truck Transmission Parts — OEM Part Numbers
+JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for Volvo OEM numbers. We do not claim authorization from Volvo, and we never relabel aftermarket parts as genuine. Supply grade is confirmed with the buyer before quoting.
+One part in the catalog is referenced to a Volvo part number: a synchronizer sliding sleeve (20478729), listed under Synchronizers.
+It is quoted by OEM number: send the number, the gearbox model and the quantity, and JIASEN confirms the supply grade (original / OEM-spec or aftermarket replacement) before quoting. MOQ is 1 piece per part number, quotation is within 12 hours, and freight is paid by the buyer (EXW / freight collect).
+[Synchronizers]
+- OEM 20478729 — Synchronizer Sliding Sleeve : https://hnautoparts.com/parts/20478729-synchronizer-sliding-sleeve.html
+Q: Which Volvo part numbers does JIASEN list?
+A: JIASEN lists 1 part number referenced to Volvo in one category: Synchronizers (1). Each number is shown in the tables on this page with a link to its part page. Supply grade (original / OEM-spec or aftermarket replacement) is confirmed before quoting; MOQ is 1 piece per part number.
+Q: Is JIASEN an authorized Volvo distributor?
+A: No. JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for Volvo OEM numbers and does not claim authorization from Volvo or affiliation with Volvo. JIASEN's authorized-distributor status covers Fast Gear, SINOTRUK and Weichai Power only. Supply grade is confirmed with the buyer before quoting, and aftermarket parts are never relabelled as genuine.
+Q: What is the MOQ for Volvo-referenced parts?
+A: MOQ is 1 piece per part number, so you can order a single Volvo-referenced part as a sample or trial order and ship it worldwide by international express. Parts from other brand pages and categories can be combined into one consolidated shipment. Freight is paid by the buyer (EXW / freight collect) and quoted separately.
+Q: How do I get a price for a Volvo-referenced part?
+A: Email alex.zhou@hnautoparts.com with the OEM part number, quantity and destination port, or use the inquiry link next to any part number on this page. JIASEN replies with a formal quotation within 12 hours. No prices are published online — prices are quoted on inquiry only.
+
+========================================================================
+URL: https://hnautoparts.com/brands/dongfeng.html
+========================================================================
+Quick Answer: JIASEN lists 1 OEM-numbered part referenced to Dongfeng part numbers, in one category: Bearings (1). MOQ is 1 piece per part number; quotation within 12 hours; freight paid by the buyer.
+Dongfeng-Referenced Heavy Truck Transmission Parts — OEM Part Numbers
+JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for Dongfeng OEM numbers. We do not claim authorization from Dongfeng, and we never relabel aftermarket parts as genuine. Supply grade is confirmed with the buyer before quoting.
+One part in the catalog is referenced to a Dongfeng part number: a release bearing (NT4867FO), listed under Bearings.
+It is quoted by OEM number: send the number, the gearbox model and the quantity, and JIASEN confirms the supply grade (original / OEM-spec or aftermarket replacement) before quoting. MOQ is 1 piece per part number, quotation is within 12 hours, and freight is paid by the buyer (EXW / freight collect).
+[Bearings]
+- OEM NT4867FO — Release Bearing : https://hnautoparts.com/parts/nt4867fo-release-bearing.html
+Q: Which Dongfeng part numbers does JIASEN list?
+A: JIASEN lists 1 part number referenced to Dongfeng in one category: Bearings (1). Each number is shown in the tables on this page with a link to its part page. Supply grade (original / OEM-spec or aftermarket replacement) is confirmed before quoting; MOQ is 1 piece per part number.
+Q: Is JIASEN an authorized Dongfeng distributor?
+A: No. JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for Dongfeng OEM numbers and does not claim authorization from Dongfeng or affiliation with Dongfeng. JIASEN's authorized-distributor status covers Fast Gear, SINOTRUK and Weichai Power only. Supply grade is confirmed with the buyer before quoting, and aftermarket parts are never relabelled as genuine.
+Q: What is the MOQ for Dongfeng-referenced parts?
+A: MOQ is 1 piece per part number, so you can order a single Dongfeng-referenced part as a sample or trial order and ship it worldwide by international express. Parts from other brand pages and categories can be combined into one consolidated shipment. Freight is paid by the buyer (EXW / freight collect) and quoted separately.
+Q: How do I get a price for a Dongfeng-referenced part?
+A: Email alex.zhou@hnautoparts.com with the OEM part number, quantity and destination port, or use the inquiry link next to any part number on this page. JIASEN replies with a formal quotation within 12 hours. No prices are published online — prices are quoted on inquiry only.
+
+========================================================================
+URL: https://hnautoparts.com/brands/winner.html
+========================================================================
+Quick Answer: JIASEN lists 1 OEM-numbered part referenced to Winner part numbers, in one category: Oil Pump & PTO (1). MOQ is 1 piece per part number; quotation within 12 hours; freight paid by the buyer.
+Winner-Referenced Heavy Truck Transmission Parts — OEM Part Numbers
+JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for Winner OEM numbers. We do not claim authorization from Winner, and we never relabel aftermarket parts as genuine. Supply grade is confirmed with the buyer before quoting.
+One part in the catalog is referenced to a Winner part number: an oil pump assembly (1003977), listed under Oil Pump & PTO.
+It is quoted by OEM number: send the number, the gearbox model and the quantity, and JIASEN confirms the supply grade (original / OEM-spec or aftermarket replacement) before quoting. MOQ is 1 piece per part number, quotation is within 12 hours, and freight is paid by the buyer (EXW / freight collect).
+[Oil Pump & PTO]
+- OEM 1003977 — Oil Pump Assembly : https://hnautoparts.com/parts/1003977-oil-pump-assembly.html
+Q: Which Winner part numbers does JIASEN list?
+A: JIASEN lists 1 part number referenced to Winner in one category: Oil Pump & PTO (1). Each number is shown in the tables on this page with a link to its part page. Supply grade (original / OEM-spec or aftermarket replacement) is confirmed before quoting; MOQ is 1 piece per part number.
+Q: Is JIASEN an authorized Winner distributor?
+A: No. JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for Winner OEM numbers and does not claim authorization from Winner or affiliation with Winner. JIASEN's authorized-distributor status covers Fast Gear, SINOTRUK and Weichai Power only. Supply grade is confirmed with the buyer before quoting, and aftermarket parts are never relabelled as genuine.
+Q: What is the MOQ for Winner-referenced parts?
+A: MOQ is 1 piece per part number, so you can order a single Winner-referenced part as a sample or trial order and ship it worldwide by international express. Parts from other brand pages and categories can be combined into one consolidated shipment. Freight is paid by the buyer (EXW / freight collect) and quoted separately.
+Q: How do I get a price for a Winner-referenced part?
+A: Email alex.zhou@hnautoparts.com with the OEM part number, quantity and destination port, or use the inquiry link next to any part number on this page. JIASEN replies with a formal quotation within 12 hours. No prices are published online — prices are quoted on inquiry only.
+
+========================================================================
+URL: https://hnautoparts.com/brands/voith.html
+========================================================================
+Quick Answer: JIASEN lists 1 OEM-numbered part referenced to Voith part numbers, in one category: Repair Kits (1). MOQ is 1 piece per part number; quotation within 12 hours; freight paid by the buyer.
+Voith-Referenced Heavy Truck Transmission Parts — OEM Part Numbers
+JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for Voith OEM numbers. We do not claim authorization from Voith, and we never relabel aftermarket parts as genuine. Supply grade is confirmed with the buyer before quoting.
+One part in the catalog is referenced to a Voith part number: a retarder O-ring repair kit (VR115CT) with copper washers, listed under Repair Kits.
+It is quoted by OEM number: send the number, the gearbox model and the quantity, and JIASEN confirms the supply grade (original / OEM-spec or aftermarket replacement) before quoting. MOQ is 1 piece per part number, quotation is within 12 hours, and freight is paid by the buyer (EXW / freight collect).
+[Repair Kits]
+- OEM VR115CT — Retarder O-Ring Repair Kit : https://hnautoparts.com/parts/vr115ct-retarder-o-ring-repair-kit.html
+Q: Which Voith part numbers does JIASEN list?
+A: JIASEN lists 1 part number referenced to Voith in one category: Repair Kits (1). Each number is shown in the tables on this page with a link to its part page. Supply grade (original / OEM-spec or aftermarket replacement) is confirmed before quoting; MOQ is 1 piece per part number.
+Q: Is JIASEN an authorized Voith distributor?
+A: No. JIASEN is an independent export supplier of OEM-spec and aftermarket replacement parts for Voith OEM numbers and does not claim authorization from Voith or affiliation with Voith. JIASEN's authorized-distributor status covers Fast Gear, SINOTRUK and Weichai Power only. Supply grade is confirmed with the buyer before quoting, and aftermarket parts are never relabelled as genuine.
+Q: What is the MOQ for Voith-referenced parts?
+A: MOQ is 1 piece per part number, so you can order a single Voith-referenced part as a sample or trial order and ship it worldwide by international express. Parts from other brand pages and categories can be combined into one consolidated shipment. Freight is paid by the buyer (EXW / freight collect) and quoted separately.
+Q: How do I get a price for a Voith-referenced part?
+A: Email alex.zhou@hnautoparts.com with the OEM part number, quantity and destination port, or use the inquiry link next to any part number on this page. JIASEN replies with a formal quotation within 12 hours. No prices are published online — prices are quoted on inquiry only.

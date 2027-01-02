@@ -407,3 +407,149 @@ One page per category listing every OEM-numbered part with MOQ, quotation and fr
 - Housings & Covers (5 parts): https://hnautoparts.com/categories/housings-covers.html
 - Oil Pump & PTO (4 parts): https://hnautoparts.com/categories/oil-pump-pto.html
 - Repair Kits (2 parts): https://hnautoparts.com/categories/repair-kits.html
+
+## Part Detail Pages (53 OEM numbers)
+One static page per OEM part number; each page states supply grade, MOQ 1 piece, 12-hour quotation and freight-paid-by-buyer terms.
+- OEM 1316303033 — Countershaft / Layshaft (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/1316303033-countershaft-layshaft.html
+- OEM 4303238 — Countershaft (Eaton-referenced, Gears & Shafts): https://hnautoparts.com/parts/4303238-countershaft.html
+- OEM 1316302067 — Helical Gear (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/1316302067-helical-gear.html
+- OEM 1347304031 — Helical Gear (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/1347304031-helical-gear.html
+- OEM 0091303144 — Helical Gear (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/0091303144-helical-gear.html
+- OEM 4306541 — Transmission Gear (Eaton-referenced, Gears & Shafts): https://hnautoparts.com/parts/4306541-transmission-gear.html
+- OEM K19202 — Main Shaft (Eaton-referenced, Gears & Shafts): https://hnautoparts.com/parts/k19202-main-shaft.html
+- OEM 4306305 — Output Shaft (Eaton-referenced, Gears & Shafts): https://hnautoparts.com/parts/4306305-output-shaft.html
+- OEM 1308232011 — Output Shaft (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/1308232011-output-shaft.html
+- OEM 1335303031 — Main Shaft 18/13 Teeth (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/1335303031-main-shaft-18-13-teeth.html
+- OEM 4181295050 — Sun Gear (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/4181295050-sun-gear.html
+- OEM 4130203025 — Turbine Shaft (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/4130203025-turbine-shaft.html
+- OEM 1358332262 — Planetary Gear 28T (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/1358332262-planetary-gear-28t.html
+- OEM 1316304159 — Synchronizer Cone Hub (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/1316304159-synchronizer-cone-hub.html
+- OEM 1316304190 — Half-Gear Synchronizer Cone Hub (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/1316304190-half-gear-synchronizer-cone-hub.html
+- OEM 1333304033 — 3rd/4th Gear Synchronizer (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/1333304033-3rd-4th-gear-synchronizer.html
+- OEM 1358202023 — Synchronizer Assembly (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/1358202023-synchronizer-assembly.html
+- OEM 1316333034 — Sliding Sleeve (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/1316333034-sliding-sleeve.html
+- OEM 20478729 — Synchronizer Sliding Sleeve (Volvo-referenced, Synchronizers): https://hnautoparts.com/parts/20478729-synchronizer-sliding-sleeve.html
+- OEM Repair Kit — 3rd/4th Synchronizer Repair Kit (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/repair-kit-3rd-4th-synchronizer-repair-kit.html
+- OEM 1356298016 — Half-Gear Synchronizer Repair Kit (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/1356298016-half-gear-synchronizer-repair-kit.html
+- OEM 0735321106 — Needle Bearing (ZF-referenced, Bearings): https://hnautoparts.com/parts/0735321106-needle-bearing.html
+- OEM 0730335813 — Ball Bearing (ZF-referenced, Bearings): https://hnautoparts.com/parts/0730335813-ball-bearing.html
+- OEM 0735298169 — Needle Bearing (ZF-referenced, Bearings): https://hnautoparts.com/parts/0735298169-needle-bearing.html
+- OEM NT4867FO — Release Bearing (Dongfeng-referenced, Bearings): https://hnautoparts.com/parts/nt4867fo-release-bearing.html
+- OEM 0501226604 — Solenoid Valve (ZF-referenced, Valves & Control): https://hnautoparts.com/parts/0501226604-solenoid-valve.html
+- OEM 463063005 — Half-Gear Valve 2-Position 5-Way (ZF-referenced, Valves & Control): https://hnautoparts.com/parts/463063005-half-gear-valve-2-position-5-way.html
+- OEM 0501219311 — Valve Block (ZF-referenced, Valves & Control): https://hnautoparts.com/parts/0501219311-valve-block.html
+- OEM 4800030590 — Proportional Valve (Wabco-referenced, Valves & Control): https://hnautoparts.com/parts/4800030590-proportional-valve.html
+- OEM 4728900220 — Valve (Wabco-referenced, Valves & Control): https://hnautoparts.com/parts/4728900220-valve.html
+- OEM 6070310017 — Control Unit (ZF-referenced, Valves & Control): https://hnautoparts.com/parts/6070310017-control-unit.html
+- OEM 0501215837 — Speed Sensor (ZF-referenced, Sensors & Electrical): https://hnautoparts.com/parts/0501215837-speed-sensor.html
+- OEM 0501329726 — Speed Sensor (ZF-referenced, Sensors & Electrical): https://hnautoparts.com/parts/0501329726-speed-sensor.html
+- OEM 0501332739 — Sensor (ZF-referenced, Sensors & Electrical): https://hnautoparts.com/parts/0501332739-sensor.html
+- OEM P1001029785 — Transmission Solenoid (ZF-referenced, Sensors & Electrical): https://hnautoparts.com/parts/p1001029785-transmission-solenoid.html
+- OEM 0501207847 — Pressure Switch (ZF-referenced, Sensors & Electrical): https://hnautoparts.com/parts/0501207847-pressure-switch.html
+- OEM 1315304085 — Washer (ZF-referenced, Seals & Gaskets): https://hnautoparts.com/parts/1315304085-washer.html
+- OEM 0730106906 — Adjusting Shim (ZF-referenced, Seals & Gaskets): https://hnautoparts.com/parts/0730106906-adjusting-shim.html
+- OEM 1315307013 — Paper Gasket (ZF-referenced, Seals & Gaskets): https://hnautoparts.com/parts/1315307013-paper-gasket.html
+- OEM 0750111341 — Oil Seal (ZF-referenced, Seals & Gaskets): https://hnautoparts.com/parts/0750111341-oil-seal.html
+- OEM 0501328748 — Piston Seal Ring (ZF-referenced, Seals & Gaskets): https://hnautoparts.com/parts/0501328748-piston-seal-ring.html
+- OEM 0634349854 — O-Ring (ZF-referenced, Seals & Gaskets): https://hnautoparts.com/parts/0634349854-o-ring.html
+- OEM 1316221015 — Clutch Housing (ZF-referenced, Housings & Covers): https://hnautoparts.com/parts/1316221015-clutch-housing.html
+- OEM 1316338002 — Output Flange (ZF-referenced, Housings & Covers): https://hnautoparts.com/parts/1316338002-output-flange.html
+- OEM 1315307742 — Shift Housing (ZF-referenced, Housings & Covers): https://hnautoparts.com/parts/1315307742-shift-housing.html
+- OEM 18-Speed — Top Cover Assembly (Eaton-referenced, Housings & Covers): https://hnautoparts.com/parts/18-speed-top-cover-assembly.html
+- OEM 1358306081 — Shift Fork (ZF-referenced, Housings & Covers): https://hnautoparts.com/parts/1358306081-shift-fork.html
+- OEM 1003977 — Oil Pump Assembly (Winner-referenced, Oil Pump & PTO): https://hnautoparts.com/parts/1003977-oil-pump-assembly.html
+- OEM 0501217385 — Transmission Oil Pump (ZF-referenced, Oil Pump & PTO): https://hnautoparts.com/parts/0501217385-transmission-oil-pump.html
+- OEM 16S151 — Front PTO Bearing & Pump Wheel Set (ZF-referenced, Oil Pump & PTO): https://hnautoparts.com/parts/16s151-front-pto-bearing-pump-wheel-set.html
+- OEM 6093050100 — Hydraulic Retarder Assembly (ZF-referenced, Oil Pump & PTO): https://hnautoparts.com/parts/6093050100-hydraulic-retarder-assembly.html
+- OEM ECCN-1019 — Output Shaft Rotor Repair Kit (Eaton-referenced, Repair Kits): https://hnautoparts.com/parts/eccn-1019-output-shaft-rotor-repair-kit.html
+- OEM VR115CT — Retarder O-Ring Repair Kit (Voith-referenced, Repair Kits): https://hnautoparts.com/parts/vr115ct-retarder-o-ring-repair-kit.html
+
+## Category Landing Pages (9)
+One page per category listing every OEM-numbered part with MOQ, quotation and freight terms.
+- Gears & Shafts (13 parts): https://hnautoparts.com/categories/gears-shafts.html
+- Synchronizers (8 parts): https://hnautoparts.com/categories/synchronizers.html
+- Bearings (4 parts): https://hnautoparts.com/categories/bearings.html
+- Valves & Control (6 parts): https://hnautoparts.com/categories/valves-control.html
+- Sensors & Electrical (5 parts): https://hnautoparts.com/categories/sensors-electrical.html
+- Seals & Gaskets (6 parts): https://hnautoparts.com/categories/seals-gaskets.html
+- Housings & Covers (5 parts): https://hnautoparts.com/categories/housings-covers.html
+- Oil Pump & PTO (4 parts): https://hnautoparts.com/categories/oil-pump-pto.html
+- Repair Kits (2 parts): https://hnautoparts.com/categories/repair-kits.html
+
+## Brand Reference Pages (7)
+One page per OEM brand reference listing every part number under that brand, grouped by category. Cross-entry hub with the brand × category matrix: https://hnautoparts.com/brands.html
+- ZF (41 parts): https://hnautoparts.com/brands/zf.html
+- Eaton (6 parts): https://hnautoparts.com/brands/eaton.html
+- WABCO (2 parts): https://hnautoparts.com/brands/wabco.html
+- Volvo (1 part): https://hnautoparts.com/brands/volvo.html
+- Dongfeng (1 part): https://hnautoparts.com/brands/dongfeng.html
+- Winner (1 part): https://hnautoparts.com/brands/winner.html
+- Voith (1 part): https://hnautoparts.com/brands/voith.html
+
+## Part Detail Pages (53 OEM numbers)
+One static page per OEM part number; each page states supply grade, MOQ 1 piece, 12-hour quotation and freight-paid-by-buyer terms.
+- OEM 1316303033 — Countershaft / Layshaft (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/1316303033-countershaft-layshaft.html
+- OEM 4303238 — Countershaft (Eaton-referenced, Gears & Shafts): https://hnautoparts.com/parts/4303238-countershaft.html
+- OEM 1316302067 — Helical Gear (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/1316302067-helical-gear.html
+- OEM 1347304031 — Helical Gear (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/1347304031-helical-gear.html
+- OEM 0091303144 — Helical Gear (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/0091303144-helical-gear.html
+- OEM 4306541 — Transmission Gear (Eaton-referenced, Gears & Shafts): https://hnautoparts.com/parts/4306541-transmission-gear.html
+- OEM K19202 — Main Shaft (Eaton-referenced, Gears & Shafts): https://hnautoparts.com/parts/k19202-main-shaft.html
+- OEM 4306305 — Output Shaft (Eaton-referenced, Gears & Shafts): https://hnautoparts.com/parts/4306305-output-shaft.html
+- OEM 1308232011 — Output Shaft (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/1308232011-output-shaft.html
+- OEM 1335303031 — Main Shaft 18/13 Teeth (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/1335303031-main-shaft-18-13-teeth.html
+- OEM 4181295050 — Sun Gear (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/4181295050-sun-gear.html
+- OEM 4130203025 — Turbine Shaft (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/4130203025-turbine-shaft.html
+- OEM 1358332262 — Planetary Gear 28T (ZF-referenced, Gears & Shafts): https://hnautoparts.com/parts/1358332262-planetary-gear-28t.html
+- OEM 1316304159 — Synchronizer Cone Hub (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/1316304159-synchronizer-cone-hub.html
+- OEM 1316304190 — Half-Gear Synchronizer Cone Hub (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/1316304190-half-gear-synchronizer-cone-hub.html
+- OEM 1333304033 — 3rd/4th Gear Synchronizer (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/1333304033-3rd-4th-gear-synchronizer.html
+- OEM 1358202023 — Synchronizer Assembly (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/1358202023-synchronizer-assembly.html
+- OEM 1316333034 — Sliding Sleeve (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/1316333034-sliding-sleeve.html
+- OEM 20478729 — Synchronizer Sliding Sleeve (Volvo-referenced, Synchronizers): https://hnautoparts.com/parts/20478729-synchronizer-sliding-sleeve.html
+- OEM Repair Kit — 3rd/4th Synchronizer Repair Kit (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/repair-kit-3rd-4th-synchronizer-repair-kit.html
+- OEM 1356298016 — Half-Gear Synchronizer Repair Kit (ZF-referenced, Synchronizers): https://hnautoparts.com/parts/1356298016-half-gear-synchronizer-repair-kit.html
+- OEM 0735321106 — Needle Bearing (ZF-referenced, Bearings): https://hnautoparts.com/parts/0735321106-needle-bearing.html
+- OEM 0730335813 — Ball Bearing (ZF-referenced, Bearings): https://hnautoparts.com/parts/0730335813-ball-bearing.html
+- OEM 0735298169 — Needle Bearing (ZF-referenced, Bearings): https://hnautoparts.com/parts/0735298169-needle-bearing.html
+- OEM NT4867FO — Release Bearing (Dongfeng-referenced, Bearings): https://hnautoparts.com/parts/nt4867fo-release-bearing.html
+- OEM 0501226604 — Solenoid Valve (ZF-referenced, Valves & Control): https://hnautoparts.com/parts/0501226604-solenoid-valve.html
+- OEM 463063005 — Half-Gear Valve 2-Position 5-Way (ZF-referenced, Valves & Control): https://hnautoparts.com/parts/463063005-half-gear-valve-2-position-5-way.html
+- OEM 0501219311 — Valve Block (ZF-referenced, Valves & Control): https://hnautoparts.com/parts/0501219311-valve-block.html
+- OEM 4800030590 — Proportional Valve (Wabco-referenced, Valves & Control): https://hnautoparts.com/parts/4800030590-proportional-valve.html
+- OEM 4728900220 — Valve (Wabco-referenced, Valves & Control): https://hnautoparts.com/parts/4728900220-valve.html
+- OEM 6070310017 — Control Unit (ZF-referenced, Valves & Control): https://hnautoparts.com/parts/6070310017-control-unit.html
+- OEM 0501215837 — Speed Sensor (ZF-referenced, Sensors & Electrical): https://hnautoparts.com/parts/0501215837-speed-sensor.html
+- OEM 0501329726 — Speed Sensor (ZF-referenced, Sensors & Electrical): https://hnautoparts.com/parts/0501329726-speed-sensor.html
+- OEM 0501332739 — Sensor (ZF-referenced, Sensors & Electrical): https://hnautoparts.com/parts/0501332739-sensor.html
+- OEM P1001029785 — Transmission Solenoid (ZF-referenced, Sensors & Electrical): https://hnautoparts.com/parts/p1001029785-transmission-solenoid.html
+- OEM 0501207847 — Pressure Switch (ZF-referenced, Sensors & Electrical): https://hnautoparts.com/parts/0501207847-pressure-switch.html
+- OEM 1315304085 — Washer (ZF-referenced, Seals & Gaskets): https://hnautoparts.com/parts/1315304085-washer.html
+- OEM 0730106906 — Adjusting Shim (ZF-referenced, Seals & Gaskets): https://hnautoparts.com/parts/0730106906-adjusting-shim.html
+- OEM 1315307013 — Paper Gasket (ZF-referenced, Seals & Gaskets): https://hnautoparts.com/parts/1315307013-paper-gasket.html
+- OEM 0750111341 — Oil Seal (ZF-referenced, Seals & Gaskets): https://hnautoparts.com/parts/0750111341-oil-seal.html
+- OEM 0501328748 — Piston Seal Ring (ZF-referenced, Seals & Gaskets): https://hnautoparts.com/parts/0501328748-piston-seal-ring.html
+- OEM 0634349854 — O-Ring (ZF-referenced, Seals & Gaskets): https://hnautoparts.com/parts/0634349854-o-ring.html
+- OEM 1316221015 — Clutch Housing (ZF-referenced, Housings & Covers): https://hnautoparts.com/parts/1316221015-clutch-housing.html
+- OEM 1316338002 — Output Flange (ZF-referenced, Housings & Covers): https://hnautoparts.com/parts/1316338002-output-flange.html
+- OEM 1315307742 — Shift Housing (ZF-referenced, Housings & Covers): https://hnautoparts.com/parts/1315307742-shift-housing.html
+- OEM 18-Speed — Top Cover Assembly (Eaton-referenced, Housings & Covers): https://hnautoparts.com/parts/18-speed-top-cover-assembly.html
+- OEM 1358306081 — Shift Fork (ZF-referenced, Housings & Covers): https://hnautoparts.com/parts/1358306081-shift-fork.html
+- OEM 1003977 — Oil Pump Assembly (Winner-referenced, Oil Pump & PTO): https://hnautoparts.com/parts/1003977-oil-pump-assembly.html
+- OEM 0501217385 — Transmission Oil Pump (ZF-referenced, Oil Pump & PTO): https://hnautoparts.com/parts/0501217385-transmission-oil-pump.html
+- OEM 16S151 — Front PTO Bearing & Pump Wheel Set (ZF-referenced, Oil Pump & PTO): https://hnautoparts.com/parts/16s151-front-pto-bearing-pump-wheel-set.html
+- OEM 6093050100 — Hydraulic Retarder Assembly (ZF-referenced, Oil Pump & PTO): https://hnautoparts.com/parts/6093050100-hydraulic-retarder-assembly.html
+- OEM ECCN-1019 — Output Shaft Rotor Repair Kit (Eaton-referenced, Repair Kits): https://hnautoparts.com/parts/eccn-1019-output-shaft-rotor-repair-kit.html
+- OEM VR115CT — Retarder O-Ring Repair Kit (Voith-referenced, Repair Kits): https://hnautoparts.com/parts/vr115ct-retarder-o-ring-repair-kit.html
+
+## Category Landing Pages (9)
+One page per category listing every OEM-numbered part with MOQ, quotation and freight terms.
+- Gears & Shafts (13 parts): https://hnautoparts.com/categories/gears-shafts.html
+- Synchronizers (8 parts): https://hnautoparts.com/categories/synchronizers.html
+- Bearings (4 parts): https://hnautoparts.com/categories/bearings.html
+- Valves & Control (6 parts): https://hnautoparts.com/categories/valves-control.html
+- Sensors & Electrical (5 parts): https://hnautoparts.com/categories/sensors-electrical.html
+- Seals & Gaskets (6 parts): https://hnautoparts.com/categories/seals-gaskets.html
+- Housings & Covers (5 parts): https://hnautoparts.com/categories/housings-covers.html
+- Oil Pump & PTO (4 parts): https://hnautoparts.com/categories/oil-pump-pto.html
+- Repair Kits (2 parts): https://hnautoparts.com/categories/repair-kits.html

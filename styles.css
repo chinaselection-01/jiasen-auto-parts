@@ -297,3 +297,12 @@ img{max-width:100%;display:block}
 .faq-box{max-width:960px;margin:0 auto;background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:10px 28px}
 .faq-box .gp-faq summary{font-size:15.5px}
 .guides-section{background:var(--bg);padding:72px 0}
+
+/* ============ INNER PAGE WRAP (parts / categories / brands) ============ */
+main.wrap{max-width:1280px;margin:0 auto;padding:0 24px 72px}
+@media(max-width:640px){main.wrap{padding:0 16px 48px}}
+
+/* mobile: keep long CTA buttons and wide tables inside the viewport */
+@media(max-width:640px){
+  .gp-convert .btn.btn-lg{max-width:100%;white-space:normal;text-align:center}
+}

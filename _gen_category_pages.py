@@ -157,6 +157,16 @@ CAT_META = {
 # slug lookup by cat name
 CAT_SLUG = {c: m['slug'] for c, m in CAT_META.items()}
 
+# brand reference pages (brands/<slug>.html) — keep in sync with _gen_brand_pages.py
+BRANDS_ORDER = ['ZF', 'Eaton', 'Wabco', 'Volvo', 'Dongfeng', 'Winner', 'Voith']
+BRAND_SLUG = {'ZF': 'zf', 'Eaton': 'eaton', 'Wabco': 'wabco', 'Volvo': 'volvo',
+              'Dongfeng': 'dongfeng', 'Winner': 'winner', 'Voith': 'voith'}
+BRAND_DISPLAY = {'ZF': 'ZF', 'Eaton': 'Eaton', 'Wabco': 'WABCO', 'Volvo': 'Volvo',
+                 'Dongfeng': 'Dongfeng', 'Winner': 'Winner', 'Voith': 'Voith'}
+by_brand = collections.defaultdict(list)
+for _p in products:
+    by_brand[_p['brand']].append(_p)
+
 def esc(t):
     return html.escape(t, quote=True)
 
@@ -211,13 +221,17 @@ def build_page(cat):
     rows = '\n'.join(
         f'<tr><td><img src="../{p["img"]}" alt="{esc(clean_en(p["en"]))} part no. {esc(p["model"])}" loading="lazy" style="width:64px;height:auto"></td>'
         f'<td class="c-num"><a href="../parts/{part_slugs[p["id"]]}.html">{esc(p["model"])}</a></td>'
-        f'<td>{esc(clean_en(p["en"]))}</td><td>{esc(p["brand"])}</td>'
+        f'<td>{esc(clean_en(p["en"]))}</td><td><a href="../brands/{BRAND_SLUG[p["brand"]]}.html">{esc(BRAND_DISPLAY[p["brand"]])}</a></td>'
         f'<td><a class="c-wa" href="mailto:{EMAIL}?subject=Part%20Inquiry%20-%20{esc(p["model"])}&body=Hi%2C%20I%20need%20part%20no.%20{esc(p["model"])}%20%28{esc(clean_en(p["en"]))}%29.%20Quantity%3A%20">Inquire</a></td></tr>'
         for p in items)
 
     other_chips = ' '.join(
         f'<a class="chip" href="{CAT_SLUG[c]}.html" style="text-decoration:none;display:inline-block">{esc(c)} ({len(by_cat[c])})</a>'
         for c in CAT_META if c != cat)
+
+    brand_chips = ' '.join(
+        f'<a class="chip" href="../brands/{BRAND_SLUG[b]}.html" style="text-decoration:none;display:inline-block">{esc(BRAND_DISPLAY[b])} ({len(by_brand[b])})</a>'
+        for b in BRANDS_ORDER if by_brand[b])
 
     intro_html = '\n'.join(f'  <p>{esc(x)}</p>' for x in m['intro'])
     faq_html = '\n'.join(f'      <h3>{esc(q)}</h3>\n      <p>{esc(a)}</p>' for q, a in faq)
@@ -255,16 +269,22 @@ def build_page(cat):
   <div class="cat-intro">
 {intro_html}
   </div>
+  <div class="cat-table-wrap">
   <table class="cat-table ol-spec">
     <thead><tr><th>Image</th><th>Part No.</th><th>Description</th><th>Brand ref.</th><th>Inquiry</th></tr></thead>
     <tbody>
 {rows}
     </tbody>
   </table>
+  </div>
   <p>Can't find your number? Check the <a href="../oem-lookup.html">OEM part number lookup tool</a> across all 53 listed numbers, or read the <a href="../guides/import-auto-parts-from-china-checklist.html">import checklist</a> before ordering. If the part is not listed, email {esc(EMAIL)} with the OEM number, gearbox model and photos — JIASEN sources beyond the online catalog.</p>
   <h2>Other categories</h2>
   <div class="filter-chips">
     {other_chips}
+  </div>
+  <h2>Browse by brand reference</h2>
+  <div class="filter-chips">
+    {brand_chips}
   </div>
   <h2>Frequently asked questions</h2>
   <div class="gp-faq">
