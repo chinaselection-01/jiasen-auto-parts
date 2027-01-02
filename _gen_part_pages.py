@@ -12,6 +12,7 @@ PARTS = ROOT / 'parts'
 BASE = 'https://hnautoparts.com'
 TODAY = '2027-01-01'
 EMAIL = 'alex.zhou@hnautoparts.com'
+CAT_SLUG = {'Gears & Shafts': 'gears-shafts', 'Synchronizers': 'synchronizers', 'Bearings': 'bearings', 'Valves & Control': 'valves-control', 'Sensors & Electrical': 'sensors-electrical', 'Seals & Gaskets': 'seals-gaskets', 'Housings & Covers': 'housings-covers', 'Oil Pump & PTO': 'oil-pump-pto', 'Repair Kits': 'repair-kits'}
 PHONE = '+86 152 9042 7751'
 AUTH_BRANDS = {'Fast Gear', 'SINOTRUK', 'Weichai'}
 
@@ -171,7 +172,7 @@ def build_page(p):
     <tbody>
       <tr><th>Part number</th><td><strong>{esc(num)}</strong></td></tr>
       <tr><th>Part name</th><td>{esc(name)}</td></tr>
-      <tr><th>Category</th><td>{esc(p["cat"])}</td></tr>
+      <tr><th>Category</th><td><a href="../categories/{CAT_SLUG[p["cat"]]}.html">{esc(p["cat"])}</a></td></tr>
       <tr><th>Brand reference</th><td>{esc(p["brand"])}</td></tr>
       <tr><th>Supply grade</th><td>Original / OEM-spec or aftermarket replacement — confirmed before quoting</td></tr>
       <tr><th>MOQ</th><td>1 piece per part number</td></tr>
